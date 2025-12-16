@@ -1,0 +1,4 @@
+test_name,source_csv,runs_total,runs_used,time_s_robust_mean,time_s_median,USED_MEMORY_peak_robust_mean,USED_MEMORY_peak_robust_mean_MB,USED_MEMORY_peak_median,PACKAGE_ENERGY_J_robust_mean,PACKAGE_ENERGY_J_median,DRAM_ENERGY_J_robust_mean,DRAM_ENERGY_J_median,TOTAL_ENERGY_J_robust_mean,TOTAL_ENERGY_J_median
+wtf-text-cppcoreguidelines-special-member-functions,wtf-text-cppcoreguidelines-special-member-functions.csv,10,9,0.9679365555555555,0.967195,7289836885.333333,7289.836885333333,7291074560.0,2.2560356987847223,2.361328125,0.0,0.0,2.2560356987847223,2.361328125
+wtf-text-performance-enum-size,wtf-text-performance-enum-size.csv,10,10,1.0077738,0.9996995,7367743078.4,7367.7430784,7346561024.0,2.427392578125,2.31719970703125,0.0,0.0,2.427392578125,2.31719970703125
+wtf-text,wtf-text.csv,10,9,1.002453888888889,1.0179015,7325615900.444445,7325.615900444444,7298027520.0,2.37677001953125,2.35284423828125,0.0,0.0,2.37677001953125,2.35284423828125
