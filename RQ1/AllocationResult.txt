@@ -1,0 +1,851 @@
+[Before: abseil-duration-factory-float]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: abseil-duration-factory-float]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: abseil-faster-strsplit-delimiter]
+  Allocated:   675 bytes
+  Freed:       675 bytes
+  Net usage:   0 bytes
+  Avg time:    16 μs
+
+[After: abseil-faster-strsplit-delimiter]
+  Allocated:   675 bytes
+  Freed:       675 bytes
+  Net usage:   0 bytes
+  Avg time:    11 μs
+
+[Before: abseil-redundant-strcat-calls]
+  Allocated:   13007 bytes
+  Freed:       13007 bytes
+  Net usage:   0 bytes
+  Avg time:    5 μs
+
+[After: abseil-redundant-strcat-calls]
+  Allocated:   8005 bytes
+  Freed:       8005 bytes
+  Net usage:   0 bytes
+  Avg time:    2 μs
+
+[Before: abseil-str-cat-append]
+  Allocated:   4003 bytes
+  Freed:       4003 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[After: abseil-str-cat-append]
+  Allocated:   4003 bytes
+  Freed:       4003 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[Before: altera-struct-pack-align]
+  Allocated:   24 bytes
+  Freed:       0 bytes
+  Net usage:   24 bytes
+  Avg time:    0 μs
+
+[After: altera-struct-pack-align]
+  Allocated:   16 bytes
+  Freed:       0 bytes
+  Net usage:   16 bytes
+  Avg time:    0 μs
+
+[Before: boost-use-ranges]
+  Allocated:   48 bytes
+  Freed:       48 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[After: boost-use-ranges]
+  Allocated:   48 bytes
+  Freed:       48 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[Before: boost-use-to-string]
+  Allocated:   28 bytes
+  Freed:       28 bytes
+  Net usage:   0 bytes
+  Avg time:    6 μs
+
+[After: boost-use-to-string]
+  Allocated:   20 bytes
+  Freed:       20 bytes
+  Net usage:   0 bytes
+  Avg time:    2 μs
+
+[Before: bugprone-bitwise-pointer-cast (memcpy pointer bits)]
+  Allocated:   4 bytes
+  Freed:       4 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: bugprone-bitwise-pointer-cast (use reinterpret_cast if truly needed)]
+  Allocated:   4 bytes
+  Freed:       4 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: bugprone-default-operator-new-on-overaligned-type]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: bugprone-default-operator-new-on-overaligned-type]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: bugprone-implicit-widening-of-multiplication-result]
+  Allocated:   10000 bytes
+  Freed:       10000 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After1: bugprone-implicit-widening-of-multiplication-result (making widening explicit)]
+  Allocated:   10000 bytes
+  Freed:       10000 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After2: bugprone-implicit-widening-of-multiplication-result (wider type)]
+  Allocated:   10000 bytes
+  Freed:       10000 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: bugprone-inaccurate-erase]
+  Allocated:   192 bytes
+  Freed:       192 bytes
+  Net usage:   0 bytes
+  Avg time:    4 μs
+
+[After: bugprone-inaccurate-erase ]
+  Allocated:   192 bytes
+  Freed:       192 bytes
+  Net usage:   0 bytes
+  Avg time:    3 μs
+
+[Before: bugprone-not-null-terminated-result]
+  Allocated:   43 bytes
+  Freed:       43 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: bugprone-not-null-terminated-result]
+  Allocated:   44 bytes
+  Freed:       44 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[Before: bugprone-optional-value-conversion]
+  Allocated:   3003 bytes
+  Freed:       3003 bytes
+  Net usage:   0 bytes
+  Avg time:    3 μs
+
+[After: bugprone-optional-value-conversion ]
+  Allocated:   3003 bytes
+  Freed:       3003 bytes
+  Net usage:   0 bytes
+  Avg time:    2 μs
+
+[Before: bugprone-shared-ptr-array-mismatch]
+  Allocated:   40024 bytes
+  Freed:       40024 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[After: bugprone-shared-ptr-array-mismatch]
+  Allocated:   40024 bytes
+  Freed:       40024 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: bugprone-string-constructor]
+  Allocated:   201 bytes
+  Freed:       201 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: bugprone-string-constructor]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: bugprone-string-integer-assignment]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[After: bugprone-string-integer-assignment]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[Before: bugprone-string-integer-assignment (alloc)]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    1016 μs
+
+[After: bugprone-string-integer-assignment (alloc)]
+  Allocated:   210000 bytes
+  Freed:       210000 bytes
+  Net usage:   0 bytes
+  Avg time:    3351 μs
+
+[Before: bugprone-suspicious-memset-usage-case1]
+  Allocated:   20 bytes
+  Freed:       20 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: bugprone-suspicious-memset-usage-case1]
+  Allocated:   20 bytes
+  Freed:       20 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: bugprone-suspicious-memset-usage-case2]
+  Allocated:   20 bytes
+  Freed:       20 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: bugprone-suspicious-memset-usage-case2]
+  Allocated:   20 bytes
+  Freed:       20 bytes
+  Net usage:   0 bytes
+  Avg time:    2 μs
+
+[Before: bugprone-suspicious-memset-usage-case3]
+  Allocated:   20 bytes
+  Freed:       20 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: bugprone-suspicious-memset-usage-case3]
+  Allocated:   20 bytes
+  Freed:       20 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: bugprone-suspicious-realloc-usage]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: bugprone-suspicious-realloc-usage]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: bugprone-tagged-union-member-count]
+  Allocated:   160000 bytes
+  Freed:       160000 bytes
+  Net usage:   0 bytes
+  Avg time:    34 μs
+
+[After: bugprone-tagged-union-member-count]
+  Allocated:   160000 bytes
+  Freed:       160000 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[Before: bugprone-unhandled-self-assignment]
+  Allocated:   8 bytes
+  Freed:       8 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: bugprone-unhandled-self-assignment (self-assignement)]
+  Allocated:   4 bytes
+  Freed:       4 bytes
+  Net usage:   0 bytes
+  Avg time:    2 μs
+
+[After: bugprone-unhandled-self-assignment (copy-and-swap)]
+  Allocated:   8 bytes
+  Freed:       8 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: bugprone-unhandled-self-assignment (copy-and-move)]
+  Allocated:   8 bytes
+  Freed:       8 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: bugprone-unused-local-non-trivial-variable]
+  Allocated:   60 bytes
+  Freed:       60 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: bugprone-unused-local-non-trivial-variable]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: bugprone-unused-return-value]
+  Allocated:   4 bytes
+  Freed:       0 bytes
+  Net usage:   4 bytes
+  Avg time:    0 μs
+
+[After: bugprone-unused-return-value]
+  Allocated:   4 bytes
+  Freed:       4 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: cert-oop57-cpp]
+  Allocated:   8 bytes
+  Freed:       0 bytes
+  Net usage:   8 bytes
+  Avg time:    0 μs
+
+[After: cert-oop57-cpp]
+  Allocated:   8 bytes
+  Freed:       8 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: cppcoreguidelines-avoid-capturing-lambda-coroutines]
+  Allocated:   72 bytes
+  Freed:       24 bytes
+  Net usage:   48 bytes
+  Avg time:    29 μs
+
+[After: cppcoreguidelines-avoid-capturing-lambda-coroutines]
+  Allocated:   88 bytes
+  Freed:       0 bytes
+  Net usage:   88 bytes
+  Avg time:    55 μs
+
+[Before: cppcoreguidelines-avoid-const-or-ref-data-members]
+  Allocated:   65504 bytes
+  Freed:       65504 bytes
+  Net usage:   0 bytes
+  Avg time:    696 μs
+
+[After: cppcoreguidelines-avoid-const-or-ref-data-members]
+  Allocated:   65504 bytes
+  Freed:       65504 bytes
+  Net usage:   0 bytes
+  Avg time:    360 μs
+
+[Before: cppcoreguidelines-init-variables]
+  Allocated:   120 bytes
+  Freed:       0 bytes
+  Net usage:   120 bytes
+  Avg time:    0 μs
+
+[After: cppcoreguidelines-init-variables]
+  Allocated:   120 bytes
+  Freed:       0 bytes
+  Net usage:   120 bytes
+  Avg time:    0 μs
+
+[Before: cppcoreguidelines-no-malloc]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: cppcoreguidelines-no-malloc]
+  Allocated:   20 bytes
+  Freed:       20 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: cppcoreguidelines-owning-memory]
+  Allocated:   4 bytes
+  Freed:       4 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: cppcoreguidelines-owning-memory]
+  Allocated:   4 bytes
+  Freed:       4 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: cppcoreguidelines-prefer-member-initializer]
+  Allocated:   31 bytes
+  Freed:       31 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: cppcoreguidelines-prefer-member-initializer]
+  Allocated:   18 bytes
+  Freed:       18 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: cppcoreguidelines-pro-type-member-init]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: cppcoreguidelines-pro-type-member-init]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: cppcoreguidelines-pro-type-member-init (2)]
+  Allocated:   4 bytes
+  Freed:       4 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: cppcoreguidelines-pro-type-member-init (2)]
+  Allocated:   4 bytes
+  Freed:       4 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: cppcoreguidelines-rvalue-reference-param-not-moved]
+  Allocated:   20002 bytes
+  Freed:       20002 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: cppcoreguidelines-rvalue-reference-param-not-moved]
+  Allocated:   10001 bytes
+  Freed:       10001 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: cppcoreguidelines-slicing]
+  Allocated:   72 bytes
+  Freed:       72 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[After: cppcoreguidelines-slicing]
+  Allocated:   71 bytes
+  Freed:       71 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[Before: cppcoreguidelines-special-member-functions]
+  Allocated:   5000 bytes
+  Freed:       0 bytes
+  Net usage:   5000 bytes
+  Avg time:    0 μs
+
+[After: cppcoreguidelines-special-member-functions]
+  Allocated:   5000 bytes
+  Freed:       5000 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: cppcoreguidelines-virtual-class-destructor]
+  Allocated:   16 bytes
+  Freed:       0 bytes
+  Net usage:   16 bytes
+  Avg time:    0 μs
+
+[After: cppcoreguidelines-virtual-class-destructor]
+  Allocated:   16 bytes
+  Freed:       0 bytes
+  Net usage:   16 bytes
+  Avg time:    0 μs
+
+[Before: fuchsia-statically-constructed-objects]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: fuchsia-statically-constructed-objects]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: google-runtime-int]
+  Allocated:   24 bytes
+  Freed:       24 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: google-runtime-int]
+  Allocated:   24 bytes
+  Freed:       24 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: hicpp-ignored-remove-result]
+  Allocated:   24 bytes
+  Freed:       24 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: hicpp-ignored-remove-result]
+  Allocated:   24 bytes
+  Freed:       24 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: llvm-twine-local]
+  Allocated:   35 bytes
+  Freed:       35 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[After: llvm-twine-local]
+  Allocated:   72 bytes
+  Freed:       36 bytes
+  Net usage:   36 bytes
+  Avg time:    0 μs
+
+[Before: misc-const-correctness]
+  Allocated:   72 bytes
+  Freed:       72 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: misc-const-correctness]
+  Allocated:   72 bytes
+  Freed:       72 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[Before: misc-throw-by-value-catch-by-reference]
+  Allocated:   8000 bytes
+  Freed:       8000 bytes
+  Net usage:   0 bytes
+  Avg time:    6 μs
+
+[After: misc-throw-by-value-catch-by-reference]
+  Allocated:   4000 bytes
+  Freed:       4000 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[Before: misc-uniqueptr-reset-release]
+  Allocated:   4 bytes
+  Freed:       4 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: misc-uniqueptr-reset-release]
+  Allocated:   4 bytes
+  Freed:       4 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: modernize-avoid-c-arrays]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: modernize-avoid-c-arrays]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: modernize-make-shared]
+  Allocated:   32 bytes
+  Freed:       32 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: modernize-make-shared]
+  Allocated:   24 bytes
+  Freed:       24 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[Before: modernize-make-unique (ctor + new)]
+  Allocated:   8 bytes
+  Freed:       8 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: modernize-make-unique (ctor + new)]
+  Allocated:   8 bytes
+  Freed:       8 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: modernize-make-unique (reset + new)]
+  Allocated:   8 bytes
+  Freed:       8 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: modernize-make-unique (reset + new)]
+  Allocated:   8 bytes
+  Freed:       8 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: modernize-min-max-use-initializer-list]
+  Allocated:   160000 bytes
+  Freed:       160000 bytes
+  Net usage:   0 bytes
+  Avg time:    113 μs
+
+[After: modernize-min-max-use-initializer-list]
+  Allocated:   280000 bytes
+  Freed:       280000 bytes
+  Net usage:   0 bytes
+  Avg time:    120 μs
+
+[Fixed for Performance Considerations: modernize-min-max-use-initializer-list with std::ref]
+  Allocated:   160000 bytes
+  Freed:       160000 bytes
+  Net usage:   0 bytes
+  Avg time:    125 μs
+
+[Before: modernize-pass-by-value]
+  Allocated:   76 bytes
+  Freed:       76 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: modernize-pass-by-value]
+  Allocated:   57 bytes
+  Freed:       57 bytes
+  Net usage:   0 bytes
+  Avg time:    1 μs
+
+[Before: modernize-replace-auto-ptr]
+  Allocated:   4 bytes
+  Freed:       4 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: modernize-replace-auto-ptr]
+  Allocated:   4 bytes
+  Freed:       4 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: modernize-replace-disallow-copy-and-assign-macro]
+  Allocated:   40000 bytes
+  Freed:       0 bytes
+  Net usage:   40000 bytes
+  Avg time:    0 μs
+
+[After: modernize-replace-disallow-copy-and-assign-macro]
+  Allocated:   40000 bytes
+  Freed:       0 bytes
+  Net usage:   40000 bytes
+  Avg time:    0 μs
+
+[Before: modernize-return-braced-init-list]
+  Allocated:   40000 bytes
+  Freed:       0 bytes
+  Net usage:   40000 bytes
+  Avg time:    0 μs
+
+[After: modernize-return-braced-init-list]
+  Allocated:   40000 bytes
+  Freed:       0 bytes
+  Net usage:   40000 bytes
+  Avg time:    30 μs
+
+[Before: modernize-shrink-to-fit]
+  Allocated:   500000 bytes
+  Freed:       500000 bytes
+  Net usage:   0 bytes
+  Avg time:    612 μs
+
+[After: modernize-shrink-to-fit]
+  Allocated:   500000 bytes
+  Freed:       500000 bytes
+  Net usage:   0 bytes
+  Avg time:    594 μs
+
+[Before: modernize-use-bool-literals]
+  Allocated:   4 bytes
+  Freed:       0 bytes
+  Net usage:   4 bytes
+  Avg time:    0 μs
+
+[After: modernize-use-bool-literals]
+  Allocated:   4 bytes
+  Freed:       0 bytes
+  Net usage:   4 bytes
+  Avg time:    0 μs
+
+[Before: modernize-use-default-member-init]
+  Allocated:   16 bytes
+  Freed:       0 bytes
+  Net usage:   16 bytes
+  Avg time:    0 μs
+
+[After: modernize-use-default-member-init]
+  Allocated:   16 bytes
+  Freed:       0 bytes
+  Net usage:   16 bytes
+  Avg time:    0 μs
+
+[Before: modernize-use-emplace]
+  Allocated:   112 bytes
+  Freed:       112 bytes
+  Net usage:   0 bytes
+  Avg time:    4 μs
+
+[After: modernize-use-emplace]
+  Allocated:   112 bytes
+  Freed:       112 bytes
+  Net usage:   0 bytes
+  Avg time:    4 μs
+
+[Before: performance-enum-size]
+  Allocated:   8 bytes
+  Freed:       8 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: performance-enum-size]
+  Allocated:   2 bytes
+  Freed:       2 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: performance-for-range-copy]
+  Allocated:   2035001 bytes
+  Freed:       2035001 bytes
+  Net usage:   0 bytes
+  Avg time:    1076 μs
+
+[After: performance-for-range-copy]
+  Allocated:   1034001 bytes
+  Freed:       1034001 bytes
+  Net usage:   0 bytes
+  Avg time:    1260 μs
+
+[Before: performance-implicit-conversion-in-loop]
+  Allocated:   448 bytes
+  Freed:       448 bytes
+  Net usage:   0 bytes
+  Avg time:    7 μs
+
+[After: performance-implicit-conversion-in-loop]
+  Allocated:   288 bytes
+  Freed:       288 bytes
+  Net usage:   0 bytes
+  Avg time:    5 μs
+
+[Before: performance-inefficient-string-concatenation]
+  Allocated:   90974 bytes
+  Freed:       90974 bytes
+  Net usage:   0 bytes
+  Avg time:    125 μs
+
+[After: performance-inefficient-string-concatenation]
+  Allocated:   1896 bytes
+  Freed:       1896 bytes
+  Net usage:   0 bytes
+  Avg time:    167 μs
+
+[Before: performance-inefficient-vector-operation]
+  Allocated:   131068 bytes
+  Freed:       131068 bytes
+  Net usage:   0 bytes
+  Avg time:    123 μs
+
+[After: performance-inefficient-vector-operation]
+  Allocated:   40000 bytes
+  Freed:       40000 bytes
+  Net usage:   0 bytes
+  Avg time:    103 μs
+
+[Before: performance-move-const-arg]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: performance-move-const-arg]
+  Allocated:   0 bytes
+  Freed:       0 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[Before: performance-move-constructor-init]
+  Allocated:   640000 bytes
+  Freed:       640000 bytes
+  Net usage:   0 bytes
+  Avg time:    1694 μs
+
+[After: performance-move-constructor-init]
+  Allocated:   320000 bytes
+  Freed:       320000 bytes
+  Net usage:   0 bytes
+  Avg time:    875 μs
+
+[Before: performance-no-automatic-move]
+  Allocated:   8000 bytes
+  Freed:       8000 bytes
+  Net usage:   0 bytes
+  Avg time:    5 μs
+
+[After: performance-no-automatic-move]
+  Allocated:   4000 bytes
+  Freed:       4000 bytes
+  Net usage:   0 bytes
+  Avg time:    4 μs
+
+[Before: performance-unnecessary-copy-initialization]
+  Allocated:   30003 bytes
+  Freed:       20002 bytes
+  Net usage:   10001 bytes
+  Avg time:    1 μs
+
+[After: performance-unnecessary-copy-initialization]
+  Allocated:   10001 bytes
+  Freed:       0 bytes
+  Net usage:   10001 bytes
+  Avg time:    0 μs
+
+[Before: performance-unnecessary-value-param]
+  Allocated:   140002 bytes
+  Freed:       140002 bytes
+  Net usage:   0 bytes
+  Avg time:    36 μs
+
+[After: performance-unnecessary-value-param]
+  Allocated:   90001 bytes
+  Freed:       90001 bytes
+  Net usage:   0 bytes
+  Avg time:    29 μs
+
+[Before: readability-uniqueptr-delete-release]
+  Allocated:   40000 bytes
+  Freed:       40000 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs
+
+[After: readability-uniqueptr-delete-release]
+  Allocated:   40000 bytes
+  Freed:       40000 bytes
+  Net usage:   0 bytes
+  Avg time:    0 μs

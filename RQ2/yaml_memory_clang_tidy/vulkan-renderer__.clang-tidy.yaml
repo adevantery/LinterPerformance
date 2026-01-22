@@ -1,0 +1,26 @@
+Checks: abseil-redundant-strcat-calls,abseil-str-cat-append,altera-struct-pack-align,boost-use-to-string,bugprone-dynamic-static-initializers,bugprone-inaccurate-erase,bugprone-multiple-new-in-one-expression,bugprone-not-null-terminated-result,bugprone-optional-value-conversion,bugprone-sizeof-expression,bugprone-string-constructor,bugprone-suspicious-memset-usage,bugprone-suspicious-realloc-usage,bugprone-unhandled-self-assignment,bugprone-unique-ptr-array-mismatch,bugprone-unused-local-non-trivial-variable,bugprone-unused-return-value,cert-mem57-cpp,cppcoreguidelines-avoid-capturing-lambda-coroutines,cppcoreguidelines-no-malloc,cppcoreguidelines-prefer-member-initializer,cppcoreguidelines-pro-type-member-init,cppcoreguidelines-rvalue-reference-param-not-moved,cppcoreguidelines-slicing,cppcoreguidelines-special-member-functions,fuchsia-statically-constructed-objects,hicpp-ignored-remove-result,llvm-twine-local,misc-non-copyable-objects,misc-throw-by-value-catch-by-reference,modernize-make-shared,modernize-min-max-use-initializer-list,modernize-pass-by-value,modernize-replace-auto-ptr,modernize-shrink-to-fit,modernize-use-emplace,performance-enum-size,performance-for-range-copy,performance-implicit-conversion-in-loop,performance-inefficient-string-concatenation,performance-inefficient-vector-operation,performance-move-constructor-init,performance-no-automatic-move,performance-unnecessary-copy-initialization,performance-unnecessary-value-param
+FormatStyle: file
+HeaderFilterRegex: ^(?!.*vulkan-renderer/build).*
+ExtraArgs:
+- -std=c++20
+CheckOptions:
+- key: bugprone-argument-comment.CommentBoolLiterals
+  value: '0'
+- key: bugprone-assert-side-effect.AssertMacros
+  value: assert
+- key: bugprone-dangling-handle.HandleClasses
+  value: std::basic_string_view;std::experimental::basic_string_view
+- key: bugprone-dynamic-static-initializers.HeaderFileExtensions
+  value: ',h,hh,hpp,hxx'
+- key: bugprone-suspicious-string-compare.WarnOnImplicitComparison
+  value: '1'
+- key: cppcoreguidelines-explicit-virtual-functions.IgnoreDestructors
+  value: '1'
+- key: cppcoreguidelines-no-malloc.Allocations
+  value: ::malloc;::calloc
+- key: google-readability-function-size.StatementThreshold
+  value: '800'
+- key: readability-identifier-naming.FunctionCase
+  value: lower_case
+- key: readability-static-accessed-through-instance.NameSpecifierNestingThreshold
+  value: '3'

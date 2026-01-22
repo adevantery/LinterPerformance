@@ -1,0 +1,464 @@
+=== clang-tidy run for jacktrip ===
+
+--- File: documentation\documentation.cpp ---
+
+
+--- File: externals\oscpp\test\oscpp_autocheck.cpp ---
+3 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\externals\oscpp\test\oscpp_autocheck.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\externals\oscpp\test\oscpp_autocheck.cpp:608:5: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+  608 |     using namespace OSCPP::AST;
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\externals\oscpp\test\oscpp_autocheck.cpp:647:5: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+  647 |     using namespace OSCPP::AST;
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\externals\oscpp\test\oscpp_autocheck.cpp:648:5: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+  648 |     using namespace OSCPP::AutoCheck;
+      |     ^
+Found compiler error(s).
+
+--- File: faust-src\faust2header.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\faust-src\faust2header.cpp.
+Found compiler error(s).
+
+--- File: faust-src\minimal.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\faust-src\minimal.cpp.
+Found compiler error(s).
+
+--- File: src\Analyzer.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Analyzer.cpp.
+Found compiler error(s).
+
+--- File: src\AudioBridgeProcessor.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioBridgeProcessor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioBridgeProcessor.cpp:37:1: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+   37 | using namespace std;
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\AudioInterface.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioInterface.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\AudioSocket.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioSocket.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioSocket.cpp:48:1: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+   48 | using namespace std;
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\AudioTester.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioTester.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\Auth.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Auth.cpp.
+Found compiler error(s).
+
+--- File: src\Compressor.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Compressor.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\DataProtocol.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\DataProtocol.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\JackAudioInterface.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JackAudioInterface.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\JackTrip.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JackTrip.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\JackTripWorker.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JackTripWorker.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\jacktrip_globals.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\jacktrip_globals.cpp.
+Found compiler error(s).
+
+--- File: src\JitterBuffer.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JitterBuffer.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\JMess.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JMess.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\Limiter.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Limiter.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\LoopBack.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\LoopBack.cpp.
+Found compiler error(s).
+
+--- File: src\main.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\main.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\Meter.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Meter.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\Monitor.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Monitor.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\OscServer.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\OscServer.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\OscServer.cpp:41:1: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+   41 | using namespace std;
+      | ^
+Found compiler error(s).
+
+--- File: src\PacketHeader.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\PacketHeader.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\Patcher.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Patcher.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ProcessPlugin.cpp ---
+
+
+--- File: src\QtStaticPlugins.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\QtStaticPlugins.cpp.
+Found compiler error(s).
+
+--- File: src\Regulator.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\Reverb.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Reverb.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\RingBuffer.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\RingBuffer.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\RtAudioInterface.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\RtAudioInterface.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\SampleRateConverter.cpp ---
+1 warning generated.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\SampleRateConverter.cpp:43:1: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+   43 | using namespace std;
+      | ^
+
+--- File: src\Settings.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Settings.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\SocketClient.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\SocketClient.cpp.
+Found compiler error(s).
+
+--- File: src\SocketServer.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\SocketServer.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\SocketServer.cpp:44:1: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+   44 | using namespace std;
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\SslServer.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\SslServer.cpp.
+Found compiler error(s).
+
+--- File: src\StereoToMono.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\StereoToMono.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\Tone.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Tone.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\UdpDataProtocol.cpp ---
+3 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\UdpDataProtocol.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\UdpDataProtocol.cpp:54:10: warning: inclusion of deprecated C++ header 'stdio.h'; consider using 'cstdio' instead [modernize-deprecated-headers]
+   54 | #include <stdio.h>
+      |          ^~~~~~~~~
+      |          <cstdio>
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\UdpHubListener.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\UdpHubListener.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\UserInterface.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\UserInterface.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\Volume.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Volume.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\auv2\JackTripAU.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\auv2\JackTripAU.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\auv2\JackTripAU.cpp:40:1: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+   40 | using namespace std;
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\dblsqd\feed.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\dblsqd\feed.cpp.
+Found compiler error(s).
+
+--- File: src\dblsqd\release.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\dblsqd\release.cpp.
+Found compiler error(s).
+
+--- File: src\dblsqd\semver.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\dblsqd\semver.cpp.
+Found compiler error(s).
+
+--- File: src\dblsqd\update_dialog.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\dblsqd\update_dialog.cpp.
+Found compiler error(s).
+
+--- File: src\gui\about.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\about.cpp.
+Found compiler error(s).
+
+--- File: src\gui\messageDialog.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\messageDialog.cpp.
+Found compiler error(s).
+
+--- File: src\gui\qjacktrip.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\qjacktrip.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\gui\textbuf.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\textbuf.cpp.
+Found compiler error(s).
+
+--- File: src\gui\vuMeter.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\vuMeter.cpp.
+Found compiler error(s).
+
+--- File: src\vs\virtualstudio.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\virtualstudio.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vs\vsApi.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsApi.cpp.
+Found compiler error(s).
+
+--- File: src\vs\vsAudio.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsAudio.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vs\vsAuth.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsAuth.cpp.
+Found compiler error(s).
+
+--- File: src\vs\vsDeeplink.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsDeeplink.cpp.
+Found compiler error(s).
+
+--- File: src\vs\vsDevice.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsDevice.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vs\vsDeviceCodeFlow.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsDeviceCodeFlow.cpp.
+Found compiler error(s).
+
+--- File: src\vs\vsPermissions.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsPermissions.cpp.
+Found compiler error(s).
+
+--- File: src\vs\vsPing.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsPing.cpp.
+Found compiler error(s).
+
+--- File: src\vs\vsPinger.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsPinger.cpp.
+Found compiler error(s).
+
+--- File: src\vs\vsQuickView.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsQuickView.cpp.
+Found compiler error(s).
+
+--- File: src\vs\vsServerInfo.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsServerInfo.cpp.
+Found compiler error(s).
+
+--- File: src\vs\vsWebSocket.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsWebSocket.cpp.
+Found compiler error(s).
+
+--- File: src\vs\WebSocketTransport.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\WebSocketTransport.cpp.
+Found compiler error(s).
+
+--- File: src\vst3\JackTripVSTController.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vst3\JackTripVSTController.cpp.
+Found compiler error(s).
+
+--- File: src\vst3\JackTripVSTEntry.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vst3\JackTripVSTEntry.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vst3\JackTripVSTProcessor.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vst3\JackTripVSTProcessor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vst3\JackTripVSTProcessor.cpp:41:1: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+   41 | using namespace std;
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: tests\audio_socket_test.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\tests\audio_socket_test.cpp.
+Found compiler error(s).
+
+--- File: tests\jacktrip_tests.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\tests\jacktrip_tests.cpp.
+Found compiler error(s).
+
+--- File: win\uninstall_old_jacktrip.cpp ---
+

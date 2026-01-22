@@ -1,0 +1,1754 @@
+=== clang-tidy run for vulkan-renderer ===
+
+--- File: benchmarks\engine_benchmark_main.cpp ---
+58202 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\benchmarks\engine_benchmark_main.cpp.
+Suppressed 58202 warnings (58202 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: benchmarks\world\cube_collision.cpp ---
+3 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\benchmarks\world\cube_collision.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\benchmarks\world\cube_collision.cpp:8:6: warning: function 'CubeCollision' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+    8 | void CubeCollision(benchmark::State &state) {
+      |      ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\benchmarks\world\cube_collision.cpp:21:11: warning: variable 'CubeCollision' is non-const and globally accessible, consider making it const [cppcoreguidelines-avoid-non-const-global-variables]
+   21 | BENCHMARK(CubeCollision);
+      |           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\benchmarks\world\cube_collision.cpp:21:11: warning: variable 'CubeCollision' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   21 | BENCHMARK(CubeCollision);
+      |           ^
+      | static 
+Found compiler error(s).
+
+--- File: example-app\application.cpp ---
+45908 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:26:1: warning: included header string_view is not used directly [misc-include-cleaner]
+   26 | #include <string_view>
+      | ^~~~~~~~~~~~~~~~~~~~~~
+   27 | #include <toml++/toml.hpp>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:31:1: warning: do not use namespace using-directives; use using-declarations instead [google-build-using-namespace]
+   31 | using namespace inexor::vulkan_renderer;
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:37:10: warning: no header providing "std::ifstream" is directly included [misc-include-cleaner]
+   20 |     std::ifstream toml_file(file_name, std::ios::in);
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:54:33: warning: repeated branch body in conditional chain [bugprone-branch-clone]
+   54 |     if (wnd_mode == "windowed") {
+      |                                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:56:6: note: end of the original
+   56 |     } else if (wnd_mode == "windowed_fullscreen") {
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:56:51: note: clone 1 starts here
+   56 |     } else if (wnd_mode == "windowed_fullscreen") {
+      |                                                   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:58:42: note: clone 2 starts here
+   58 |     } else if (wnd_mode == "fullscreen") {
+      |                                          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:60:12: note: clone 3 starts here
+   60 |     } else {
+      |            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:65:77: warning: 1280 is a magic number; consider replacing it with a named constant [cppcoreguidelines-avoid-magic-numbers]
+   65 |     m_window_width = config_file["application"]["window"]["width"].value_or(1280);
+      |                                                                             ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:66:79: warning: 720 is a magic number; consider replacing it with a named constant [cppcoreguidelines-avoid-magic-numbers]
+   66 |     m_window_height = config_file["application"]["window"]["height"].value_or(720);
+      |                                                                               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:136:64: warning: 2 adjacent parameters of 'validation_layer_debug_messenger_callback' of similar type ('const int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  136 | VkBool32 ExampleApp::validation_layer_debug_messenger_callback(const VkDebugUtilsMessageSeverityFlagBitsEXT severity,
+      |                                                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  137 |                                                                const VkDebugUtilsMessageTypeFlagsEXT type,
+      |                                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:136:109: note: the first parameter in the range is 'severity'
+  136 | VkBool32 ExampleApp::validation_layer_debug_messenger_callback(const VkDebugUtilsMessageSeverityFlagBitsEXT severity,
+      |                                                                                                             ^~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:137:102: note: the last parameter in the range is 'type'
+  137 |                                                                const VkDebugUtilsMessageTypeFlagsEXT type,
+      |                                                                                                      ^~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:139:70: warning: parameter 'user_data' is unused [misc-unused-parameters]
+  139 |                                                                void *user_data) {
+      |                                                                      ^~~~~~~~~
+      |                                                                       /*user_data*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:141:69: warning: repeated branch body in conditional chain [bugprone-branch-clone]
+  141 |     if (severity & VK_DEBUG_UTILS_MESSAGE_SEVERITY_VERBOSE_BIT_EXT) {
+      |                                                                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:143:6: note: end of the original
+  143 |     } else if (severity & VK_DEBUG_UTILS_MESSAGE_SEVERITY_INFO_BIT_EXT) {
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:143:73: note: clone 1 starts here
+  143 |     } else if (severity & VK_DEBUG_UTILS_MESSAGE_SEVERITY_INFO_BIT_EXT) {
+      |                                                                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:145:76: note: clone 2 starts here
+  145 |     } else if (severity & VK_DEBUG_UTILS_MESSAGE_SEVERITY_WARNING_BIT_EXT) {
+      |                                                                            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:147:74: note: clone 3 starts here
+  147 |     } else if (severity & VK_DEBUG_UTILS_MESSAGE_SEVERITY_ERROR_BIT_EXT) {
+      |                                                                          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:204:71: warning: 2 adjacent parameters of 'operator()' of similar type ('int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  204 |     auto lambda_frame_buffer_resize_callback = [](GLFWwindow *window, int width, int height) {
+      |                                                                       ^~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:204:75: note: the first parameter in the range is 'width'
+  204 |     auto lambda_frame_buffer_resize_callback = [](GLFWwindow *window, int width, int height) {
+      |                                                                           ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:204:86: note: the last parameter in the range is 'height'
+  204 |     auto lambda_frame_buffer_resize_callback = [](GLFWwindow *window, int width, int height) {
+      |                                                                                      ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:271:1: warning: constructor does not initialize these fields: m_vertex_shader_files, m_fragment_shader_files, m_texture_files, m_gltf_model_files, m_shader_stages, m_window_title, m_textures, m_worlds, m_input [cppcoreguidelines-pro-type-member-init,hicpp-member-init]
+  271 | ExampleApp::ExampleApp(int argc, char **argv) {
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:285:10: warning: no header providing "std::uint32_t" is directly included [misc-include-cleaner]
+   20 |     std::uint32_t max_fps = FPSLimiter::DEFAULT_FPS;
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:285:19: warning: variable 'max_fps' is not initialized [cppcoreguidelines-init-variables]
+  285 |     std::uint32_t max_fps = FPSLimiter::DEFAULT_FPS;
+      |                   ^                                
+      |                                                     = 0
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:321:15: warning: no header providing "std::size_t" is directly included [misc-include-cleaner]
+   20 |     for (std::size_t index = 0; index < glfw_extension_count; index++) {
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:355:5: warning: if with identical then and else branches [bugprone-branch-clone]
+  355 |     if (m_vsync_enabled) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:357:7: note: else branch starts here
+  357 |     } else {
+      |       ^
+Suppressed 45892 warnings (45892 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: example-app\main.cpp ---
+48873 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\main.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\main.cpp:3:1: warning: included header stdexcept is not used directly [misc-include-cleaner]
+    3 | #include <stdexcept>
+      | ^~~~~~~~~~~~~~~~~~~~
+    4 | 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\main.cpp:9:25: warning: no header providing "std::exception" is directly included [misc-include-cleaner]
+    3 | #include <stdexcept>
+    4 | 
+    5 | int main(int argc, char *argv[]) {
+    6 |     try {
+    7 |         auto renderer = std::make_unique<inexor::example_app::ExampleApp>(argc, argv);
+    8 |         renderer->run();
+    9 |     } catch (const std::exception &exception) {
+      |                         ^
+Suppressed 48871 warnings (48871 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: example-app\renderer.cpp ---
+44956 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\renderer.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\renderer.cpp:4:1: warning: included header standard_ubo.hpp is not used directly [misc-include-cleaner]
+    4 | #include "standard_ubo.hpp"
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+    5 | 
+Suppressed 44956 warnings (44955 in non-user code, 1 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\imgui.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\imgui.cpp.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\render_graph.cpp ---
+46144 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\render_graph.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\render_graph.cpp:12:1: warning: included header array is not used directly [misc-include-cleaner]
+   12 | #include <array>
+      | ^~~~~~~~~~~~~~~~
+   13 | #include <cassert>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\render_graph.cpp:14:1: warning: included header functional is not used directly [misc-include-cleaner]
+   14 | #include <functional>
+      | ^~~~~~~~~~~~~~~~~~~~~
+   15 | #include <utility>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\render_graph.cpp:15:1: warning: included header utility is not used directly [misc-include-cleaner]
+   15 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+   16 | 
+Suppressed 46141 warnings (46141 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\input\gamepad_data.cpp ---
+49718 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\input\gamepad_data.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\input\gamepad_data.cpp:3:1: warning: included header mutex is not used directly [misc-include-cleaner]
+    3 | #include <mutex>
+      | ^~~~~~~~~~~~~~~~
+    4 | 
+Suppressed 49717 warnings (49717 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\input\input.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\input\input.cpp.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\input\keyboard_mouse_data.cpp ---
+49727 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\input\keyboard_mouse_data.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\input\keyboard_mouse_data.cpp:4:1: warning: included header mutex is not used directly [misc-include-cleaner]
+    4 | #include <mutex>
+      | ^~~~~~~~~~~~~~~~
+    5 | 
+Suppressed 49726 warnings (49726 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\octree\collision.cpp ---
+31588 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision.cpp:8:1: warning: included header array is not used directly [misc-include-cleaner]
+    8 | #include <array>
+      | ^~~~~~~~~~~~~~~~
+    9 | #include <limits>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision.cpp:9:1: warning: included header limits is not used directly [misc-include-cleaner]
+    9 | #include <limits>
+      | ^~~~~~~~~~~~~~~~~
+   10 | 
+Suppressed 31586 warnings (31586 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\octree\collision_query.cpp ---
+12 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:10:6: warning: function 'ray_box_collision' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   10 | bool ray_box_collision(const std::array<glm::vec3, 2> &box_bounds, const glm::vec3 &position,
+      |      ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:10:24: warning: 3 adjacent parameters of 'ray_box_collision' of similar type ('const int &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   10 | bool ray_box_collision(const std::array<glm::vec3, 2> &box_bounds, const glm::vec3 &position,
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   11 |                        const glm::vec3 &direction) {
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:10:56: note: the first parameter in the range is 'box_bounds'
+   10 | bool ray_box_collision(const std::array<glm::vec3, 2> &box_bounds, const glm::vec3 &position,
+      |                                                        ^~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:11:41: note: the last parameter in the range is 'direction'
+   11 |                        const glm::vec3 &direction) {
+      |                                         ^~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:17:11: warning: variable 'tmin' is not initialized [cppcoreguidelines-init-variables]
+    5 | #include <glm/gtx/intersect.hpp>
+    6 | #include <glm/gtx/norm.hpp>
+    7 | 
+    8 | namespace inexor::vulkan_renderer::octree {
+    9 | 
+   10 | bool ray_box_collision(const std::array<glm::vec3, 2> &box_bounds, const glm::vec3 &position,
+   11 |                        const glm::vec3 &direction) {
+   12 |     glm::vec3 inverse_dir{1 / direction.x, 1 / direction.y, 1 / direction.z};
+   13 |     std::array<std::int32_t, 3> sign{static_cast<std::int32_t>(inverse_dir.x < 0),
+   14 |                                      static_cast<std::int32_t>(inverse_dir.y < 0),
+   15 |                                      static_cast<std::int32_t>(inverse_dir.z < 0)};
+   16 | 
+   17 |     float tmin{(box_bounds[sign[0]].x - position.x) * inverse_dir.x};
+      |           ^                                                         
+      |                                                                      = NAN
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:18:11: warning: variable 'tmax' is not initialized [cppcoreguidelines-init-variables]
+   18 |     float tmax{(box_bounds[1 - sign[0]].x - position.x) * inverse_dir.x};
+      |           ^                                                             
+      |                                                                          = NAN
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:19:11: warning: variable 'tymin' is not initialized [cppcoreguidelines-init-variables]
+   19 |     float tymin{(box_bounds[sign[1]].y - position.y) * inverse_dir.y};
+      |           ^                                                          
+      |                                                                       = NAN
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:20:11: warning: variable 'tymax' is not initialized [cppcoreguidelines-init-variables]
+   20 |     float tymax{(box_bounds[1 - sign[1]].y - position.y) * inverse_dir.y};
+      |           ^                                                              
+      |                                                                           = NAN
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:32:11: warning: variable 'tzmin' is not initialized [cppcoreguidelines-init-variables]
+   32 |     float tzmin{(box_bounds[sign[2]].z - position.z) * inverse_dir.z};
+      |           ^                                                          
+      |                                                                       = NAN
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:33:11: warning: variable 'tzmax' is not initialized [cppcoreguidelines-init-variables]
+   33 |     float tzmax{(box_bounds[1 - sign[2]].z - position.z) * inverse_dir.z};
+      |           ^                                                              
+      |                                                                           = NAN
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:38:39: warning: function 'ray_cube_collision_check' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   38 | std::optional<RayCubeCollision<Cube>> ray_cube_collision_check(const Cube &cube, const glm::vec3 pos,
+      |                                       ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:38:64: warning: 4 adjacent parameters of 'ray_cube_collision_check' of similar type are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   38 | std::optional<RayCubeCollision<Cube>> ray_cube_collision_check(const Cube &cube, const glm::vec3 pos,
+      |                                                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   39 |                                                                const glm::vec3 dir,
+      |                                                                ~~~~~~~~~~~~~~~~~~~~
+   40 |                                                                const std::optional<std::uint32_t> max_depth) {
+      |                                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:38:76: note: the first parameter in the range is 'cube'
+   38 | std::optional<RayCubeCollision<Cube>> ray_cube_collision_check(const Cube &cube, const glm::vec3 pos,
+      |                                                                            ^~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:40:99: note: the last parameter in the range is 'max_depth'
+   40 |                                                                const std::optional<std::uint32_t> max_depth) {
+      |                                                                                                   ^~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:38:82: note: 'const int &' and 'const int' parameters accept and bind the same kind of values
+   38 | std::optional<RayCubeCollision<Cube>> ray_cube_collision_check(const Cube &cube, const glm::vec3 pos,
+      |                                                                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:74:15: warning: variable 'm_nearest_square_distance' is not initialized [cppcoreguidelines-init-variables]
+   74 |         float m_nearest_square_distance = std::numeric_limits<float>::max();
+      |               ^                                                            
+      |                                                                             = NAN
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp:92:38: warning: 8 is a magic number; consider replacing it with a named constant [cppcoreguidelines-avoid-magic-numbers]
+   92 |         for (std::int32_t i = 0; i < 8; i++) {
+      |                                      ^
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\octree\cube.cpp ---
+45776 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\cube.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\cube.cpp:9:6: warning: function 'swap' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+    9 | void swap(inexor::vulkan_renderer::octree::Cube &lhs, inexor::vulkan_renderer::octree::Cube &rhs) noexcept {
+      |      ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\cube.cpp:93:23: warning: function 'create_random_world' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   93 | std::shared_ptr<Cube> create_random_world(std::uint32_t max_depth, const glm::vec3 &position,
+      |                       ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\cube.cpp:93:43: warning: 3 adjacent parameters of 'create_random_world' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   93 | std::shared_ptr<Cube> create_random_world(std::uint32_t max_depth, const glm::vec3 &position,
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   94 |                                           const std::optional<std::uint32_t> seed) {
+      |                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\cube.cpp:93:57: note: the first parameter in the range is 'max_depth'
+   93 | std::shared_ptr<Cube> create_random_world(std::uint32_t max_depth, const glm::vec3 &position,
+      |                                                         ^~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\cube.cpp:94:78: note: the last parameter in the range is 'seed'
+   94 |                                           const std::optional<std::uint32_t> seed) {
+      |                                                                              ^~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\cube.cpp:93:43: note: 
+   93 | std::shared_ptr<Cube> create_random_world(std::uint32_t max_depth, const glm::vec3 &position,
+      |                                           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\cube.cpp:93:68: note: 'std::uint32_t' and 'const int &' parameters accept and bind the same kind of values
+   93 | std::shared_ptr<Cube> create_random_world(std::uint32_t max_depth, const glm::vec3 &position,
+      |                                                                    ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\cube.cpp:93:68: note: 'std::uint32_t' and 'const int &' may be implicitly converted: 'std::uint32_t' (as 'unsigned int') -> 'const int &' (as 'int'), 'const int &' (as 'int') -> 'std::uint32_t' (as 'unsigned int')
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\cube.cpp:94:43: note: 'const int &' and 'const int' parameters accept and bind the same kind of values
+   94 |                                           const std::optional<std::uint32_t> seed) {
+      |                                           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\cube.cpp:93:48: warning: no header providing "std::uint32_t" is directly included [misc-include-cleaner]
+    6 | std::shared_ptr<Cube> create_random_world(std::uint32_t max_depth, const glm::vec3 &position,
+      |                                                ^
+Suppressed 45772 warnings (45772 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\octree\indentation.cpp ---
+45849 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\indentation.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\indentation.cpp:3:1: warning: included header algorithm is not used directly [misc-include-cleaner]
+    3 | #include <algorithm>
+      | ^~~~~~~~~~~~~~~~~~~~
+    4 | #include <array>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\indentation.cpp:4:1: warning: included header array is not used directly [misc-include-cleaner]
+    4 | #include <array>
+      | ^~~~~~~~~~~~~~~~
+    5 | #include <cassert>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\indentation.cpp:6:1: warning: included header cmath is not used directly [misc-include-cleaner]
+    6 | #include <cmath>
+      | ^~~~~~~~~~~~~~~~
+    7 | 
+Suppressed 45846 warnings (45846 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\octree\serialization\byte_stream.cpp ---
+58731 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\serialization\byte_stream.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\serialization\byte_stream.cpp:5:1: warning: included header fstream is not used directly [misc-include-cleaner]
+    5 | #include <fstream>
+      | ^~~~~~~~~~~~~~~~~~
+    6 | 
+Suppressed 58730 warnings (58730 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\octree\serialization\nxoc_parser.cpp ---
+45773 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\serialization\nxoc_parser.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\serialization\nxoc_parser.cpp:6:1: warning: included header functional is not used directly [misc-include-cleaner]
+    6 | #include <functional>
+      | ^~~~~~~~~~~~~~~~~~~~~
+    7 | 
+Suppressed 45772 warnings (45772 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\tools\camera.cpp ---
+44092 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\camera.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\camera.cpp:3:1: warning: included header algorithm is not used directly [misc-include-cleaner]
+    3 | #include <algorithm>
+      | ^~~~~~~~~~~~~~~~~~~~
+    4 | #include <glm/common.hpp>
+Suppressed 44091 warnings (44091 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\tools\device_info.cpp ---
+7197 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:15:12: warning: function 'build_device_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   15 | DeviceInfo build_device_info(const VkPhysicalDevice physical_device, const VkSurfaceKHR surface) {
+      |            ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:15:30: warning: 2 adjacent parameters of 'build_device_info' of similar type ('const int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   15 | DeviceInfo build_device_info(const VkPhysicalDevice physical_device, const VkSurfaceKHR surface) {
+      |                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:15:53: note: the first parameter in the range is 'physical_device'
+   15 | DeviceInfo build_device_info(const VkPhysicalDevice physical_device, const VkSurfaceKHR surface) {
+      |                                                     ^~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:15:89: note: the last parameter in the range is 'surface'
+   15 | DeviceInfo build_device_info(const VkPhysicalDevice physical_device, const VkSurfaceKHR surface) {
+      |                                                                                         ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:45:16: warning: variable 'is_swapchain_supported' is not initialized [cppcoreguidelines-init-variables]
+   45 |     const bool is_swapchain_supported =
+      |                ^
+   46 |         surface == nullptr || is_extension_supported(extensions, VK_KHR_SWAPCHAIN_EXTENSION_NAME);
+      |                                                                
+      |                                                                 = false
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:60:6: warning: function 'compare_physical_devices' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   60 | bool compare_physical_devices(const VkPhysicalDeviceFeatures &required_features,
+      |      ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:60:31: warning: 2 adjacent parameters of 'compare_physical_devices' of similar type are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   60 | bool compare_physical_devices(const VkPhysicalDeviceFeatures &required_features,
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   61 |                               const std::span<const char *> required_extensions, const DeviceInfo &lhs,
+      |                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:60:63: note: the first parameter in the range is 'required_features'
+   60 | bool compare_physical_devices(const VkPhysicalDeviceFeatures &required_features,
+      |                                                               ^~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:61:61: note: the last parameter in the range is 'required_extensions'
+   61 |                               const std::span<const char *> required_extensions, const DeviceInfo &lhs,
+      |                                                             ^~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:61:31: note: 'const int &' and 'const int' parameters accept and bind the same kind of values
+   61 |                               const std::span<const char *> required_extensions, const DeviceInfo &lhs,
+      |                               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:79:15: warning: function 'device_type_rating' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   79 | std::uint32_t device_type_rating(const DeviceInfo &info) {
+      |               ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:90:23: warning: function 'get_device_features_as_vector' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   90 | std::vector<VkBool32> get_device_features_as_vector(const VkPhysicalDeviceFeatures &features) {
+      |                       ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:96:13: warning: function 'get_physical_device_name' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   96 | std::string get_physical_device_name(const VkPhysicalDevice physical_device) {
+      |             ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:103:6: warning: function 'is_gpu_suitable' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  103 | bool is_gpu_suitable(const DeviceInfo &info, const VkPhysicalDeviceFeatures &required_features,
+      |      ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:103:22: warning: 3 adjacent parameters of 'is_gpu_suitable' of similar type are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  103 | bool is_gpu_suitable(const DeviceInfo &info, const VkPhysicalDeviceFeatures &required_features,
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  104 |                      const std::span<const char *> required_extensions, const bool print_info) {
+      |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:103:40: note: the first parameter in the range is 'info'
+  103 | bool is_gpu_suitable(const DeviceInfo &info, const VkPhysicalDeviceFeatures &required_features,
+      |                                        ^~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:104:52: note: the last parameter in the range is 'required_extensions'
+  104 |                      const std::span<const char *> required_extensions, const bool print_info) {
+      |                                                    ^~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:104:22: note: 'const int &' and 'const int' parameters accept and bind the same kind of values
+  104 |                      const std::span<const char *> required_extensions, const bool print_info) {
+      |                      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:129:6: warning: function 'is_extension_supported' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  129 | bool is_extension_supported(const std::vector<VkExtensionProperties> &extensions, const std::string &extension_name) {
+      |      ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:129:29: warning: 2 adjacent parameters of 'is_extension_supported' of similar type ('const int &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  129 | bool is_extension_supported(const std::vector<VkExtensionProperties> &extensions, const std::string &extension_name) {
+      |                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:129:71: note: the first parameter in the range is 'extensions'
+  129 | bool is_extension_supported(const std::vector<VkExtensionProperties> &extensions, const std::string &extension_name) {
+      |                                                                       ^~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:129:102: note: the last parameter in the range is 'extension_name'
+  129 | bool is_extension_supported(const std::vector<VkExtensionProperties> &extensions, const std::string &extension_name) {
+      |                                                                                                      ^~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:135:18: warning: variable 'pick_best_physical_device' is non-const and globally accessible, consider making it const [cppcoreguidelines-avoid-non-const-global-variables]
+  135 | VkPhysicalDevice pick_best_physical_device(std::vector<DeviceInfo> &&physical_device_infos,
+      |                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:135:18: warning: variable 'pick_best_physical_device' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  135 | VkPhysicalDevice pick_best_physical_device(std::vector<DeviceInfo> &&physical_device_infos,
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:150:18: warning: function 'pick_best_physical_device' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  150 | VkPhysicalDevice pick_best_physical_device(const Instance &inst, const VkSurfaceKHR surface,
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:150:44: warning: 4 adjacent parameters of 'pick_best_physical_device' of similar type are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  150 | VkPhysicalDevice pick_best_physical_device(const Instance &inst, const VkSurfaceKHR surface,
+      |                                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  151 |                                            const VkPhysicalDeviceFeatures &required_features,
+      |                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  152 |                                            const std::span<const char *> required_extensions) {
+      |                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:150:60: note: the first parameter in the range is 'inst'
+  150 | VkPhysicalDevice pick_best_physical_device(const Instance &inst, const VkSurfaceKHR surface,
+      |                                                            ^~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:152:74: note: the last parameter in the range is 'required_extensions'
+  152 |                                            const std::span<const char *> required_extensions) {
+      |                                                                          ^~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp:150:66: note: 'const int &' and 'const int' parameters accept and bind the same kind of values
+  150 | VkPhysicalDevice pick_best_physical_device(const Instance &inst, const VkSurfaceKHR surface,
+      |                                                                  ^
+Suppressed 7181 warnings (7181 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\tools\enumerate.cpp ---
+5265 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp:9:36: warning: function 'get_extension_properties' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+    9 | std::vector<VkExtensionProperties> get_extension_properties(const VkPhysicalDevice physical_device) {
+      |                                    ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp:32:36: warning: function 'get_instance_extensions' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   32 | std::vector<VkExtensionProperties> get_instance_extensions() {
+      |                                    ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp:63:32: warning: function 'get_instance_layers' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   63 | std::vector<VkLayerProperties> get_instance_layers() {
+      |                                ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp:93:31: warning: function 'get_physical_devices' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   93 | std::vector<VkPhysicalDevice> get_physical_devices(const VkInstance inst) {
+      |                               ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp:113:38: warning: function 'get_queue_family_properties' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  113 | std::vector<VkQueueFamilyProperties> get_queue_family_properties(const VkPhysicalDevice physical_device) {
+      |                                      ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp:128:33: warning: function 'get_surface_formats' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  128 | std::vector<VkSurfaceFormatKHR> get_surface_formats(const VkPhysicalDevice physical_device,
+      |                                 ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp:128:53: warning: 2 adjacent parameters of 'get_surface_formats' of similar type ('const int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  128 | std::vector<VkSurfaceFormatKHR> get_surface_formats(const VkPhysicalDevice physical_device,
+      |                                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  129 |                                                     const VkSurfaceKHR surface) {
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp:128:76: note: the first parameter in the range is 'physical_device'
+  128 | std::vector<VkSurfaceFormatKHR> get_surface_formats(const VkPhysicalDevice physical_device,
+      |                                                                            ^~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp:129:72: note: the last parameter in the range is 'surface'
+  129 |                                                     const VkSurfaceKHR surface) {
+      |                                                                        ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp:150:31: warning: function 'get_surface_present_modes' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  150 | std::vector<VkPresentModeKHR> get_surface_present_modes(const VkPhysicalDevice physical_device,
+      |                               ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp:150:57: warning: 2 adjacent parameters of 'get_surface_present_modes' of similar type ('const int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  150 | std::vector<VkPresentModeKHR> get_surface_present_modes(const VkPhysicalDevice physical_device,
+      |                                                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  151 |                                                         const VkSurfaceKHR surface) {
+      |                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp:150:80: note: the first parameter in the range is 'physical_device'
+  150 | std::vector<VkPresentModeKHR> get_surface_present_modes(const VkPhysicalDevice physical_device,
+      |                                                                                ^~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp:151:76: note: the last parameter in the range is 'surface'
+  151 |                                                         const VkSurfaceKHR surface) {
+      |                                                                            ^~~~~~~
+Suppressed 5256 warnings (5256 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\tools\exception.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\exception.cpp.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\tools\file.cpp ---
+97400 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\file.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\file.cpp:3:1: warning: included header algorithm is not used directly [misc-include-cleaner]
+    3 | #include <algorithm>
+      | ^~~~~~~~~~~~~~~~~~~~
+    4 | #include <cassert>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\file.cpp:5:1: warning: included header filesystem is not used directly [misc-include-cleaner]
+    5 | #include <filesystem>
+      | ^~~~~~~~~~~~~~~~~~~~~
+    6 | #include <fstream>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\file.cpp:10:6: warning: no header providing "std::string" is directly included [misc-include-cleaner]
+    7 | 
+    8 | namespace inexor::vulkan_renderer::tools {
+    9 | 
+   10 | std::string get_file_extension_lowercase(const std::string &file_name) {
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\file.cpp:10:13: warning: function 'get_file_extension_lowercase' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   10 | std::string get_file_extension_lowercase(const std::string &file_name) {
+      |             ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\file.cpp:27:19: warning: function 'read_file_binary_data' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   27 | std::vector<char> read_file_binary_data(const std::string &file_name) {
+      |                   ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\file.cpp:33:20: warning: no header providing "std::runtime_error" is directly included [misc-include-cleaner]
+    7 |         throw std::runtime_error("Error: Could not open file " + file_name + "!");
+      |                    ^
+Suppressed 97394 warnings (97394 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\tools\fps_limiter.cpp ---
+44092 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\fps_limiter.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\fps_limiter.cpp:3:1: warning: included header algorithm is not used directly [misc-include-cleaner]
+    3 | #include <algorithm>
+      | ^~~~~~~~~~~~~~~~~~~~
+    4 | 
+Suppressed 44091 warnings (44091 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\tools\queue_selection.cpp ---
+46115 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\queue_selection.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\queue_selection.cpp:5:1: warning: included header algorithm is not used directly [misc-include-cleaner]
+    5 | #include <algorithm>
+      | ^~~~~~~~~~~~~~~~~~~~
+    6 | #include <set>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\queue_selection.cpp:6:1: warning: included header set is not used directly [misc-include-cleaner]
+    6 | #include <set>
+      | ^~~~~~~~~~~~~~
+    7 | 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\queue_selection.cpp:10:28: warning: function 'determine_queue_family_indices' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   10 | QueueFamilyIndexCandidates determine_queue_family_indices(const std::vector<VkQueueFamilyProperties> &props) {
+      |                            ^
+      | static 
+Suppressed 46112 warnings (46112 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\tools\random.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\random.cpp.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\tools\representation.cpp ---
+69725 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:3:1: warning: included header array is not used directly [misc-include-cleaner]
+    3 | #include <array>
+      | ^~~~~~~~~~~~~~~~
+    4 | #include <cassert>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:5:1: warning: included header format is not used directly [misc-include-cleaner]
+    5 | #include <format>
+      | ^~~~~~~~~~~~~~~~~
+    6 | 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:15:18: warning: function 'as_string' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   15 | std::string_view as_string(const VkColorSpaceKHR color_space) {
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:60:18: warning: function 'as_string' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   60 | std::string_view as_string(const VkCompositeAlphaFlagBitsKHR flag) {
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:79:18: warning: function 'as_string' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   79 | std::string_view as_string(const VkFormat format) {
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:572:18: warning: function 'as_string' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  572 | std::string_view as_string(const VkImageUsageFlagBits img_usage_flag_bits) {
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:599:18: warning: function 'as_string' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  599 | std::string_view as_string(const VkMemoryPropertyFlagBits mem_prop_flag_bit) {
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:628:18: warning: function 'as_string' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  628 | std::string_view as_string(const VkMemoryHeapFlagBits mem_heap_flag_bit) {
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:645:18: warning: function 'as_string' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  645 | std::string_view as_string(const VkPhysicalDeviceType gpu_type) {
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:666:18: warning: function 'as_string' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  666 | std::string_view as_string(const VkPresentModeKHR present_mode) {
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:689:18: warning: function 'as_string' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  689 | std::string_view as_string(const VkQueueFlagBits queue_flag_bit) {
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:714:18: warning: function 'as_string' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  714 | std::string_view as_string(const VkResult result) {
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:785:18: warning: function 'as_string' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  785 | std::string_view as_string(const VkSurfaceTransformFlagBitsKHR flag) {
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:810:18: warning: function 'get_device_feature_description' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  810 | std::string_view get_device_feature_description(const std::size_t index) {
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:810:60: warning: no header providing "std::size_t" is directly included [misc-include-cleaner]
+    5 | std::string_view get_device_feature_description(const std::size_t index) {
+      |                                                            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp:929:18: warning: function 'result_to_description' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  929 | std::string_view result_to_description(const VkResult result) {
+      |                  ^
+      | static 
+Suppressed 69709 warnings (69709 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\tools\time_step.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\time_step.cpp.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\tools\allocators\pool_allocator.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\allocators\pool_allocator.cpp.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\cpu_texture.cpp ---
+30804 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\cpu_texture.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\cpu_texture.cpp:7:1: warning: included header array is not used directly [misc-include-cleaner]
+    7 | #include <array>
+      | ^~~~~~~~~~~~~~~~
+    8 | #include <utility>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\cpu_texture.cpp:8:1: warning: included header utility is not used directly [misc-include-cleaner]
+    8 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+    9 | 
+Suppressed 30802 warnings (30802 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\debug_callback.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\debug_callback.cpp.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\device.cpp ---
+10453 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\device.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\device.cpp:9:1: warning: replace macro with enum [cppcoreguidelines-macro-to-enum,modernize-macro-to-enum]
+    9 | #define VMA_DEBUG_MARGIN 16
+      | ^~~~~~~                    
+      |                          = ,
+   10 | #define VMA_DEBUG_DETECT_CORRUPTION 1
+      | ~~~~~~~
+      |                                     =
+   11 | #define VMA_IMPLEMENTATION
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\device.cpp:9:9: warning: macro 'VMA_DEBUG_MARGIN' defines an integral constant; prefer an enum instead [cppcoreguidelines-macro-to-enum,modernize-macro-to-enum]
+    9 | #define VMA_DEBUG_MARGIN 16
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\device.cpp:9:9: warning: macro 'VMA_DEBUG_MARGIN' used to declare a constant; consider using a 'constexpr' constant [cppcoreguidelines-macro-usage]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\device.cpp:10:9: warning: macro 'VMA_DEBUG_DETECT_CORRUPTION' defines an integral constant; prefer an enum instead [cppcoreguidelines-macro-to-enum,modernize-macro-to-enum]
+   10 | #define VMA_DEBUG_DETECT_CORRUPTION 1
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\device.cpp:10:9: warning: macro 'VMA_DEBUG_DETECT_CORRUPTION' used to declare a constant; consider using a 'constexpr' constant [cppcoreguidelines-macro-usage]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\device.cpp:16:1: warning: included header utility is not used directly [misc-include-cleaner]
+   16 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+   17 | 
+Suppressed 10444 warnings (10444 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\framebuffer.cpp ---
+10445 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\framebuffer.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\framebuffer.cpp:8:1: warning: included header utility is not used directly [misc-include-cleaner]
+    8 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+    9 | 
+Suppressed 10444 warnings (10444 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\gpu_memory_buffer.cpp ---
+11050 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\gpu_memory_buffer.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\gpu_memory_buffer.cpp:10:1: warning: included header utility is not used directly [misc-include-cleaner]
+   10 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+   11 | 
+Suppressed 11049 warnings (11049 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\gpu_texture.cpp ---
+10445 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\gpu_texture.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\gpu_texture.cpp:8:1: warning: included header utility is not used directly [misc-include-cleaner]
+    8 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+    9 | 
+Suppressed 10444 warnings (10444 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\image.cpp ---
+11050 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\image.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\image.cpp:8:1: warning: included header utility is not used directly [misc-include-cleaner]
+    8 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+    9 | 
+Suppressed 11049 warnings (11049 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\instance.cpp ---
+10447 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\instance.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\instance.cpp:11:1: warning: included header utility is not used directly [misc-include-cleaner]
+   11 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+   12 | 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\instance.cpp:19:6: warning: function 'is_instance_extension_supported' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   19 | bool is_instance_extension_supported(const std::string &extension_name) {
+      |      ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\instance.cpp:37:6: warning: function 'is_instance_layer_supported' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   37 | bool is_instance_layer_supported(const std::string &layer_name) {
+      |      ^
+      | static 
+Suppressed 10444 warnings (10444 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\make_info.cpp ---
+42 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:8:19: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+    8 | VkApplicationInfo make_info(VkApplicationInfo info) {
+      |                   ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:14:20: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   14 | VkBufferCreateInfo make_info(VkBufferCreateInfo info) {
+      |                    ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:20:29: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   20 | VkCommandBufferAllocateInfo make_info(VkCommandBufferAllocateInfo info) {
+      |                             ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:26:26: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   26 | VkCommandBufferBeginInfo make_info(VkCommandBufferBeginInfo info) {
+      |                          ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:32:25: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   32 | VkCommandPoolCreateInfo make_info(VkCommandPoolCreateInfo info) {
+      |                         ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:38:28: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   38 | VkDebugMarkerMarkerInfoEXT make_info(VkDebugMarkerMarkerInfoEXT info) {
+      |                            ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:44:32: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   44 | VkDebugMarkerObjectNameInfoEXT make_info(VkDebugMarkerObjectNameInfoEXT info) {
+      |                                ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:50:31: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   50 | VkDebugMarkerObjectTagInfoEXT make_info(VkDebugMarkerObjectTagInfoEXT info) {
+      |                               ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:56:36: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   56 | VkDebugReportCallbackCreateInfoEXT make_info(VkDebugReportCallbackCreateInfoEXT info) {
+      |                                    ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:62:36: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   62 | VkDebugUtilsMessengerCreateInfoEXT make_info(VkDebugUtilsMessengerCreateInfoEXT info) {
+      |                                    ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:68:31: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   68 | VkDebugUtilsObjectNameInfoEXT make_info(VkDebugUtilsObjectNameInfoEXT info) {
+      |                               ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:74:28: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   74 | VkDescriptorPoolCreateInfo make_info(VkDescriptorPoolCreateInfo info) {
+      |                            ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:80:29: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   80 | VkDescriptorSetAllocateInfo make_info(VkDescriptorSetAllocateInfo info) {
+      |                             ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:86:33: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   86 | VkDescriptorSetLayoutCreateInfo make_info(VkDescriptorSetLayoutCreateInfo info) {
+      |                                 ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:92:20: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   92 | VkDeviceCreateInfo make_info(VkDeviceCreateInfo info) {
+      |                    ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:98:25: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   98 | VkDeviceQueueCreateInfo make_info(VkDeviceQueueCreateInfo info) {
+      |                         ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:104:19: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  104 | VkFenceCreateInfo make_info(VkFenceCreateInfo info) {
+      |                   ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:110:25: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  110 | VkFramebufferCreateInfo make_info(VkFramebufferCreateInfo info) {
+      |                         ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:116:30: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  116 | VkGraphicsPipelineCreateInfo make_info(VkGraphicsPipelineCreateInfo info) {
+      |                              ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:122:19: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  122 | VkImageCreateInfo make_info(VkImageCreateInfo info) {
+      |                   ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:128:22: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  128 | VkImageMemoryBarrier make_info(VkImageMemoryBarrier info) {
+      |                      ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:134:23: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  134 | VkImageViewCreateInfo make_info(VkImageViewCreateInfo info) {
+      |                       ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:140:22: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  140 | VkInstanceCreateInfo make_info(VkInstanceCreateInfo info) {
+      |                      ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:146:17: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  146 | VkMemoryBarrier make_info(VkMemoryBarrier info) {
+      |                 ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:152:37: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  152 | VkPipelineColorBlendStateCreateInfo make_info(VkPipelineColorBlendStateCreateInfo info) {
+      |                                     ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:158:39: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  158 | VkPipelineDepthStencilStateCreateInfo make_info(VkPipelineDepthStencilStateCreateInfo info) {
+      |                                       ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:164:40: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  164 | VkPipelineInputAssemblyStateCreateInfo make_info(VkPipelineInputAssemblyStateCreateInfo info) {
+      |                                        ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:170:28: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  170 | VkPipelineLayoutCreateInfo make_info(VkPipelineLayoutCreateInfo info) {
+      |                            ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:176:38: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  176 | VkPipelineMultisampleStateCreateInfo make_info(VkPipelineMultisampleStateCreateInfo info) {
+      |                                      ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:182:40: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  182 | VkPipelineRasterizationStateCreateInfo make_info(VkPipelineRasterizationStateCreateInfo info) {
+      |                                        ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:188:33: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  188 | VkPipelineShaderStageCreateInfo make_info(VkPipelineShaderStageCreateInfo info) {
+      |                                 ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:194:38: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  194 | VkPipelineVertexInputStateCreateInfo make_info(VkPipelineVertexInputStateCreateInfo info) {
+      |                                      ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:200:35: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  200 | VkPipelineViewportStateCreateInfo make_info(VkPipelineViewportStateCreateInfo info) {
+      |                                   ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:206:18: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  206 | VkPresentInfoKHR make_info(VkPresentInfoKHR info) {
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:212:23: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  212 | VkRenderPassBeginInfo make_info(VkRenderPassBeginInfo info) {
+      |                       ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:218:24: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  218 | VkRenderPassCreateInfo make_info(VkRenderPassCreateInfo info) {
+      |                        ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:224:21: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  224 | VkSamplerCreateInfo make_info(VkSamplerCreateInfo info) {
+      |                     ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:230:23: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  230 | VkSemaphoreCreateInfo make_info(VkSemaphoreCreateInfo info) {
+      |                       ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:236:26: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  236 | VkShaderModuleCreateInfo make_info(VkShaderModuleCreateInfo info) {
+      |                          ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:242:14: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  242 | VkSubmitInfo make_info(VkSubmitInfo info) {
+      |              ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:248:26: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  248 | VkSwapchainCreateInfoKHR make_info(VkSwapchainCreateInfoKHR info) {
+      |                          ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp:254:22: warning: function 'make_info' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  254 | VkWriteDescriptorSet make_info(VkWriteDescriptorSet info) {
+      |                      ^
+      | static 
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\shader.cpp ---
+11050 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\shader.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\shader.cpp:9:1: warning: included header utility is not used directly [misc-include-cleaner]
+    9 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+   10 | 
+Suppressed 11049 warnings (11049 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\uniform_buffer.cpp ---
+12490 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\uniform_buffer.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\uniform_buffer.cpp:3:1: warning: included header cstring is not used directly [misc-include-cleaner]
+    3 | #include <cstring>
+      | ^~~~~~~~~~~~~~~~~~
+    4 | #include <utility>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\uniform_buffer.cpp:4:1: warning: included header utility is not used directly [misc-include-cleaner]
+    4 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+    5 | 
+Suppressed 12488 warnings (12488 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\commands\command_buffer.cpp ---
+42393 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\commands\command_buffer.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\commands\command_buffer.cpp:8:1: warning: included header memory is not used directly [misc-include-cleaner]
+    8 | #include <memory>
+      | ^~~~~~~~~~~~~~~~~
+    9 | #include <utility>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\commands\command_buffer.cpp:9:1: warning: included header utility is not used directly [misc-include-cleaner]
+    9 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+   10 | 
+Suppressed 42391 warnings (42391 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\commands\command_pool.cpp ---
+61741 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\commands\command_pool.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\commands\command_pool.cpp:9:1: warning: included header sstream is not used directly [misc-include-cleaner]
+    9 | #include <sstream>
+      | ^~~~~~~~~~~~~~~~~~
+   10 | #include <thread>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\commands\command_pool.cpp:10:1: warning: included header thread is not used directly [misc-include-cleaner]
+   10 | #include <thread>
+      | ^~~~~~~~~~~~~~~~~
+   11 | #include <utility>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\commands\command_pool.cpp:11:1: warning: included header utility is not used directly [misc-include-cleaner]
+   11 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+   12 | 
+Suppressed 61738 warnings (61738 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\descriptors\descriptor.cpp ---
+11050 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\descriptors\descriptor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\descriptors\descriptor.cpp:8:1: warning: included header utility is not used directly [misc-include-cleaner]
+    8 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+    9 | 
+Suppressed 11049 warnings (11049 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\descriptors\descriptor_builder.cpp ---
+10445 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\descriptors\descriptor_builder.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\descriptors\descriptor_builder.cpp:6:1: warning: included header utility is not used directly [misc-include-cleaner]
+    6 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+    7 | 
+Suppressed 10444 warnings (10444 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\swapchains\swapchain.cpp ---
+44102 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain.cpp:13:1: warning: included header algorithm is not used directly [misc-include-cleaner]
+   13 | #include <algorithm>
+      | ^~~~~~~~~~~~~~~~~~~~
+   14 | #include <cassert>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain.cpp:15:1: warning: included header utility is not used directly [misc-include-cleaner]
+   15 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+   16 | 
+Suppressed 44100 warnings (44100 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp ---
+49052 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:9:1: warning: included header ranges is not used directly [misc-include-cleaner]
+    9 | #include <ranges>
+      | ^~~~~~~~~~~~~~~~~
+   10 | 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:16:6: warning: no header providing "std::uint32_t" is directly included [misc-include-cleaner]
+    6 | #include <spdlog/spdlog.h>
+    7 | 
+    8 | #include <algorithm>
+    9 | #include <ranges>
+   10 | 
+   11 | namespace inexor::vulkan_renderer::wrapper::swapchains {
+   12 | 
+   13 | // Using declaration
+   14 | using tools::InexorException;
+   15 | 
+   16 | std::uint32_t choose_array_layers(const VkSurfaceCapabilitiesKHR &caps, const std::uint32_t requested_layer_count) {
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:16:15: warning: function 'choose_array_layers' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   16 | std::uint32_t choose_array_layers(const VkSurfaceCapabilitiesKHR &caps, const std::uint32_t requested_layer_count) {
+      |               ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:20:29: warning: function 'choose_composite_alpha' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   20 | VkCompositeAlphaFlagBitsKHR choose_composite_alpha(const VkCompositeAlphaFlagsKHR supported_composite_alpha,
+      |                             ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:20:52: warning: 2 adjacent parameters of 'choose_composite_alpha' of similar type ('const int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   20 | VkCompositeAlphaFlagBitsKHR choose_composite_alpha(const VkCompositeAlphaFlagsKHR supported_composite_alpha,
+      |                                                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   21 |                                                    const VkCompositeAlphaFlagsKHR request_composite_alpha) {
+      |                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:20:83: note: the first parameter in the range is 'supported_composite_alpha'
+   20 | VkCompositeAlphaFlagBitsKHR choose_composite_alpha(const VkCompositeAlphaFlagsKHR supported_composite_alpha,
+      |                                                                                   ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:21:83: note: the last parameter in the range is 'request_composite_alpha'
+   21 |                                                    const VkCompositeAlphaFlagsKHR request_composite_alpha) {
+      |                                                                                   ^~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:51:15: warning: function 'choose_image_count' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   51 | std::uint32_t choose_image_count(const VkSurfaceCapabilitiesKHR &caps, const std::uint32_t frames_in_flight) {
+      |               ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:62:12: warning: function 'choose_image_extent' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   62 | VkExtent2D choose_image_extent(const VkExtent2D &requested_extent, const VkSurfaceCapabilitiesKHR &caps,
+      |            ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:62:32: warning: 3 adjacent parameters of 'choose_image_extent' of similar type ('const int &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   62 | VkExtent2D choose_image_extent(const VkExtent2D &requested_extent, const VkSurfaceCapabilitiesKHR &caps,
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   63 |                                const VkExtent2D &current_extent) {
+      |                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:62:50: note: the first parameter in the range is 'requested_extent'
+   62 | VkExtent2D choose_image_extent(const VkExtent2D &requested_extent, const VkSurfaceCapabilitiesKHR &caps,
+      |                                                  ^~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:63:50: note: the last parameter in the range is 'current_extent'
+   63 |                                const VkExtent2D &current_extent) {
+      |                                                  ^~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:66:38: warning: no header providing "std::numeric_limits" is directly included [misc-include-cleaner]
+    6 |     if (current_extent.width != std::numeric_limits<std::uint32_t>::max() && current_extent.width != 0 &&
+      |                                      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:82:19: warning: function 'choose_image_usage' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   82 | VkImageUsageFlags choose_image_usage(const VkImageUsageFlags supported_flags,
+      |                   ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:82:38: warning: 3 adjacent parameters of 'choose_image_usage' of similar type ('const int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   82 | VkImageUsageFlags choose_image_usage(const VkImageUsageFlags supported_flags,
+      |                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   83 |                                      const VkFormatFeatureFlags supported_format_features,
+      |                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   84 |                                      const VkImageUsageFlags requested_flags) {
+      |                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:82:62: note: the first parameter in the range is 'supported_flags'
+   82 | VkImageUsageFlags choose_image_usage(const VkImageUsageFlags supported_flags,
+      |                                                              ^~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:84:62: note: the last parameter in the range is 'requested_flags'
+   84 |                                      const VkImageUsageFlags requested_flags) {
+      |                                                              ^~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:117:9: warning: if with identical then and else branches [bugprone-branch-clone]
+  117 |         if (is_supported(VK_IMAGE_USAGE_COLOR_ATTACHMENT_BIT)) {
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:120:11: note: else branch starts here
+  120 |         } else {
+      |           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:143:18: warning: function 'choose_present_mode' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  143 | VkPresentModeKHR choose_present_mode(const std::span<const VkPresentModeKHR> available_present_modes,
+      |                  ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:168:20: warning: function 'choose_surface_format' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  168 | VkSurfaceFormatKHR choose_surface_format(const std::span<const VkSurfaceFormatKHR> available_formats,
+      |                    ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:168:42: warning: 2 adjacent parameters of 'choose_surface_format' of similar type ('const int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  168 | VkSurfaceFormatKHR choose_surface_format(const std::span<const VkSurfaceFormatKHR> available_formats,
+      |                                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  169 |                                          const std::span<const VkSurfaceFormatKHR> custom_format_prioriy_list) {
+      |                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:168:84: note: the first parameter in the range is 'available_formats'
+  168 | VkSurfaceFormatKHR choose_surface_format(const std::span<const VkSurfaceFormatKHR> available_formats,
+      |                                                                                    ^~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:169:84: note: the last parameter in the range is 'custom_format_prioriy_list'
+  169 |                                          const std::span<const VkSurfaceFormatKHR> custom_format_prioriy_list) {
+      |                                                                                    ^~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:192:9: warning: if with identical then and else branches [bugprone-branch-clone]
+  192 |         if (candidate) {
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:196:11: note: else branch starts here
+  196 |         } else {
+      |           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:221:9: warning: if with identical then and else branches [bugprone-branch-clone]
+  221 |         if (candidate) {
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:225:11: note: else branch starts here
+  225 |         } else {
+      |           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:237:31: warning: function 'choose_transform' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  237 | VkSurfaceTransformFlagBitsKHR choose_transform(const VkSurfaceCapabilitiesKHR &caps,
+      |                               ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:237:48: warning: 2 adjacent parameters of 'choose_transform' of similar type are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  237 | VkSurfaceTransformFlagBitsKHR choose_transform(const VkSurfaceCapabilitiesKHR &caps,
+      |                                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  238 |                                                const VkSurfaceTransformFlagsKHR requested_transform) {
+      |                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:237:80: note: the first parameter in the range is 'caps'
+  237 | VkSurfaceTransformFlagBitsKHR choose_transform(const VkSurfaceCapabilitiesKHR &caps,
+      |                                                                                ^~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:238:81: note: the last parameter in the range is 'requested_transform'
+  238 |                                                const VkSurfaceTransformFlagsKHR requested_transform) {
+      |                                                                                 ^~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp:238:48: note: 'const int &' and 'const int' parameters accept and bind the same kind of values
+  238 |                                                const VkSurfaceTransformFlagsKHR requested_transform) {
+      |                                                ^
+Suppressed 49033 warnings (49033 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\synchronization\fence.cpp ---
+11050 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\synchronization\fence.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\synchronization\fence.cpp:8:1: warning: included header utility is not used directly [misc-include-cleaner]
+    8 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+    9 | 
+Suppressed 11049 warnings (11049 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\synchronization\semaphore.cpp ---
+11050 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\synchronization\semaphore.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\synchronization\semaphore.cpp:8:1: warning: included header utility is not used directly [misc-include-cleaner]
+    8 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+    9 | 
+Suppressed 11049 warnings (11049 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\windows\surface.cpp ---
+11050 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\windows\surface.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\windows\surface.cpp:9:1: warning: included header utility is not used directly [misc-include-cleaner]
+    9 | #include <utility>
+      | ^~~~~~~~~~~~~~~~~~
+   10 | 
+Suppressed 11049 warnings (11049 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\vulkan-renderer\wrapper\windows\window.cpp ---
+39432 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\windows\window.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\windows\window.cpp:7:1: warning: included header stdexcept is not used directly [misc-include-cleaner]
+    7 | #include <stdexcept>
+      | ^~~~~~~~~~~~~~~~~~~~
+    8 | 
+Suppressed 39431 warnings (39431 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: tests\unit_tests_main.cpp ---
+58202 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\unit_tests_main.cpp.
+Suppressed 58202 warnings (58202 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: tests\allocators\pool_allocator_tests.cpp ---
+42779 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:9:1: warning: included header memory is not used directly [misc-include-cleaner]
+    9 | #include <memory>
+      | ^~~~~~~~~~~~~~~~~
+   10 | 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:13:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   13 | TEST(PoolAllocatorTests, Test1) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:13:24: warning: all parameters should be named in a function [hicpp-named-parameter]
+   13 | TEST(PoolAllocatorTests, Test1) {
+      |                        ^      
+      |                         /*unused*/  /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:14:16: warning: no header providing "std::size_t" is directly included [misc-include-cleaner]
+    1 | #include <gtest/gtest.h>
+    2 | 
+    3 | #include "inexor/vulkan-renderer/tools/allocators/pool_allocator.hpp"
+    4 | #include "inexor/vulkan-renderer/tools/random.hpp"
+    5 | 
+    6 | #include <spdlog/spdlog.h>
+    7 | 
+    8 | #include <array>
+    9 | #include <memory>
+   10 | 
+   11 | namespace inexor::vulkan_renderer::tools::allocators {
+   12 | 
+   13 | TEST(PoolAllocatorTests, Test1) {
+   14 |     const std::size_t pool_size = 0;
+      |                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:19:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   19 | TEST(PoolAllocatorTests, Test2) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:19:24: warning: all parameters should be named in a function [hicpp-named-parameter]
+   19 | TEST(PoolAllocatorTests, Test2) {
+      |                        ^      
+      |                         /*unused*/  /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:29:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   29 | TEST(PoolAllocatorTests, Test3) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:29:24: warning: all parameters should be named in a function [hicpp-named-parameter]
+   29 | TEST(PoolAllocatorTests, Test3) {
+      |                        ^      
+      |                         /*unused*/  /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:34:10: warning: no header providing "std::uint32_t" is directly included [misc-include-cleaner]
+    1 |     std::uint32_t *number = nullptr;
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:48:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   48 | TEST(PoolAllocatorTests, Test4) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:48:24: warning: all parameters should be named in a function [hicpp-named-parameter]
+   48 | TEST(PoolAllocatorTests, Test4) {
+      |                        ^      
+      |                         /*unused*/  /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:69:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   69 | TEST(PoolAllocatorTests, Test5) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:69:24: warning: all parameters should be named in a function [hicpp-named-parameter]
+   69 | TEST(PoolAllocatorTests, Test5) {
+      |                        ^      
+      |                         /*unused*/  /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:96:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   96 | TEST(PoolAllocatorTests, Test6) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:96:24: warning: all parameters should be named in a function [hicpp-named-parameter]
+   96 | TEST(PoolAllocatorTests, Test6) {
+      |                        ^      
+      |                         /*unused*/  /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:106:5: warning: variable 'stack_variable' of type 'std::uint32_t' (aka 'unsigned int') can be declared 'const' [misc-const-correctness]
+  106 |     std::uint32_t stack_variable = 0xdeadbeef;
+      |     ^
+      |                   const 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:106:36: warning: 0xdeadbeef is a magic number; consider replacing it with a named constant [cppcoreguidelines-avoid-magic-numbers]
+  106 |     std::uint32_t stack_variable = 0xdeadbeef;
+      |                                    ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:123:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  123 | TEST(PoolAllocatorTests, Test7) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp:123:24: warning: all parameters should be named in a function [hicpp-named-parameter]
+  123 | TEST(PoolAllocatorTests, Test7) {
+      |                        ^      
+      |                         /*unused*/  /*unused*/
+Suppressed 42760 warnings (42760 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: tests\gpu-selection\gpu_selection_tests.cpp ---
+12 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp:12:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   12 | TEST(GpuSelection, PhysicalDeviceTypeTest) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp:12:18: warning: all parameters should be named in a function [hicpp-named-parameter]
+   12 | TEST(GpuSelection, PhysicalDeviceTypeTest) {
+      |                  ^                       
+      |                   /*unused*/              /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp:38:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   38 | TEST(GpuSelection, DeviceLocalMemoryTest) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp:38:18: warning: all parameters should be named in a function [hicpp-named-parameter]
+   38 | TEST(GpuSelection, DeviceLocalMemoryTest) {
+      |                  ^                      
+      |                   /*unused*/             /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp:64:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   64 | TEST(GpuSelection, SwapchainTest) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp:64:18: warning: all parameters should be named in a function [hicpp-named-parameter]
+   64 | TEST(GpuSelection, SwapchainTest) {
+      |                  ^              
+      |                   /*unused*/     /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp:90:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   90 | TEST(GpuSelection, PresentationTest) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp:90:18: warning: all parameters should be named in a function [hicpp-named-parameter]
+   90 | TEST(GpuSelection, PresentationTest) {
+      |                  ^                 
+      |                   /*unused*/        /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp:116:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  116 | TEST(GpuSelection, DeviceFeatureTest) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp:116:18: warning: all parameters should be named in a function [hicpp-named-parameter]
+  116 | TEST(GpuSelection, DeviceFeatureTest) {
+      |                  ^                  
+      |                   /*unused*/         /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp:157:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  157 | TEST(GpuSelection, DeviceExtensionTest) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp:157:18: warning: all parameters should be named in a function [hicpp-named-parameter]
+  157 | TEST(GpuSelection, DeviceExtensionTest) {
+      |                  ^                    
+      |                   /*unused*/           /*unused*/
+Found compiler error(s).
+
+--- File: tests\queue-selection\queue_selection_tests.cpp ---
+48 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:10:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   10 | TEST(QueueSelection, TheoreticalTest1) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:10:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+   10 | TEST(QueueSelection, TheoreticalTest1) {
+      |                    ^                 
+      |                     /*unused*/        /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:22:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   22 | TEST(QueueSelection, TheoreticalTest2) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:22:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+   22 | TEST(QueueSelection, TheoreticalTest2) {
+      |                    ^                 
+      |                     /*unused*/        /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:49:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   49 | TEST(QueueSelection, TheoreticalTest3) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:49:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+   49 | TEST(QueueSelection, TheoreticalTest3) {
+      |                    ^                 
+      |                     /*unused*/        /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:79:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   79 | TEST(QueueSelection, TheoreticalTest4) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:79:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+   79 | TEST(QueueSelection, TheoreticalTest4) {
+      |                    ^                 
+      |                     /*unused*/        /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:113:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  113 | TEST(QueueSelection, TheoreticalTest5) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:113:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  113 | TEST(QueueSelection, TheoreticalTest5) {
+      |                    ^                 
+      |                     /*unused*/        /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:149:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  149 | TEST(QueueSelection, TheoreticalTest6) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:149:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  149 | TEST(QueueSelection, TheoreticalTest6) {
+      |                    ^                 
+      |                     /*unused*/        /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:191:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  191 | TEST(QueueSelection, TheoreticalTest7) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:191:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  191 | TEST(QueueSelection, TheoreticalTest7) {
+      |                    ^                 
+      |                     /*unused*/        /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:238:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  238 | TEST(QueueSelection, TheoreticalTest8) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:238:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  238 | TEST(QueueSelection, TheoreticalTest8) {
+      |                    ^                 
+      |                     /*unused*/        /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:279:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  279 | TEST(QueueSelection, TheoreticalTest9) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:279:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  279 | TEST(QueueSelection, TheoreticalTest9) {
+      |                    ^                 
+      |                     /*unused*/        /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:320:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  320 | TEST(QueueSelection, TheoreticalTest10) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:320:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  320 | TEST(QueueSelection, TheoreticalTest10) {
+      |                    ^                  
+      |                     /*unused*/         /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:361:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  361 | TEST(QueueSelection, TheoreticalTest11) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:361:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  361 | TEST(QueueSelection, TheoreticalTest11) {
+      |                    ^                  
+      |                     /*unused*/         /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:410:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  410 | TEST(QueueSelection, TheoreticalTest12) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:410:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  410 | TEST(QueueSelection, TheoreticalTest12) {
+      |                    ^                  
+      |                     /*unused*/         /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:463:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  463 | TEST(QueueSelection, RealTest_NVIDIA_GeForce_RTX_5090) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:463:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  463 | TEST(QueueSelection, RealTest_NVIDIA_GeForce_RTX_5090) {
+      |                    ^                                 
+      |                     /*unused*/                        /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:520:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  520 | TEST(QueueSelection, RealTest_NVIDIA_GeForce_940M) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:520:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  520 | TEST(QueueSelection, RealTest_NVIDIA_GeForce_940M) {
+      |                    ^                             
+      |                     /*unused*/                    /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:553:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  553 | TEST(QueueSelection, RealTest_NVIDIA_GeForce_660M) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:553:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  553 | TEST(QueueSelection, RealTest_NVIDIA_GeForce_660M) {
+      |                    ^                             
+      |                     /*unused*/                    /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:586:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  586 | TEST(QueueSelection, RealTest_AMD_Radeon_7900_XTX) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:586:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  586 | TEST(QueueSelection, RealTest_AMD_Radeon_7900_XTX) {
+      |                    ^                             
+      |                     /*unused*/                    /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:633:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  633 | TEST(QueueSelection, RealTest_Intel_ARC_A770) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:633:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  633 | TEST(QueueSelection, RealTest_Intel_ARC_A770) {
+      |                    ^                        
+      |                     /*unused*/               /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:677:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  677 | TEST(QueueSelection, RealTest_AMD_Radeon_RX_5600_XT) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:677:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  677 | TEST(QueueSelection, RealTest_AMD_Radeon_RX_5600_XT) {
+      |                    ^                               
+      |                     /*unused*/                      /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:718:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  718 | TEST(QueueSelection, RealTest_Intel_Graphics) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:718:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  718 | TEST(QueueSelection, RealTest_Intel_Graphics) {
+      |                    ^                        
+      |                     /*unused*/               /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:762:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  762 | TEST(QueueSelection, RealTest_GooglePixel7) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:762:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  762 | TEST(QueueSelection, RealTest_GooglePixel7) {
+      |                    ^                      
+      |                     /*unused*/             /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:786:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  786 | TEST(QueueSelection, RealTest_Intel_UHD_Graphics) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:786:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  786 | TEST(QueueSelection, RealTest_Intel_UHD_Graphics) {
+      |                    ^                            
+      |                     /*unused*/                   /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:811:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  811 | TEST(QueueSelection, RealTest_NVIDIA_GeForce_GTX_1050) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:811:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  811 | TEST(QueueSelection, RealTest_NVIDIA_GeForce_GTX_1050) {
+      |                    ^                                 
+      |                     /*unused*/                        /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:852:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  852 | TEST(QueueSelection, RealTest_Intel_ARC_A380) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:852:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  852 | TEST(QueueSelection, RealTest_Intel_ARC_A380) {
+      |                    ^                        
+      |                     /*unused*/               /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:893:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  893 | TEST(QueueSelection, RealTest_NVIDIA_GeForce_MX150) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp:893:20: warning: all parameters should be named in a function [hicpp-named-parameter]
+  893 | TEST(QueueSelection, RealTest_NVIDIA_GeForce_MX150) {
+      |                    ^                              
+      |                     /*unused*/                     /*unused*/
+Found compiler error(s).
+
+--- File: tests\swapchain\choose_settings_tests.cpp ---
+45453 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:6:1: warning: included header memory is not used directly [misc-include-cleaner]
+    6 | #include <memory>
+      | ^~~~~~~~~~~~~~~~~
+    7 | #include <vector>
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:7:1: warning: included header vector is not used directly [misc-include-cleaner]
+    7 | #include <vector>
+      | ^~~~~~~~~~~~~~~~~
+    8 | 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:11:6: warning: function 'silence_spdlog' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   11 | void silence_spdlog() {
+      |      ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:16:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   16 | TEST(Swapchain, choose_array_layers) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:16:15: warning: all parameters should be named in a function [hicpp-named-parameter]
+   16 | TEST(Swapchain, choose_array_layers) {
+      |               ^                    
+      |                /*unused*/           /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:26:41: warning: 5 is a magic number; consider replacing it with a named constant [cppcoreguidelines-avoid-magic-numbers]
+   26 |     EXPECT_EQ(choose_array_layers(caps, 5), 3);
+      |                                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:29:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   29 | TEST(Swapchain, choose_composite_alpha) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:29:15: warning: all parameters should be named in a function [hicpp-named-parameter]
+   29 | TEST(Swapchain, choose_composite_alpha) {
+      |               ^                       
+      |                /*unused*/              /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:50:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   50 | TEST(Swapchain, choose_image_count) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:50:15: warning: all parameters should be named in a function [hicpp-named-parameter]
+   50 | TEST(Swapchain, choose_image_count) {
+      |               ^                   
+      |                /*unused*/          /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:60:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   60 | TEST(Swapchain, choose_image_extent) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:60:15: warning: all parameters should be named in a function [hicpp-named-parameter]
+   60 | TEST(Swapchain, choose_image_extent) {
+      |               ^                    
+      |                /*unused*/           /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:63:28: warning: 1920 is a magic number; consider replacing it with a named constant [cppcoreguidelines-avoid-magic-numbers]
+   63 |     caps.maxImageExtent = {1920, 1080};
+      |                            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:63:34: warning: 1080 is a magic number; consider replacing it with a named constant [cppcoreguidelines-avoid-magic-numbers]
+   63 |     caps.maxImageExtent = {1920, 1080};
+      |                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:64:28: warning: 128 is a magic number; consider replacing it with a named constant [cppcoreguidelines-avoid-magic-numbers]
+   64 |     caps.minImageExtent = {128, 238};
+      |                            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:64:33: warning: 238 is a magic number; consider replacing it with a named constant [cppcoreguidelines-avoid-magic-numbers]
+   64 |     caps.minImageExtent = {128, 238};
+      |                                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:66:41: warning: no header providing "std::numeric_limits" is directly included [misc-include-cleaner]
+    4 |     const VkExtent2D numeric_limit{std::numeric_limits<std::uint32_t>::max(),
+      |                                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:66:61: warning: no header providing "std::uint32_t" is directly included [misc-include-cleaner]
+    3 |     const VkExtent2D numeric_limit{std::numeric_limits<std::uint32_t>::max(),
+      |                                                             ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:80:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   80 | TEST(Swapchain, choose_image_usage) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:80:15: warning: all parameters should be named in a function [hicpp-named-parameter]
+   80 | TEST(Swapchain, choose_image_usage) {
+      |               ^                   
+      |                /*unused*/          /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:93:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+   93 | TEST(Swapchain, choose_present_mode) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:93:15: warning: all parameters should be named in a function [hicpp-named-parameter]
+   93 | TEST(Swapchain, choose_present_mode) {
+      |               ^                    
+      |                /*unused*/           /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:114:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  114 | TEST(Swapchain, choose_surface_format) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:114:15: warning: all parameters should be named in a function [hicpp-named-parameter]
+  114 | TEST(Swapchain, choose_surface_format) {
+      |               ^                      
+      |                /*unused*/             /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:134:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+  134 | TEST(Swapchain, choose_transform) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp:134:15: warning: all parameters should be named in a function [hicpp-named-parameter]
+  134 | TEST(Swapchain, choose_transform) {
+      |               ^                 
+      |                /*unused*/        /*unused*/
+Suppressed 45427 warnings (45427 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: tests\world\cube_collision_tests.cpp ---
+3 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\world\cube_collision_tests.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\world\cube_collision_tests.cpp:8:1: warning: function 'TEST' can be made static or moved into an anonymous namespace to enforce internal linkage [misc-use-internal-linkage]
+    8 | TEST(CubeCollision, CollisionCheck) {
+      | ^
+      | static 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\world\cube_collision_tests.cpp:8:19: warning: all parameters should be named in a function [hicpp-named-parameter]
+    8 | TEST(CubeCollision, CollisionCheck) {
+      |                   ^               
+      |                    /*unused*/      /*unused*/
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\world\cube_collision_tests.cpp:13:35: warning: 10.0f is a magic number; consider replacing it with a named constant [cppcoreguidelines-avoid-magic-numbers]
+   13 |     glm::vec3 cam_pos{0.0f, 0.0f, 10.0f};
+      |                                   ^
+Found compiler error(s).
+
+--- File: tests\world\cube_tests.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\world\cube_tests.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\world\cube_tests.cpp:8:10: warning: all parameters should be named in a function [hicpp-named-parameter]
+    8 | TEST(Cube, neighbor) {
+      |          ^         
+      |           /*unused*/  /*unused*/
+Found compiler error(s).

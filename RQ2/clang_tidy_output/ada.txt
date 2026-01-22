@@ -1,0 +1,443 @@
+=== clang-tidy run for ada ===
+
+--- File: benchmarks\bbc_bench.cpp ---
+14471 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\bbc_bench.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\bbc_bench.cpp:7:5: error: suspicious string literal, probably missing a comma [bugprone-suspicious-missing-comma,-warnings-as-errors]
+    7 |     "https://static.files.bbci.co.uk/orbit/737a4ee2bed596eb65afc4d2ce9af568/js/"
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:49:21: error: unused local variable 'ss' of type 'std::stringstream' (aka 'basic_stringstream<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   49 |   std::stringstream ss{str};
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:2:9: error: declaration uses identifier '__EVENT_COUNTER_H', which is a reserved identifier [bugprone-reserved-identifier,-warnings-as-errors]
+    2 | #define __EVENT_COUNTER_H
+      |         ^~~~~~~~~~~~~~~~~
+      |         EVENT_COUNTER_H
+Suppressed 14468 warnings (14468 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+3 warnings treated as errors
+
+--- File: benchmarks\bench.cpp ---
+14471 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\bench.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\bench.cpp:7:5: error: suspicious string literal, probably missing a comma [bugprone-suspicious-missing-comma,-warnings-as-errors]
+    7 |     "https://www.google.com/"
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:49:21: error: unused local variable 'ss' of type 'std::stringstream' (aka 'basic_stringstream<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   49 |   std::stringstream ss{str};
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:2:9: error: declaration uses identifier '__EVENT_COUNTER_H', which is a reserved identifier [bugprone-reserved-identifier,-warnings-as-errors]
+    2 | #define __EVENT_COUNTER_H
+      |         ^~~~~~~~~~~~~~~~~
+      |         EVENT_COUNTER_H
+Suppressed 14468 warnings (14468 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+3 warnings treated as errors
+
+--- File: benchmarks\benchmark_template.cpp ---
+20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_template.cpp.
+Found compiler error(s).
+
+--- File: benchmarks\bench_search_params.cpp ---
+14470 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\bench_search_params.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:49:21: error: unused local variable 'ss' of type 'std::stringstream' (aka 'basic_stringstream<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   49 |   std::stringstream ss{str};
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:2:9: error: declaration uses identifier '__EVENT_COUNTER_H', which is a reserved identifier [bugprone-reserved-identifier,-warnings-as-errors]
+    2 | #define __EVENT_COUNTER_H
+      |         ^~~~~~~~~~~~~~~~~
+      |         EVENT_COUNTER_H
+Suppressed 14468 warnings (14468 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+
+--- File: benchmarks\model_bench.cpp ---
+14472 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\model_bench.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\model_bench.cpp:38:21: error: unused local variable 'ss' of type 'std::stringstream' (aka 'basic_stringstream<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   38 |   std::stringstream ss{str};
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\model_bench.cpp:176:3: error: if with identical then and else branches [bugprone-branch-clone,-warnings-as-errors]
+  176 |   if (url) {
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\model_bench.cpp:178:5: note: else branch starts here
+  178 |   } else {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\model_bench.cpp:249:3: error: if with identical then and else branches [bugprone-branch-clone,-warnings-as-errors]
+  249 |   if (argc == 1) {
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\model_bench.cpp:251:5: note: else branch starts here
+  251 |   } else {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:2:9: error: declaration uses identifier '__EVENT_COUNTER_H', which is a reserved identifier [bugprone-reserved-identifier,-warnings-as-errors]
+    2 | #define __EVENT_COUNTER_H
+      |         ^~~~~~~~~~~~~~~~~
+      |         EVENT_COUNTER_H
+Suppressed 14468 warnings (14468 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+4 warnings treated as errors
+
+--- File: benchmarks\percent_encode.cpp ---
+10196 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\percent_encode.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:2:9: error: declaration uses identifier '__EVENT_COUNTER_H', which is a reserved identifier [bugprone-reserved-identifier,-warnings-as-errors]
+    2 | #define __EVENT_COUNTER_H
+      |         ^~~~~~~~~~~~~~~~~
+      |         EVENT_COUNTER_H
+Suppressed 10195 warnings (10195 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: benchmarks\urlpattern.cpp ---
+14471 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\urlpattern.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:49:21: error: unused local variable 'ss' of type 'std::stringstream' (aka 'basic_stringstream<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   49 |   std::stringstream ss{str};
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:2:9: error: declaration uses identifier '__EVENT_COUNTER_H', which is a reserved identifier [bugprone-reserved-identifier,-warnings-as-errors]
+    2 | #define __EVENT_COUNTER_H
+      |         ^~~~~~~~~~~~~~~~~
+      |         EVENT_COUNTER_H
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\urlpattern.cpp:15:5: error: suspicious string literal, probably missing a comma [bugprone-suspicious-missing-comma,-warnings-as-errors]
+   15 |     "https://www.google.com/"
+      |     ^
+Suppressed 14468 warnings (14468 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+3 warnings treated as errors
+
+--- File: benchmarks\wpt_bench.cpp ---
+14470 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\wpt_bench.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:49:21: error: unused local variable 'ss' of type 'std::stringstream' (aka 'basic_stringstream<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   49 |   std::stringstream ss{str};
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:2:9: error: declaration uses identifier '__EVENT_COUNTER_H', which is a reserved identifier [bugprone-reserved-identifier,-warnings-as-errors]
+    2 | #define __EVENT_COUNTER_H
+      |         ^~~~~~~~~~~~~~~~~
+      |         EVENT_COUNTER_H
+Suppressed 14468 warnings (14468 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+
+--- File: fuzz\ada_c.c ---
+3803 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\ada_c.c.
+Suppressed 3803 warnings (3803 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: fuzz\can_parse.cc ---
+11927 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\can_parse.cc.
+Suppressed 11927 warnings (11927 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: fuzz\idna.cc ---
+11928 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\idna.cc.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\idna.cc:11:15: error: unused local variable 'source' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   11 |   std::string source = fdp.ConsumeRandomLengthString(256);
+      |               ^
+Suppressed 11927 warnings (11927 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: fuzz\parse.cc ---
+11927 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\parse.cc.
+Suppressed 11927 warnings (11927 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: fuzz\url_pattern.cc ---
+11933 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\url_pattern.cc.
+Suppressed 11933 warnings (11933 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: fuzz\url_search_params.cc ---
+11927 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\url_search_params.cc.
+Suppressed 11927 warnings (11927 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: singleheader\demo.c ---
+3803 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\singleheader\demo.c.
+Suppressed 3803 warnings (3803 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: singleheader\demo.cpp ---
+12579 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\singleheader\demo.cpp.
+Suppressed 12579 warnings (12579 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ada.cpp ---
+14156 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:120:15: error: unused local variable 'out' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  120 |   std::string out = r->get_origin();
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:450:15: error: unused local variable 'out' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  450 |   std::string out = ada::idna::to_unicode(std::string_view(input, length));
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:459:15: error: unused local variable 'out' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  459 |   std::string out = ada::idna::to_ascii(std::string_view(input, length));
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:482:15: error: unused local variable 'out' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  482 |   std::string out = r->to_string();
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9468:15: error: unused local variable 'mapped_string' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9468 |   std::string mapped_string = std::string(ut8_string);
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9481:26: error: repeated branch body in conditional chain [bugprone-branch-clone,-warnings-as-errors]
+ 9481 |     if (label_size == 0) {
+      |                          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9483:6: note: end of the original
+ 9483 |     } else if (label_view.starts_with("xn--")) {
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9515:12: note: clone 1 starts here
+ 9515 |     } else {
+      |            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9504:22: error: unused local variable 'pre_normal' of type 'std::u32string' (aka 'basic_string<char32_t, char_traits<char32_t>, allocator<char32_t>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9504 |       std::u32string pre_normal = post_map;
+      |                      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9591:22: error: unused local variable 'pre_normal' of type 'std::u32string' (aka 'basic_string<char32_t, char_traits<char32_t>, allocator<char32_t>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9591 |       std::u32string pre_normal = post_map;
+      |                      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9657:24: error: unused local variable 'tmp_buffer' of type 'std::u32string' (aka 'basic_string<char32_t, char_traits<char32_t>, allocator<char32_t>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9657 |         std::u32string tmp_buffer;
+      |                        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9668:23: error: unused local variable 'final_utf8' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9668 |           std::string final_utf8(utf8_size, '\0');
+      |                       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\implementation.cpp:42:73: error: repeated branch body in conditional chain [bugprone-branch-clone,-warnings-as-errors]
+   42 |   } else if ((internal_input[0] == '/') || (internal_input[0] == '\\')) {
+      |                                                                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\implementation.cpp:45:4: note: end of the original
+   45 |   } else {
+      |    ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\implementation.cpp:45:10: note: clone 1 starts here
+   45 |   } else {
+      |          ^
+Suppressed 14147 warnings (14145 in non-user code, 2 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+11 warnings treated as errors
+
+--- File: src\ada_c.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp.
+Found compiler error(s).
+
+--- File: src\ada_idna.cpp ---
+10738 warnings and 20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\string:471:38: note: 'std::to_string' declared here
+  471 | _EXPORT_STD _NODISCARD inline string to_string(int _Val) {
+      |                                      ^
+Suppressed 10730 warnings (10728 in non-user code, 2 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+10 warnings treated as errors
+
+--- File: src\checkers.cpp ---
+9311 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\checkers.cpp.
+Suppressed 9311 warnings (9311 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\helpers.cpp ---
+13262 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\helpers.cpp.
+Suppressed 13262 warnings (13262 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\implementation.cpp ---
+1722 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\implementation.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\implementation.cpp:42:73: error: repeated branch body in conditional chain [bugprone-branch-clone,-warnings-as-errors]
+   42 |   } else if ((internal_input[0] == '/') || (internal_input[0] == '\\')) {
+      |                                                                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\implementation.cpp:45:4: note: end of the original
+   45 |   } else {
+      |    ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\implementation.cpp:45:10: note: clone 1 starts here
+   45 |   } else {
+      |          ^
+Suppressed 1721 warnings (1721 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\parser.cpp ---
+3729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\parser.cpp.
+Suppressed 3729 warnings (3729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\serializers.cpp ---
+9623 warnings and 7 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\serializers.cpp.
+Suppressed 9622 warnings (9622 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\unicode.cpp ---
+10450 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\unicode.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9468:15: error: unused local variable 'mapped_string' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9468 |   std::string mapped_string = std::string(ut8_string);
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9481:26: error: repeated branch body in conditional chain [bugprone-branch-clone,-warnings-as-errors]
+ 9481 |     if (label_size == 0) {
+      |                          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9483:6: note: end of the original
+ 9483 |     } else if (label_view.starts_with("xn--")) {
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9515:12: note: clone 1 starts here
+ 9515 |     } else {
+      |            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9504:22: error: unused local variable 'pre_normal' of type 'std::u32string' (aka 'basic_string<char32_t, char_traits<char32_t>, allocator<char32_t>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9504 |       std::u32string pre_normal = post_map;
+      |                      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9591:22: error: unused local variable 'pre_normal' of type 'std::u32string' (aka 'basic_string<char32_t, char_traits<char32_t>, allocator<char32_t>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9591 |       std::u32string pre_normal = post_map;
+      |                      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9657:24: error: unused local variable 'tmp_buffer' of type 'std::u32string' (aka 'basic_string<char32_t, char_traits<char32_t>, allocator<char32_t>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9657 |         std::u32string tmp_buffer;
+      |                        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9668:23: error: unused local variable 'final_utf8' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9668 |           std::string final_utf8(utf8_size, '\0');
+      |                       ^
+Suppressed 10446 warnings (10444 in non-user code, 2 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+6 warnings treated as errors
+
+--- File: src\url.cpp ---
+10545 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\url.cpp.
+Suppressed 10545 warnings (10545 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\url_aggregator.cpp ---
+9352 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\url_aggregator.cpp.
+Suppressed 9352 warnings (9352 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\url_components.cpp ---
+9354 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\url_components.cpp.
+Suppressed 9354 warnings (9354 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\url_pattern.cpp ---
+
+
+--- File: src\url_pattern_helpers.cpp ---
+
+
+--- File: src\url_pattern_regex.cpp ---
+
+
+--- File: tests\ada_c.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\ada_c.cpp.
+Found compiler error(s).
+
+--- File: tests\basic_fuzzer.cpp ---
+12576 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\basic_fuzzer.cpp.
+Suppressed 12576 warnings (12576 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: tests\basic_tests.cpp ---
+12579 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\basic_tests.cpp.
+Suppressed 12579 warnings (12579 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: tests\from_file_tests.cpp ---
+12579 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\from_file_tests.cpp.
+Suppressed 12579 warnings (12579 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: tests\url_components.cpp ---
+13479 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\url_components.cpp.
+Suppressed 13479 warnings (13479 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: tests\url_search_params.cpp ---
+10007 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\url_search_params.cpp.
+Suppressed 10007 warnings (10007 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: tests\wpt_urlpattern_tests.cpp ---
+12990 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\wpt_urlpattern_tests.cpp.
+Suppressed 12990 warnings (12990 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: tests\wpt_url_tests.cpp ---
+14403 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\wpt_url_tests.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\wpt_url_tests.cpp:101:5: error: empty catch statements hide issues; to handle exceptions appropriately, consider re-throwing, handling, or avoiding catch altogether [bugprone-empty-catch,-warnings-as-errors]
+  101 |   } catch (simdjson::simdjson_error &error) {
+      |     ^
+Suppressed 14402 warnings (14402 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: tests\wasm\wasm.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\wasm\wasm.cpp.
+Found compiler error(s).
+
+--- File: tools\cli\adaparse.cpp ---
+13522 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tools\cli\adaparse.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tools\cli\adaparse.cpp:228:15: error: unused local variable 'output_filename' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  228 |   std::string output_filename = result["output"].as<std::string>();
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tools\cli\adaparse.cpp:234:17: error: unused local variable 'formatted_str' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  234 |     std::string formatted_str = fmt::format(
+      |                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tools\cli\adaparse.cpp:236:5: error: if with identical then and else branches [bugprone-branch-clone,-warnings-as-errors]
+  236 |     if (has_result) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tools\cli\adaparse.cpp:238:7: note: else branch starts here
+  238 |     } else {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tools\cli\adaparse.cpp:281:17: error: unused local variable 'get_part' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  281 |     std::string get_part = result["get"].as<std::string>();
+      |                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tools\cli\adaparse.cpp:292:3: error: if with identical then and else branches [bugprone-branch-clone,-warnings-as-errors]
+  292 |   if (to_diagram) {
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tools\cli\adaparse.cpp:294:5: note: else branch starts here
+  294 |   } else {
+      |     ^
+Suppressed 13517 warnings (13517 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+5 warnings treated as errors

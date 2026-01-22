@@ -1,0 +1,10 @@
+Checks: abseil-redundant-strcat-calls,abseil-str-cat-append,altera-struct-pack-align,boost-use-to-string,bugprone-dynamic-static-initializers,bugprone-inaccurate-erase,bugprone-multiple-new-in-one-expression,bugprone-not-null-terminated-result,bugprone-optional-value-conversion,bugprone-sizeof-expression,bugprone-string-constructor,bugprone-suspicious-memset-usage,bugprone-suspicious-realloc-usage,bugprone-unhandled-self-assignment,bugprone-unique-ptr-array-mismatch,bugprone-unused-local-non-trivial-variable,bugprone-unused-return-value,cert-mem57-cpp,cppcoreguidelines-avoid-capturing-lambda-coroutines,cppcoreguidelines-no-malloc,cppcoreguidelines-prefer-member-initializer,cppcoreguidelines-pro-type-member-init,cppcoreguidelines-rvalue-reference-param-not-moved,cppcoreguidelines-slicing,cppcoreguidelines-special-member-functions,fuchsia-statically-constructed-objects,hicpp-ignored-remove-result,llvm-twine-local,misc-non-copyable-objects,misc-throw-by-value-catch-by-reference,modernize-make-shared,modernize-min-max-use-initializer-list,modernize-pass-by-value,modernize-replace-auto-ptr,modernize-shrink-to-fit,modernize-use-emplace,performance-enum-size,performance-for-range-copy,performance-implicit-conversion-in-loop,performance-inefficient-string-concatenation,performance-inefficient-vector-operation,performance-move-constructor-init,performance-no-automatic-move,performance-unnecessary-copy-initialization,performance-unnecessary-value-param
+HeaderFilterRegex: .
+WarningsAsErrors: '*'
+CheckOptions:
+- key: modernize-deprecated-headers.CheckHeaderFile
+  value: false
+- key: performance-move-const-arg.CheckTriviallyCopyableMove
+  value: false
+- key: bugprone-unhandled-self-assignment.WarnOnlyIfThisHasSuspiciousField
+  value: false

@@ -1,0 +1,624 @@
+=== clang-tidy MEMORY CHECKS for ada ===
+Using config: memory_clang_tidy\ada__.clang-tidy.yaml
+
+
+--- File: benchmarks\bbc_bench.cpp ---
+191 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\bbc_bench.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\bbc_bench.cpp:6:1: error: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects,-warnings-as-errors]
+    6 | std::string url_examples[] = {
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:19:1: error: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects,-warnings-as-errors]
+   19 | event_collector collector;
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:34:35: error: the parameter 'filename' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param,-warnings-as-errors]
+   34 | std::string read_file(std::string filename) {
+      |                                   ^
+      |                       const      &
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:49:21: error: unused local variable 'ss' of type 'std::stringstream' (aka 'basic_stringstream<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   49 |   std::stringstream ss{str};
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_template.cpp:17:1: error: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_template.cpp:17:1)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size,-warnings-as-errors]
+   17 | enum { JUST_PARSE = 1, PARSE_AND_HREF = 0 };
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:24:8: error: class 'event_count' defines a copy constructor and a copy assignment operator but does not define a destructor, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions,-warnings-as-errors]
+   24 | struct event_count {
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:27:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   25 |   std::chrono::duration<double> elapsed;
+      |                                        
+      |                                        {}
+   26 |   std::vector<unsigned long long> event_counts;
+      |                                               
+      |                                               {}
+   27 |   event_count() : elapsed(0), event_counts{0, 0, 0, 0, 0} {}
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:28:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   28 |   event_count(const std::chrono::duration<double> _elapsed,
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:31:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   31 |   event_count(const event_count& other)
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:35:8: error: enum 'event_counter_types' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size,-warnings-as-errors]
+   35 |   enum event_counter_types {
+      |        ^
+Suppressed 181 warnings (181 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+10 warnings treated as errors
+--- File: benchmarks\bench.cpp ---
+191 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\bench.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\bench.cpp:6:1: error: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects,-warnings-as-errors]
+    6 | std::string url_examples_default[] = {
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:19:1: error: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects,-warnings-as-errors]
+   19 | event_collector collector;
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:34:35: error: the parameter 'filename' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param,-warnings-as-errors]
+   34 | std::string read_file(std::string filename) {
+      |                                   ^
+      |                       const      &
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:49:21: error: unused local variable 'ss' of type 'std::stringstream' (aka 'basic_stringstream<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   49 |   std::stringstream ss{str};
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_template.cpp:17:1: error: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_template.cpp:17:1)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size,-warnings-as-errors]
+   17 | enum { JUST_PARSE = 1, PARSE_AND_HREF = 0 };
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:24:8: error: class 'event_count' defines a copy constructor and a copy assignment operator but does not define a destructor, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions,-warnings-as-errors]
+   24 | struct event_count {
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:27:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   25 |   std::chrono::duration<double> elapsed;
+      |                                        
+      |                                        {}
+   26 |   std::vector<unsigned long long> event_counts;
+      |                                               
+      |                                               {}
+   27 |   event_count() : elapsed(0), event_counts{0, 0, 0, 0, 0} {}
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:28:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   28 |   event_count(const std::chrono::duration<double> _elapsed,
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:31:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   31 |   event_count(const event_count& other)
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:35:8: error: enum 'event_counter_types' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size,-warnings-as-errors]
+   35 |   enum event_counter_types {
+      |        ^
+Suppressed 181 warnings (181 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+10 warnings treated as errors
+--- File: benchmarks\benchmark_template.cpp ---
+1 warning and 20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_template.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_template.cpp:17:1: error: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_template.cpp:17:1)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size,-warnings-as-errors]
+   17 | enum { JUST_PARSE = 1, PARSE_AND_HREF = 0 };
+      | ^
+1 warning treated as error
+--- File: benchmarks\bench_search_params.cpp ---
+190 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\bench_search_params.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\bench_search_params.cpp:7:1: error: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects,-warnings-as-errors]
+    7 | std::string url_examples_default[] = {
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:19:1: error: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects,-warnings-as-errors]
+   19 | event_collector collector;
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:34:35: error: the parameter 'filename' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param,-warnings-as-errors]
+   34 | std::string read_file(std::string filename) {
+      |                                   ^
+      |                       const      &
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:49:21: error: unused local variable 'ss' of type 'std::stringstream' (aka 'basic_stringstream<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   49 |   std::stringstream ss{str};
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:24:8: error: class 'event_count' defines a copy constructor and a copy assignment operator but does not define a destructor, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions,-warnings-as-errors]
+   24 | struct event_count {
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:27:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   25 |   std::chrono::duration<double> elapsed;
+      |                                        
+      |                                        {}
+   26 |   std::vector<unsigned long long> event_counts;
+      |                                               
+      |                                               {}
+   27 |   event_count() : elapsed(0), event_counts{0, 0, 0, 0, 0} {}
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:28:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   28 |   event_count(const std::chrono::duration<double> _elapsed,
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:31:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   31 |   event_count(const event_count& other)
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:35:8: error: enum 'event_counter_types' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size,-warnings-as-errors]
+   35 |   enum event_counter_types {
+      |        ^
+Suppressed 181 warnings (181 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+9 warnings treated as errors
+--- File: benchmarks\model_bench.cpp ---
+189 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\model_bench.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\model_bench.cpp:10:1: error: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects,-warnings-as-errors]
+   10 | event_collector collector;
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\model_bench.cpp:23:35: error: the parameter 'filename' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param,-warnings-as-errors]
+   23 | std::string read_file(std::string filename) {
+      |                                   ^
+      |                       const      &
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\model_bench.cpp:38:21: error: unused local variable 'ss' of type 'std::stringstream' (aka 'basic_stringstream<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   38 |   std::stringstream ss{str};
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:24:8: error: class 'event_count' defines a copy constructor and a copy assignment operator but does not define a destructor, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions,-warnings-as-errors]
+   24 | struct event_count {
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:27:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   25 |   std::chrono::duration<double> elapsed;
+      |                                        
+      |                                        {}
+   26 |   std::vector<unsigned long long> event_counts;
+      |                                               
+      |                                               {}
+   27 |   event_count() : elapsed(0), event_counts{0, 0, 0, 0, 0} {}
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:28:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   28 |   event_count(const std::chrono::duration<double> _elapsed,
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:31:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   31 |   event_count(const event_count& other)
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:35:8: error: enum 'event_counter_types' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size,-warnings-as-errors]
+   35 |   enum event_counter_types {
+      |        ^
+Suppressed 181 warnings (181 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+8 warnings treated as errors
+--- File: benchmarks\percent_encode.cpp ---
+84 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\percent_encode.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\percent_encode.cpp:7:1: error: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects,-warnings-as-errors]
+    7 | event_collector collector;
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:24:8: error: class 'event_count' defines a copy constructor and a copy assignment operator but does not define a destructor, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions,-warnings-as-errors]
+   24 | struct event_count {
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:27:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   25 |   std::chrono::duration<double> elapsed;
+      |                                        
+      |                                        {}
+   26 |   std::vector<unsigned long long> event_counts;
+      |                                               
+      |                                               {}
+   27 |   event_count() : elapsed(0), event_counts{0, 0, 0, 0, 0} {}
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:28:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   28 |   event_count(const std::chrono::duration<double> _elapsed,
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:31:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   31 |   event_count(const event_count& other)
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:35:8: error: enum 'event_counter_types' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size,-warnings-as-errors]
+   35 |   enum event_counter_types {
+      |        ^
+Suppressed 78 warnings (78 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+6 warnings treated as errors
+--- File: benchmarks\urlpattern.cpp ---
+190 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\urlpattern.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:19:1: error: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects,-warnings-as-errors]
+   19 | event_collector collector;
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:34:35: error: the parameter 'filename' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param,-warnings-as-errors]
+   34 | std::string read_file(std::string filename) {
+      |                                   ^
+      |                       const      &
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:49:21: error: unused local variable 'ss' of type 'std::stringstream' (aka 'basic_stringstream<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   49 |   std::stringstream ss{str};
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:24:8: error: class 'event_count' defines a copy constructor and a copy assignment operator but does not define a destructor, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions,-warnings-as-errors]
+   24 | struct event_count {
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:27:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   25 |   std::chrono::duration<double> elapsed;
+      |                                        
+      |                                        {}
+   26 |   std::vector<unsigned long long> event_counts;
+      |                                               
+      |                                               {}
+   27 |   event_count() : elapsed(0), event_counts{0, 0, 0, 0, 0} {}
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:28:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   28 |   event_count(const std::chrono::duration<double> _elapsed,
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:31:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   31 |   event_count(const event_count& other)
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:35:8: error: enum 'event_counter_types' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size,-warnings-as-errors]
+   35 |   enum event_counter_types {
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\urlpattern.cpp:14:1: error: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects,-warnings-as-errors]
+   14 | std::string url_examples[] = {
+      | ^
+Suppressed 181 warnings (181 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+9 warnings treated as errors
+--- File: benchmarks\wpt_bench.cpp ---
+190 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\wpt_bench.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:19:1: error: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects,-warnings-as-errors]
+   19 | event_collector collector;
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:34:35: error: the parameter 'filename' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param,-warnings-as-errors]
+   34 | std::string read_file(std::string filename) {
+      |                                   ^
+      |                       const      &
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\benchmark_header.h:49:21: error: unused local variable 'ss' of type 'std::stringstream' (aka 'basic_stringstream<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   49 |   std::stringstream ss{str};
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:24:8: error: class 'event_count' defines a copy constructor and a copy assignment operator but does not define a destructor, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions,-warnings-as-errors]
+   24 | struct event_count {
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:27:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   25 |   std::chrono::duration<double> elapsed;
+      |                                        
+      |                                        {}
+   26 |   std::vector<unsigned long long> event_counts;
+      |                                               
+      |                                               {}
+   27 |   event_count() : elapsed(0), event_counts{0, 0, 0, 0, 0} {}
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:28:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   28 |   event_count(const std::chrono::duration<double> _elapsed,
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:31:3: error: constructor does not initialize these fields: elapsed, event_counts [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   31 |   event_count(const event_count& other)
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\performancecounters/event_counter.h:35:8: error: enum 'event_counter_types' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size,-warnings-as-errors]
+   35 |   enum event_counter_types {
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\wpt_bench.cpp:10:1: error: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\benchmarks\wpt_bench.cpp:10:1)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::int8_t' (1 byte) as the base type to reduce its size [performance-enum-size,-warnings-as-errors]
+   10 | enum {
+      | ^
+Suppressed 181 warnings (181 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+9 warnings treated as errors
+--- File: fuzz\ada_c.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\ada_c.c.
+Found compiler error(s).
+--- File: fuzz\can_parse.cc ---
+95 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\can_parse.cc.
+Suppressed 95 warnings (95 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: fuzz\idna.cc ---
+96 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\idna.cc.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\idna.cc:11:15: error: unused local variable 'source' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   11 |   std::string source = fdp.ConsumeRandomLengthString(256);
+      |               ^
+Suppressed 95 warnings (95 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: fuzz\parse.cc ---
+95 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\parse.cc.
+Suppressed 95 warnings (95 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: fuzz\url_pattern.cc ---
+95 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\url_pattern.cc.
+Suppressed 95 warnings (95 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: fuzz\url_search_params.cc ---
+95 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\fuzz\url_search_params.cc.
+Suppressed 95 warnings (95 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: singleheader\demo.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\singleheader\demo.c.
+Found compiler error(s).
+--- File: singleheader\demo.cpp ---
+158 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\singleheader\demo.cpp.
+Suppressed 158 warnings (158 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ada.cpp ---
+184 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:16:8: error: accessing fields in struct 'ada_string' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+   16 | struct ada_string {
+      |        ^
+   17 |   const char* data;
+   18 |   size_t length;
+   19 | };
+      |  
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:16:8: note: use "__attribute__((aligned(16)))" to align struct 'ada_string' to 16 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:21:8: error: accessing fields in struct 'ada_owned_string' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+   21 | struct ada_owned_string {
+      |        ^
+   22 |   const char* data;
+   23 |   size_t length;
+   24 | };
+      |  
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:21:8: note: use "__attribute__((aligned(16)))" to align struct 'ada_owned_string' to 16 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:26:8: error: accessing fields in struct 'ada_string_pair' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 32 bytes [altera-struct-pack-align,-warnings-as-errors]
+   26 | struct ada_string_pair {
+      |        ^
+   27 |   ada_string key;
+   28 |   ada_string value;
+   29 | };
+      |  
+      |   __attribute__((aligned(32)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:26:8: note: use "__attribute__((aligned(32)))" to align struct 'ada_string_pair' to 32 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:38:8: error: accessing fields in struct 'ada_url_components' is inefficient due to poor alignment; currently aligned to 4 bytes, but recommended alignment is 32 bytes [altera-struct-pack-align,-warnings-as-errors]
+   38 | struct ada_url_components {
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:38:8: note: use "__attribute__((aligned(32)))" to align struct 'ada_url_components' to 32 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:120:15: error: unused local variable 'out' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  120 |   std::string out = r->get_origin();
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:450:15: error: unused local variable 'out' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  450 |   std::string out = ada::idna::to_unicode(std::string_view(input, length));
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:459:15: error: unused local variable 'out' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  459 |   std::string out = ada::idna::to_ascii(std::string_view(input, length));
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:482:15: error: unused local variable 'out' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  482 |   std::string out = r->to_string();
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:744:9: error: accessing fields in struct 'ada_version_components' is inefficient due to poor alignment; currently aligned to 4 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+  744 | typedef struct {
+      |         ^
+  745 |   int major;
+  746 |   int minor;
+  747 |   int revision;
+  748 | } ada_version_components;
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:744:9: note: use "__attribute__((aligned(16)))" to align struct 'ada_version_components' to 16 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:8108:8: error: accessing fields in struct 'directions' is inefficient due to padding; only needs 9 bytes but is using 12 bytes [altera-struct-pack-align,-warnings-as-errors]
+ 8108 | struct directions {
+      |        ^
+ 8109 |   uint32_t start_code;
+ 8110 |   uint32_t final_code;
+ 8111 |   direction direct;
+ 8112 | };
+      |  
+      |   __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:8108:8: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'directions'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:8108:8: error: accessing fields in struct 'directions' is inefficient due to poor alignment; currently aligned to 4 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+ 8108 | struct directions {
+      |        ^
+ 8109 |   uint32_t start_code;
+ 8110 |   uint32_t final_code;
+ 8111 |   direction direct;
+ 8112 | };
+      |  
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:8108:8: note: use "__attribute__((aligned(16)))" to align struct 'directions' to 16 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9468:15: error: unused local variable 'mapped_string' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9468 |   std::string mapped_string = std::string(ut8_string);
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9504:22: error: unused local variable 'pre_normal' of type 'std::u32string' (aka 'basic_string<char32_t, char_traits<char32_t>, allocator<char32_t>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9504 |       std::u32string pre_normal = post_map;
+      |                      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9591:22: error: unused local variable 'pre_normal' of type 'std::u32string' (aka 'basic_string<char32_t, char_traits<char32_t>, allocator<char32_t>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9591 |       std::u32string pre_normal = post_map;
+      |                      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9657:24: error: unused local variable 'tmp_buffer' of type 'std::u32string' (aka 'basic_string<char32_t, char_traits<char32_t>, allocator<char32_t>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9657 |         std::u32string tmp_buffer;
+      |                        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9668:23: error: unused local variable 'final_utf8' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9668 |           std::string final_utf8(utf8_size, '\0');
+      |                       ^
+Suppressed 168 warnings (168 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+16 warnings treated as errors
+--- File: src\ada_c.cpp ---
+5 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:16:8: error: accessing fields in struct 'ada_string' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+   16 | struct ada_string {
+      |        ^
+   17 |   const char* data;
+   18 |   size_t length;
+   19 | };
+      |  
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:16:8: note: use "__attribute__((aligned(16)))" to align struct 'ada_string' to 16 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:21:8: error: accessing fields in struct 'ada_owned_string' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+   21 | struct ada_owned_string {
+      |        ^
+   22 |   const char* data;
+   23 |   size_t length;
+   24 | };
+      |  
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:21:8: note: use "__attribute__((aligned(16)))" to align struct 'ada_owned_string' to 16 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:26:8: error: accessing fields in struct 'ada_string_pair' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 32 bytes [altera-struct-pack-align,-warnings-as-errors]
+   26 | struct ada_string_pair {
+      |        ^
+   27 |   ada_string key;
+   28 |   ada_string value;
+   29 | };
+      |  
+      |   __attribute__((aligned(32)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:26:8: note: use "__attribute__((aligned(32)))" to align struct 'ada_string_pair' to 32 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:38:8: error: constructor does not initialize these fields: protocol_end, username_end, host_start, host_end, port, pathname_start, search_start, hash_start [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   38 | struct ada_url_components {
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:744:9: error: accessing fields in struct 'ada_version_components' is inefficient due to poor alignment; currently aligned to 4 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+  744 | typedef struct {
+      |         ^
+  745 |   int major;
+  746 |   int minor;
+  747 |   int revision;
+  748 | } ada_version_components;
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_c.cpp:744:9: note: use "__attribute__((aligned(16)))" to align struct 'ada_version_components' to 16 bytes
+5 warnings treated as errors
+--- File: src\ada_idna.cpp ---
+55 warnings and 20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:8108:8: error: accessing fields in struct 'directions' is inefficient due to padding; only needs 9 bytes but is using 12 bytes [altera-struct-pack-align,-warnings-as-errors]
+ 8108 | struct directions {
+      |        ^
+ 8109 |   uint32_t start_code;
+ 8110 |   uint32_t final_code;
+ 8111 |   direction direct;
+ 8112 | };
+      |  
+      |   __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:8108:8: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'directions'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:8108:8: error: accessing fields in struct 'directions' is inefficient due to poor alignment; currently aligned to 4 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+ 8108 | struct directions {
+      |        ^
+ 8109 |   uint32_t start_code;
+ 8110 |   uint32_t final_code;
+ 8111 |   direction direct;
+ 8112 | };
+      |  
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:8108:8: note: use "__attribute__((aligned(16)))" to align struct 'directions' to 16 bytes
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\string:471:38: note: 'std::to_string' declared here
+  471 | _EXPORT_STD _NODISCARD inline string to_string(int _Val) {
+      |                                      ^
+Suppressed 43 warnings (43 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+12 warnings treated as errors
+--- File: src\checkers.cpp ---
+29 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\checkers.cpp.
+Suppressed 29 warnings (29 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\helpers.cpp ---
+170 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\helpers.cpp.
+Suppressed 170 warnings (170 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\implementation.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\implementation.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\parser.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\parser.cpp.
+Found compiler error(s).
+--- File: src\serializers.cpp ---
+47 warnings and 7 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\serializers.cpp.
+Suppressed 46 warnings (46 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\unicode.cpp ---
+51 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\unicode.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:8108:8: error: accessing fields in struct 'directions' is inefficient due to padding; only needs 9 bytes but is using 12 bytes [altera-struct-pack-align,-warnings-as-errors]
+ 8108 | struct directions {
+      |        ^
+ 8109 |   uint32_t start_code;
+ 8110 |   uint32_t final_code;
+ 8111 |   direction direct;
+ 8112 | };
+      |  
+      |   __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:8108:8: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'directions'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:8108:8: error: accessing fields in struct 'directions' is inefficient due to poor alignment; currently aligned to 4 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+ 8108 | struct directions {
+      |        ^
+ 8109 |   uint32_t start_code;
+ 8110 |   uint32_t final_code;
+ 8111 |   direction direct;
+ 8112 | };
+      |  
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:8108:8: note: use "__attribute__((aligned(16)))" to align struct 'directions' to 16 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9468:15: error: unused local variable 'mapped_string' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9468 |   std::string mapped_string = std::string(ut8_string);
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9504:22: error: unused local variable 'pre_normal' of type 'std::u32string' (aka 'basic_string<char32_t, char_traits<char32_t>, allocator<char32_t>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9504 |       std::u32string pre_normal = post_map;
+      |                      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9591:22: error: unused local variable 'pre_normal' of type 'std::u32string' (aka 'basic_string<char32_t, char_traits<char32_t>, allocator<char32_t>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9591 |       std::u32string pre_normal = post_map;
+      |                      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9657:24: error: unused local variable 'tmp_buffer' of type 'std::u32string' (aka 'basic_string<char32_t, char_traits<char32_t>, allocator<char32_t>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9657 |         std::u32string tmp_buffer;
+      |                        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\ada_idna.cpp:9668:23: error: unused local variable 'final_utf8' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 9668 |           std::string final_utf8(utf8_size, '\0');
+      |                       ^
+Suppressed 44 warnings (44 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+7 warnings treated as errors
+--- File: src\url.cpp ---
+46 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\url.cpp.
+Suppressed 46 warnings (46 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\url_aggregator.cpp ---
+44 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\url_aggregator.cpp.
+Suppressed 44 warnings (44 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\url_components.cpp ---
+44 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\src\url_components.cpp.
+Suppressed 44 warnings (44 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\url_pattern.cpp ---
+
+--- File: src\url_pattern_helpers.cpp ---
+
+--- File: src\url_pattern_regex.cpp ---
+
+--- File: tests\ada_c.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\ada_c.cpp.
+Found compiler error(s).
+--- File: tests\basic_fuzzer.cpp ---
+158 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\basic_fuzzer.cpp.
+Suppressed 158 warnings (158 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: tests\basic_tests.cpp ---
+158 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\basic_tests.cpp.
+Suppressed 158 warnings (158 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: tests\from_file_tests.cpp ---
+158 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\from_file_tests.cpp.
+Suppressed 158 warnings (158 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: tests\url_components.cpp ---
+180 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\url_components.cpp.
+Suppressed 180 warnings (180 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: tests\url_search_params.cpp ---
+54 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ada\tests\url_search_params.cpp.
+Suppressed 54 warnings (54 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: tests\wpt_urlpattern_tests.cpp ---

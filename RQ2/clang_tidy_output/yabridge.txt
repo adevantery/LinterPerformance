@@ -1,0 +1,1462 @@
+=== clang-tidy run for yabridge ===
+
+--- File: src\chainloader\clap-chainloader.cpp ---
+12322 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\chainloader\clap-chainloader.cpp.
+Suppressed 12322 warnings (12322 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\chainloader\utils.cpp ---
+13567 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\chainloader\utils.cpp.
+Suppressed 13567 warnings (13567 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\chainloader\vst2-chainloader.cpp ---
+12322 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\chainloader\vst2-chainloader.cpp.
+Suppressed 12322 warnings (12322 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\chainloader\vst3-chainloader.cpp ---
+12322 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\chainloader\vst3-chainloader.cpp.
+Suppressed 12322 warnings (12322 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\audio-shm.cpp ---
+13692 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\audio-shm.cpp.
+Suppressed 13696 warnings (13692 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\configuration.cpp ---
+13608 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\configuration.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\configuration.cpp:29:30: warning: 2 adjacent parameters of 'Configuration' of similar type ('const int &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   29 | Configuration::Configuration(const fs::path& config_path,
+      |                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   30 |                              const fs::path& yabridge_path)
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\configuration.cpp:29:46: note: the first parameter in the range is 'config_path'
+   29 | Configuration::Configuration(const fs::path& config_path,
+      |                                              ^~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\configuration.cpp:30:46: note: the last parameter in the range is 'yabridge_path'
+   30 |                              const fs::path& yabridge_path)
+      |                                              ^~~~~~~~~~~~~
+Suppressed 13607 warnings (13607 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\linking.cpp ---
+1542 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\linking.cpp.
+Suppressed 1542 warnings (1542 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\notifications.cpp ---
+14705 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\notifications.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\notifications.cpp:90:5: warning: if with identical inner if statement [bugprone-branch-clone]
+   90 |     if (!handle) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\notifications.cpp:92:9: note: inner if starts here
+   92 |         if (!handle) {
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\notifications.cpp:170:11: warning: empty catch statements hide issues; to handle exceptions appropriately, consider re-throwing, handling, or avoiding catch altogether [bugprone-empty-catch]
+  170 |         } catch (const std::system_error&) {
+      |           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\notifications.cpp:206:23: warning: unused local variable 'formatted_body_str' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable]
+  206 |     const std::string formatted_body_str = formatted_body.str();
+      |                       ^
+Suppressed 14702 warnings (14702 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\plugins.cpp ---
+13354 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\plugins.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\plugins.cpp:51:5: warning: switching on non-enum value without default case may not cover all cases [bugprone-switch-missing-default-case]
+   51 |     switch (machine_type) {
+      |     ^
+Suppressed 13353 warnings (13353 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\process.cpp ---
+13723 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\process.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\process.cpp:90:62: warning: repeated branch body in conditional chain [bugprone-branch-clone]
+   90 |     if (const char* xdg_data_home = getenv("XDG_DATA_HOME")) {
+      |                                                              ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\process.cpp:93:6: note: end of the original
+   93 |     } else if (const char* home_directory = getenv("HOME")) {
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\process.cpp:93:61: note: clone 1 starts here
+   93 |     } else if (const char* home_directory = getenv("HOME")) {
+      |                                                             ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\process.cpp:126:5: warning: 2 adjacent parameters of 'search_in_path' of similar type ('const int &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  126 |     const std::vector<ghc::filesystem::path>& path,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  127 |     const std::string_view& target) {
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\process.cpp:126:47: note: the first parameter in the range is 'path'
+  126 |     const std::vector<ghc::filesystem::path>& path,
+      |                                               ^~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\process.cpp:127:29: note: the last parameter in the range is 'target'
+  127 |     const std::string_view& target) {
+      |                             ^~~~~~
+Suppressed 13726 warnings (13721 in non-user code, 5 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\utils.cpp ---
+3867 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp:44:67: warning: repeated branch body in conditional chain [bugprone-branch-clone]
+   44 |     if (const auto directory = getenv(temp_dir_override_env_var)) {
+      |                                                                   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp:47:6: note: end of the original
+   47 |     } else if (const auto directory = getenv("XDG_RUNTIME_DIR")) {
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp:47:66: note: clone 1 starts here
+   47 |     } else if (const auto directory = getenv("XDG_RUNTIME_DIR")) {
+      |                                                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp:49:12: note: clone 2 starts here
+   49 |     } else {
+      |            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp:97:34: warning: 2 adjacent parameters of 'strlcpy_buffer' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   97 | size_t strlcpy_buffer(char* dst, const std::string& src, size_t size) {
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp:97:53: note: the first parameter in the range is 'src'
+   97 | size_t strlcpy_buffer(char* dst, const std::string& src, size_t size) {
+      |                                                     ^~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp:97:65: note: the last parameter in the range is 'size'
+   97 | size_t strlcpy_buffer(char* dst, const std::string& src, size_t size) {
+      |                                                                 ^~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp:97:34: note: 
+   97 | size_t strlcpy_buffer(char* dst, const std::string& src, size_t size) {
+      |                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp:97:58: note: 'const int &' and 'size_t' parameters accept and bind the same kind of values
+   97 | size_t strlcpy_buffer(char* dst, const std::string& src, size_t size) {
+      |                                                          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp:97:58: note: 'const int &' and 'size_t' may be implicitly converted: 'const int &' (as 'int') -> 'size_t' (as 'unsigned long long'), 'size_t' (as 'unsigned long long') -> 'const int &' (as 'int')
+Suppressed 3868 warnings (3865 in non-user code, 3 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\communication\common.cpp ---
+18230 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\communication\common.cpp.
+Suppressed 18230 warnings (18230 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\communication\vst2.cpp ---
+14712 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\communication\vst2.cpp.
+Suppressed 14716 warnings (14712 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\logging\clap.cpp ---
+14446 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\clap.cpp.
+Suppressed 14450 warnings (14446 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\logging\common.cpp ---
+14341 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\common.cpp.
+Suppressed 14343 warnings (14341 in non-user code, 2 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\logging\vst2.cpp ---
+13957 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:370:5: warning: 2 adjacent parameters of 'log_event' of similar type ('int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  370 |     int opcode,
+      |     ^~~~~~~~~~~
+  371 |     int index,
+      |     ~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:370:9: note: the first parameter in the range is 'opcode'
+  370 |     int opcode,
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:371:9: note: the last parameter in the range is 'index'
+  371 |     int index,
+      |         ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:372:5: warning: 2 adjacent parameters of 'log_event' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  372 |     intptr_t value,
+      |     ^~~~~~~~~~~~~~~
+  373 |     const Vst2Event::Payload& payload,
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:372:14: note: the first parameter in the range is 'value'
+  372 |     intptr_t value,
+      |              ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:373:31: note: the last parameter in the range is 'payload'
+  373 |     const Vst2Event::Payload& payload,
+      |                               ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:372:5: note: 
+  372 |     intptr_t value,
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:373:5: note: 'intptr_t' and 'const int &' parameters accept and bind the same kind of values
+  373 |     const Vst2Event::Payload& payload,
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:373:5: note: 'intptr_t' and 'const int &' may be implicitly converted: 'intptr_t' (as 'long long') -> 'const int &' (as 'int'), 'const int &' (as 'int') -> 'intptr_t' (as 'long long')
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:374:5: warning: 2 adjacent parameters of 'log_event' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  374 |     float option,
+      |     ^~~~~~~~~~~~~
+  375 |     const std::optional<Vst2Event::Payload>& value_payload) {
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:374:11: note: the first parameter in the range is 'option'
+  374 |     float option,
+      |           ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:375:46: note: the last parameter in the range is 'value_payload'
+  375 |     const std::optional<Vst2Event::Payload>& value_payload) {
+      |                                              ^~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:375:5: note: 'float' and 'const int &' parameters accept and bind the same kind of values
+  375 |     const std::optional<Vst2Event::Payload>& value_payload) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp:375:5: note: 'float' and 'const int &' may be implicitly converted: 'float' -> 'const int &' (as 'int'), 'const int &' (as 'int') -> 'float'
+Suppressed 13959 warnings (13954 in non-user code, 5 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\logging\vst3.cpp ---
+15831 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst3.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst3.cpp:58:5: warning: 2 adjacent parameters of 'log_query_interface' of similar type are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   58 |     tresult result,
+      |     ^~~~~~~~~~~~~~~
+   59 |     const std::optional<Steinberg::FUID>& uid) {
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst3.cpp:58:13: note: the first parameter in the range is 'result'
+   58 |     tresult result,
+      |             ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst3.cpp:59:43: note: the last parameter in the range is 'uid'
+   59 |     const std::optional<Steinberg::FUID>& uid) {
+      |                                           ^~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst3.cpp:59:5: note: 'int' and 'const int &' parameters accept and bind the same kind of values
+   59 |     const std::optional<Steinberg::FUID>& uid) {
+      |     ^
+Suppressed 15834 warnings (15830 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst2.cpp ---
+10324 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst2.cpp.
+Suppressed 10328 warnings (10324 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\clap\events.cpp ---
+10019 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\events.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\events.cpp:104:5: warning: if with identical then and else branches [bugprone-branch-clone]
+  104 |     if (payload) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\events.cpp:106:7: note: else branch starts here
+  106 |     } else {
+      |       ^
+Suppressed 10018 warnings (10018 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\clap\host.cpp ---
+10552 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\host.cpp.
+Suppressed 10552 warnings (10552 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\clap\plugin.cpp ---
+10553 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\plugin.cpp.
+Suppressed 10557 warnings (10553 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\clap\process.cpp ---
+10327 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\process.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\process.cpp:41:5: warning: if with identical then and else branches [bugprone-branch-clone]
+   41 |     if (process.transport) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\process.cpp:43:7: note: else branch starts here
+   43 |     } else {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\process.cpp:113:49: warning: repeated branch body in conditional chain [bugprone-branch-clone]
+  113 |         if (process.audio_outputs[port].data32) {
+      |                                                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\process.cpp:116:10: note: end of the original
+  116 |         } else if (process.audio_outputs[port].data64) {
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\process.cpp:116:56: note: clone 1 starts here
+  116 |         } else if (process.audio_outputs[port].data64) {
+      |                                                        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\process.cpp:130:5: warning: 2 adjacent parameters of 'reconstruct' of similar type ('int &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  130 |     std::vector<std::vector<void*>>& input_pointers,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  131 |     std::vector<std::vector<void*>>& output_pointers) {
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\process.cpp:130:38: note: the first parameter in the range is 'input_pointers'
+  130 |     std::vector<std::vector<void*>>& input_pointers,
+      |                                      ^~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\process.cpp:131:38: note: the last parameter in the range is 'output_pointers'
+  131 |     std::vector<std::vector<void*>>& output_pointers) {
+      |                                      ^~~~~~~~~~~~~~~
+Suppressed 10328 warnings (10324 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\clap\stream.cpp ---
+8904 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\stream.cpp.
+Suppressed 8904 warnings (8904 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\clap\ext\audio-ports-config.cpp ---
+10551 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\audio-ports-config.cpp.
+Suppressed 10551 warnings (10551 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\clap\ext\audio-ports.cpp ---
+10552 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\audio-ports.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\audio-ports.cpp:41:9: warning: switch has 2 consecutive identical branches [bugprone-branch-clone]
+   41 |         case AudioPortType::Mono:
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\audio-ports.cpp:46:18: note: last of these clones ends here
+   46 |             break;
+      |                  ^
+Suppressed 10551 warnings (10551 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\clap\ext\note-name.cpp ---
+10551 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\note-name.cpp.
+Suppressed 10551 warnings (10551 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\clap\ext\note-ports.cpp ---
+10551 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\note-ports.cpp.
+Suppressed 10551 warnings (10551 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\clap\ext\params.cpp ---
+10552 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\params.cpp.
+Suppressed 10552 warnings (10552 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\attribute-list.cpp ---
+15173 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\attribute-list.cpp.
+Suppressed 15173 warnings (15173 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\base.cpp ---
+14576 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\base.cpp.
+Suppressed 14576 warnings (14576 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\bstream.cpp ---
+11435 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\bstream.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\bstream.cpp:73:9: warning: if with identical then and else branches [bugprone-branch-clone]
+   73 |         if (Steinberg::IPtr<Steinberg::Vst::IAttributeList>
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\bstream.cpp:77:11: note: else branch starts here
+   77 |         } else {
+      |           ^
+Suppressed 11434 warnings (11434 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\component-handler-proxy.cpp ---
+10434 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler-proxy.cpp:22:5: warning: 2 adjacent parameters of 'ConstructArgs' of similar type ('int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   22 |     Steinberg::IPtr<Steinberg::FUnknown> object,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   23 |     size_t owner_instance_id) noexcept
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler-proxy.cpp:22:42: note: the first parameter in the range is 'object'
+   22 |     Steinberg::IPtr<Steinberg::FUnknown> object,
+      |                                          ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler-proxy.cpp:23:12: note: the last parameter in the range is 'owner_instance_id'
+   23 |     size_t owner_instance_id) noexcept
+      |            ^~~~~~~~~~~~~~~~~
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\connection-point-proxy.cpp ---
+11883 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\connection-point-proxy.cpp.
+Suppressed 11883 warnings (11883 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\context-menu-proxy.cpp ---
+10434 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu-proxy.cpp:22:5: warning: 3 adjacent parameters of 'ConstructArgs' of similar type ('int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   22 |     Steinberg::IPtr<Steinberg::FUnknown> object,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   23 |     size_t owner_instance_id,
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~
+   24 |     size_t context_menu_id)
+      |     ~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu-proxy.cpp:22:42: note: the first parameter in the range is 'object'
+   22 |     Steinberg::IPtr<Steinberg::FUnknown> object,
+      |                                          ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu-proxy.cpp:24:12: note: the last parameter in the range is 'context_menu_id'
+   24 |     size_t context_menu_id)
+      |            ^~~~~~~~~~~~~~~
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\context-menu-target.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu-target.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\event-list.cpp ---
+9954 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\event-list.cpp.
+Suppressed 9954 warnings (9954 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\host-context-proxy.cpp ---
+10434 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context-proxy.cpp:22:5: warning: 2 adjacent parameters of 'ConstructArgs' of similar type ('int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   22 |     Steinberg::IPtr<Steinberg::FUnknown> object,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   23 |     std::optional<size_t> owner_instance_id) noexcept
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context-proxy.cpp:22:42: note: the first parameter in the range is 'object'
+   22 |     Steinberg::IPtr<Steinberg::FUnknown> object,
+      |                                          ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context-proxy.cpp:23:27: note: the last parameter in the range is 'owner_instance_id'
+   23 |     std::optional<size_t> owner_instance_id) noexcept
+      |                           ^~~~~~~~~~~~~~~~~
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\message.cpp ---
+11882 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\message.cpp.
+Suppressed 11882 warnings (11882 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\param-value-queue.cpp ---
+9957 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\param-value-queue.cpp.
+Suppressed 9957 warnings (9957 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\parameter-changes.cpp ---
+9957 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\parameter-changes.cpp.
+Suppressed 9957 warnings (9957 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\physical-ui-map-list.cpp ---
+8905 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\physical-ui-map-list.cpp.
+Suppressed 8905 warnings (8905 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plug-frame-proxy.cpp ---
+10434 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame-proxy.cpp:22:5: warning: 2 adjacent parameters of 'ConstructArgs' of similar type ('int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   22 |     Steinberg::IPtr<Steinberg::FUnknown> object,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   23 |     size_t owner_instance_id) noexcept
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame-proxy.cpp:22:42: note: the first parameter in the range is 'object'
+   22 |     Steinberg::IPtr<Steinberg::FUnknown> object,
+      |                                          ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame-proxy.cpp:23:12: note: the last parameter in the range is 'owner_instance_id'
+   23 |     size_t owner_instance_id) noexcept
+      |            ^~~~~~~~~~~~~~~~~
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plug-view-proxy.cpp ---
+10434 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view-proxy.cpp:22:5: warning: 2 adjacent parameters of 'ConstructArgs' of similar type ('int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   22 |     Steinberg::IPtr<Steinberg::FUnknown> object,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   23 |     size_t owner_instance_id) noexcept
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view-proxy.cpp:22:42: note: the first parameter in the range is 'object'
+   22 |     Steinberg::IPtr<Steinberg::FUnknown> object,
+      |                                          ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view-proxy.cpp:23:12: note: the last parameter in the range is 'owner_instance_id'
+   23 |     size_t owner_instance_id) noexcept
+      |            ^~~~~~~~~~~~~~~~~
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin-factory-proxy.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-factory-proxy.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin-proxy.cpp ---
+11884 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-proxy.cpp:22:5: warning: 2 adjacent parameters of 'ConstructArgs' of similar type ('int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   22 |     Steinberg::IPtr<Steinberg::FUnknown> object,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   23 |     size_t instance_id) noexcept
+      |     ~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-proxy.cpp:22:42: note: the first parameter in the range is 'object'
+   22 |     Steinberg::IPtr<Steinberg::FUnknown> object,
+      |                                          ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-proxy.cpp:23:12: note: the last parameter in the range is 'instance_id'
+   23 |     size_t instance_id) noexcept
+      |            ^~~~~~~~~~~
+Suppressed 11887 warnings (11883 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\process-data.cpp ---
+9962 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:76:5: warning: if with identical then and else branches [bugprone-branch-clone]
+   76 |     if (process_data.inputParameterChanges) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:79:7: note: else branch starts here
+   79 |     } else {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:111:5: warning: if with identical then and else branches [bugprone-branch-clone]
+  111 |     if (process_data.processContext) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:113:7: note: else branch starts here
+  113 |     } else {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:119:5: warning: 2 adjacent parameters of 'reconstruct' of similar type ('int &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  119 |     std::vector<std::vector<void*>>& input_pointers,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  120 |     std::vector<std::vector<void*>>& output_pointers) {
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:119:38: note: the first parameter in the range is 'input_pointers'
+  119 |     std::vector<std::vector<void*>>& input_pointers,
+      |                                      ^~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:120:38: note: the last parameter in the range is 'output_pointers'
+  120 |     std::vector<std::vector<void*>>& output_pointers) {
+      |                                      ^~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:153:5: warning: if with identical then and else branches [bugprone-branch-clone]
+  153 |     if (output_parameter_changes_) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:157:7: note: else branch starts here
+  157 |     } else {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:161:5: warning: if with identical then and else branches [bugprone-branch-clone]
+  161 |     if (input_events_) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:163:7: note: else branch starts here
+  163 |     } else {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:167:5: warning: if with identical then and else branches [bugprone-branch-clone]
+  167 |     if (output_events_) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:170:7: note: else branch starts here
+  170 |     } else {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:174:5: warning: if with identical then and else branches [bugprone-branch-clone]
+  174 |     if (process_context_) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:176:7: note: else branch starts here
+  176 |     } else {
+      |       ^
+Suppressed 9959 warnings (9955 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\component-handler\component-handler-2.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-2.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\component-handler\component-handler-3.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-3.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\component-handler\component-handler-bus-activation.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-bus-activation.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\component-handler\component-handler.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\component-handler\progress.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\progress.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\component-handler\unit-handler-2.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\unit-handler-2.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\component-handler\unit-handler.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\unit-handler.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\context-menu\context-menu.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu\context-menu.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\host-context\host-application.cpp ---
+10530 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context\host-application.cpp.
+Suppressed 10530 warnings (10530 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\host-context\plug-interface-support.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context\plug-interface-support.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plug-frame\plug-frame.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame\plug-frame.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plug-view\parameter-finder.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\parameter-finder.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plug-view\plug-view-content-scale-support.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\plug-view-content-scale-support.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plug-view\plug-view.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\plug-view.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\audio-presentation-latency.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\audio-presentation-latency.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\audio-processor.cpp ---
+10434 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\audio-processor.cpp.
+Suppressed 10438 warnings (10434 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\automation-state.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\automation-state.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\component.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\component.cpp.
+Suppressed 10437 warnings (10433 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\connection-point.cpp ---
+11884 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\connection-point.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\connection-point.cpp:31:9: warning: 2 adjacent parameters of 'Vst3ConnectionPointProxyConstructArgs' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   31 |         Steinberg::IPtr<Steinberg::FUnknown> object,
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   32 |         size_t owner_instance_id) noexcept
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\connection-point.cpp:31:46: note: the first parameter in the range is 'object'
+   31 |         Steinberg::IPtr<Steinberg::FUnknown> object,
+      |                                              ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\connection-point.cpp:32:16: note: the last parameter in the range is 'owner_instance_id'
+   32 |         size_t owner_instance_id) noexcept
+      |                ^~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\connection-point.cpp:31:9: note: 
+   31 |         Steinberg::IPtr<Steinberg::FUnknown> object,
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\connection-point.cpp:32:9: note: 'int' and 'size_t' may be implicitly converted: 'int' -> 'size_t' (as 'unsigned long long'), 'size_t' (as 'unsigned long long') -> 'int'
+   32 |         size_t owner_instance_id) noexcept
+      |         ^
+Suppressed 11883 warnings (11883 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\edit-controller-2.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller-2.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\edit-controller-host-editing.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller-host-editing.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\edit-controller.cpp ---
+11882 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller.cpp.
+Suppressed 11882 warnings (11882 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\info-listener.cpp ---
+11882 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\info-listener.cpp.
+Suppressed 11882 warnings (11882 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\keyswitch-controller.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\keyswitch-controller.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\midi-learn.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\midi-learn.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\midi-mapping.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\midi-mapping.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\note-expression-controller.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\note-expression-controller.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\note-expression-physical-ui-mapping.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\note-expression-physical-ui-mapping.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\parameter-function-name.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\parameter-function-name.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\plugin-base.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\plugin-base.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\prefetchable-support.cpp ---
+11882 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\prefetchable-support.cpp.
+Suppressed 11882 warnings (11882 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\process-context-requirements.cpp ---
+10433 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\process-context-requirements.cpp.
+Suppressed 10433 warnings (10433 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\program-list-data.cpp ---
+11882 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\program-list-data.cpp.
+Suppressed 11882 warnings (11882 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\unit-data.cpp ---
+11882 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\unit-data.cpp.
+Suppressed 11882 warnings (11882 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\unit-info.cpp ---
+11882 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\unit-info.cpp.
+Suppressed 11882 warnings (11882 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin\xml-representation-controller.cpp ---
+11882 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\xml-representation-controller.cpp.
+Suppressed 11882 warnings (11882 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\common\serialization\vst3\plugin-factory\plugin-factory.cpp ---
+13955 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-factory\plugin-factory.cpp.
+Suppressed 13955 warnings (13955 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\include\llvm\small-vector.cpp ---
+12251 warnings and 3 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\include\llvm\small-vector.cpp.
+Suppressed 12251 warnings (12251 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\plugin\clap-plugin.cpp ---
+38469 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\clap-plugin.cpp.
+Suppressed 38473 warnings (38469 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\plugin\host-process.cpp ---
+15023 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\host-process.cpp.
+Suppressed 15023 warnings (15023 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\plugin\utils.cpp ---
+14108 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\utils.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\utils.cpp:294:13: warning: if with identical then and else branches [bugprone-branch-clone]
+  294 |             if (equals_case_insensitive(windows_bundle_contents.string(),
+      |             ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\utils.cpp:299:15: note: else branch starts here
+  299 |             } else {
+      |               ^
+Suppressed 14110 warnings (14107 in non-user code, 3 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\plugin\vst2-plugin.cpp ---
+38169 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\vst2-plugin.cpp.
+Suppressed 38173 warnings (38169 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\plugin\vst3-plugin.cpp ---
+39402 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\vst3-plugin.cpp.
+Suppressed 39407 warnings (39402 in non-user code, 5 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\plugin\bridges\clap.cpp ---
+38907 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\clap.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\clap.cpp:323:7: warning: empty catch statements hide issues; to handle exceptions appropriately, consider re-throwing, handling, or avoiding catch altogether [bugprone-empty-catch]
+  323 |     } catch (const std::system_error&) {
+      |       ^
+Suppressed 38910 warnings (38906 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\plugin\bridges\vst2.cpp ---
+38186 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:38:36: warning: 2 adjacent parameters of 'Vst2PluginBridge' of similar type are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   38 | Vst2PluginBridge::Vst2PluginBridge(const ghc::filesystem::path& plugin_path,
+      |                                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   39 |                                    audioMasterCallback host_callback)
+      |                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:38:65: note: the first parameter in the range is 'plugin_path'
+   38 | Vst2PluginBridge::Vst2PluginBridge(const ghc::filesystem::path& plugin_path,
+      |                                                                 ^~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:39:56: note: the last parameter in the range is 'host_callback'
+   39 |                                    audioMasterCallback host_callback)
+      |                                                        ^~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:39:36: note: 'const int &' and 'int' parameters accept and bind the same kind of values
+   39 |                                    audioMasterCallback host_callback)
+      |                                    ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:204:7: warning: empty catch statements hide issues; to handle exceptions appropriately, consider re-throwing, handling, or avoiding catch altogether [bugprone-empty-catch]
+  204 |     } catch (const std::system_error&) {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:213:27: warning: 4 adjacent parameters of 'DispatchDataConverter' of similar type ('int &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  213 |     DispatchDataConverter(std::optional<AudioShmBuffer>& process_buffers,
+      |                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  214 |                           std::vector<uint8_t>& chunk_data,
+      |                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  215 |                           AEffect& plugin,
+      |                           ~~~~~~~~~~~~~~~~
+  216 |                           VstRect& editor_rectangle) noexcept
+      |                           ~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:213:58: note: the first parameter in the range is 'process_buffers'
+  213 |     DispatchDataConverter(std::optional<AudioShmBuffer>& process_buffers,
+      |                                                          ^~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:216:36: note: the last parameter in the range is 'editor_rectangle'
+  216 |                           VstRect& editor_rectangle) noexcept
+      |                                    ^~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:222:34: warning: 3 adjacent parameters of 'read_data' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  222 |     Vst2Event::Payload read_data(const int opcode,
+      |                                  ^~~~~~~~~~~~~~~~~
+  223 |                                  const int index,
+      |                                  ~~~~~~~~~~~~~~~~
+  224 |                                  const intptr_t value,
+      |                                  ~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:222:44: note: the first parameter in the range is 'opcode'
+  222 |     Vst2Event::Payload read_data(const int opcode,
+      |                                            ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:224:49: note: the last parameter in the range is 'value'
+  224 |                                  const intptr_t value,
+      |                                                 ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:222:34: note: 
+  222 |     Vst2Event::Payload read_data(const int opcode,
+      |                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:224:34: note: 'const int' and 'const intptr_t' may be implicitly converted: 'const int' (as 'int') -> 'const intptr_t' (as 'long long'), 'const intptr_t' (as 'long long') -> 'const int' (as 'int')
+  224 |                                  const intptr_t value,
+      |                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:256:24: warning: narrowing conversion from 'size_t' (aka 'unsigned long long') to signed type 'int' is implementation-defined [bugprone-narrowing-conversions]
+  256 |                 return reinterpret_cast<size_t>(data);
+      |                        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:288:28: warning: narrowing conversion from 'native_size_t' (aka 'unsigned long long') to signed type 'int' is implementation-defined [bugprone-narrowing-conversions]
+  288 |                     return static_cast<native_size_t>(
+      |                            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:356:9: warning: 2 adjacent parameters of 'read_value' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  356 |         const int opcode,
+      |         ^~~~~~~~~~~~~~~~~
+  357 |         const intptr_t value) const override {
+      |         ~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:356:19: note: the first parameter in the range is 'opcode'
+  356 |         const int opcode,
+      |                   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:357:24: note: the last parameter in the range is 'value'
+  357 |         const intptr_t value) const override {
+      |                        ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:356:9: note: 
+  356 |         const int opcode,
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:357:9: note: 'const int' and 'const intptr_t' may be implicitly converted: 'const int' (as 'int') -> 'const intptr_t' (as 'long long'), 'const intptr_t' (as 'long long') -> 'const int' (as 'int')
+  357 |         const intptr_t value) const override {
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:368:25: warning: do not cast 'const intptr_t' (aka 'const long long') to 'const VstSpeakerArrangement *' through 'void *'; use reinterpret_cast instead [bugprone-casting-through-void]
+  368 |                         reinterpret_cast<void*>(value)));
+      |                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:393:21: warning: if with identical then and else branches [bugprone-branch-clone]
+  393 |                     if (!process_buffers_) {
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:395:23: note: else branch starts here
+  395 |                     } else {
+      |                       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:488:25: warning: do not cast 'intptr_t' (aka 'long long') to 'VstSpeakerArrangement *' through 'void *'; use reinterpret_cast instead [bugprone-casting-through-void]
+  488 |                         reinterpret_cast<void*>(value));
+      |                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:510:37: warning: 3 adjacent parameters of 'dispatch' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  510 |                                     int opcode,
+      |                                     ^~~~~~~~~~~
+  511 |                                     int index,
+      |                                     ~~~~~~~~~~
+  512 |                                     intptr_t value,
+      |                                     ~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:510:41: note: the first parameter in the range is 'opcode'
+  510 |                                     int opcode,
+      |                                         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:512:46: note: the last parameter in the range is 'value'
+  512 |                                     intptr_t value,
+      |                                              ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:510:37: note: 
+  510 |                                     int opcode,
+      |                                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:512:37: note: 'int' and 'intptr_t' may be implicitly converted: 'int' -> 'intptr_t' (as 'long long'), 'intptr_t' (as 'long long') -> 'int'
+  512 |                                     intptr_t value,
+      |                                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:535:5: warning: switching on non-enum value without default case may not cover all cases [bugprone-switch-missing-default-case]
+  535 |     switch (opcode) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:817:25: warning: 3 adjacent parameters of 'dispatch_proxy' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  817 |                         int opcode,
+      |                         ^~~~~~~~~~~
+  818 |                         int index,
+      |                         ~~~~~~~~~~
+  819 |                         intptr_t value,
+      |                         ~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:817:29: note: the first parameter in the range is 'opcode'
+  817 |                         int opcode,
+      |                             ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:819:34: note: the last parameter in the range is 'value'
+  819 |                         intptr_t value,
+      |                                  ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:817:25: note: 
+  817 |                         int opcode,
+      |                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:819:25: note: 'int' and 'intptr_t' may be implicitly converted: 'int' -> 'intptr_t' (as 'long long'), 'intptr_t' (as 'long long') -> 'int'
+  819 |                         intptr_t value,
+      |                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:827:20: warning: 2 adjacent parameters of 'process_proxy' of similar type ('float **') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  827 |                    float** inputs,
+      |                    ^~~~~~~~~~~~~~~
+  828 |                    float** outputs,
+      |                    ~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:827:28: note: the first parameter in the range is 'inputs'
+  827 |                    float** inputs,
+      |                            ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:828:28: note: the last parameter in the range is 'outputs'
+  828 |                    float** outputs,
+      |                            ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:835:30: warning: 2 adjacent parameters of 'process_replacing_proxy' of similar type ('float **') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  835 |                              float** inputs,
+      |                              ^~~~~~~~~~~~~~~
+  836 |                              float** outputs,
+      |                              ~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:835:38: note: the first parameter in the range is 'inputs'
+  835 |                              float** inputs,
+      |                                      ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:836:38: note: the last parameter in the range is 'outputs'
+  836 |                              float** outputs,
+      |                                      ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:843:37: warning: 2 adjacent parameters of 'process_double_replacing_proxy' of similar type ('double **') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  843 |                                     double** inputs,
+      |                                     ^~~~~~~~~~~~~~~~
+  844 |                                     double** outputs,
+      |                                     ~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:843:46: note: the first parameter in the range is 'inputs'
+  843 |                                     double** inputs,
+      |                                              ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:844:46: note: the last parameter in the range is 'outputs'
+  844 |                                     double** outputs,
+      |                                              ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:850:43: warning: 2 adjacent parameters of 'set_parameter_proxy' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  850 | void set_parameter_proxy(AEffect* plugin, int index, float value) {
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:850:47: note: the first parameter in the range is 'index'
+  850 | void set_parameter_proxy(AEffect* plugin, int index, float value) {
+      |                                               ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:850:60: note: the last parameter in the range is 'value'
+  850 | void set_parameter_proxy(AEffect* plugin, int index, float value) {
+      |                                                            ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:850:54: note: 'int' and 'float' may be implicitly converted
+  850 | void set_parameter_proxy(AEffect* plugin, int index, float value) {
+      |                                                      ^
+Suppressed 38174 warnings (38169 in non-user code, 5 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\plugin\bridges\vst3.cpp ---
+40540 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3.cpp:419:7: warning: empty catch statements hide issues; to handle exceptions appropriately, consider re-throwing, handling, or avoiding catch altogether [bugprone-empty-catch]
+  419 |     } catch (const std::system_error&) {
+      |       ^
+Suppressed 40543 warnings (40539 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\plugin\bridges\clap-impls\plugin-factory-proxy.cpp ---
+38594 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\clap-impls\plugin-factory-proxy.cpp.
+Suppressed 38598 warnings (38594 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\plugin\bridges\clap-impls\plugin-proxy.cpp ---
+38873 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\clap-impls\plugin-proxy.cpp.
+Suppressed 38877 warnings (38873 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\plugin\bridges\vst3-impls\plug-view-proxy.cpp ---
+39402 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plug-view-proxy.cpp.
+Suppressed 39406 warnings (39402 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\plugin\bridges\vst3-impls\plugin-factory-proxy.cpp ---
+39978 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plugin-factory-proxy.cpp.
+Suppressed 39982 warnings (39978 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\plugin\bridges\vst3-impls\plugin-proxy.cpp ---
+40549 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plugin-proxy.cpp.
+Suppressed 40553 warnings (40549 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\editor.cpp ---
+43045 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:216:7: warning: empty catch statements hide issues; to handle exceptions appropriately, consider re-throwing, handling, or avoiding catch altogether [bugprone-empty-catch]
+  216 |     } catch (const std::runtime_error& error) {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:252:7: warning: empty catch statements hide issues; to handle exceptions appropriately, consider re-throwing, handling, or avoiding catch altogether [bugprone-empty-catch]
+  252 |     } catch (const std::bad_alloc&) {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:419:21: warning: 2 adjacent parameters of 'resize' of similar type ('uint16_t') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  419 | void Editor::resize(uint16_t width, uint16_t height) {
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:419:30: note: the first parameter in the range is 'width'
+  419 | void Editor::resize(uint16_t width, uint16_t height) {
+      |                              ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:419:46: note: the last parameter in the range is 'height'
+  419 | void Editor::resize(uint16_t width, uint16_t height) {
+      |                                              ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:1048:5: warning: if with identical then and else branches [bugprone-branch-clone]
+ 1048 |     if (new_host_window == parent_window_) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:1051:7: note: else branch starts here
+ 1051 |     } else {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:1115:26: warning: 2 adjacent parameters of 'do_reparent' of similar type ('int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+ 1115 | void Editor::do_reparent(xcb_window_t child, xcb_window_t new_parent) const {
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:1115:39: note: the first parameter in the range is 'child'
+ 1115 | void Editor::do_reparent(xcb_window_t child, xcb_window_t new_parent) const {
+      |                                       ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:1115:59: note: the last parameter in the range is 'new_parent'
+ 1115 | void Editor::do_reparent(xcb_window_t child, xcb_window_t new_parent) const {
+      |                                                           ^~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:1190:5: warning: switching on non-enum value without default case may not cover all cases [bugprone-switch-missing-default-case]
+ 1190 |     switch (message) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:1389:5: warning: this loop is infinite; none of its condition variables (iter) are updated in the loop body [bugprone-infinite-loop]
+ 1389 |     while (iter.rem > 0) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:1414:12: warning: narrowing conversion from 'size_t' (aka 'unsigned long long') to signed type 'int' is implementation-defined [bugprone-narrowing-conversions]
+ 1414 |     return reinterpret_cast<size_t>(
+      |            ^
+Suppressed 43040 warnings (43037 in non-user code, 3 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\host.cpp ---
+43061 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\host.cpp.
+Suppressed 43065 warnings (43061 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\utils.cpp ---
+42431 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\utils.cpp.
+Suppressed 42431 warnings (42431 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\xdnd-proxy.cpp ---
+43004 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\xdnd-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\xdnd-proxy.cpp:857:37: warning: if with identical then and else branches [bugprone-branch-clone]
+  857 |                                     if (err) {
+      |                                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\xdnd-proxy.cpp:859:39: note: else branch starts here
+  859 |                                     } else {
+      |                                       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\xdnd-proxy.cpp:886:25: warning: if with identical then and else branches [bugprone-branch-clone]
+  886 |                         if (err) {
+      |                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\xdnd-proxy.cpp:888:27: note: else branch starts here
+  888 |                         } else {
+      |                           ^
+Suppressed 43003 warnings (43002 in non-user code, 1 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\bridges\clap.cpp ---
+44499 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\clap.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\clap.cpp:999:5: warning: if with identical then and else branches [bugprone-branch-clone]
+  999 |     if (!instance.process_buffers) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\clap.cpp:1001:7: note: else branch starts here
+ 1001 |     } else {
+      |       ^
+Suppressed 44504 warnings (44498 in non-user code, 6 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\bridges\common.cpp ---
+42595 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\common.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\common.cpp:52:24: warning: 2 adjacent parameters of 'HostBridge' of similar type ('int') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   52 |                        ghc::filesystem::path plugin_path,
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   53 |                        pid_t parent_pid)
+      |                        ~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\common.cpp:52:46: note: the first parameter in the range is 'plugin_path'
+   52 |                        ghc::filesystem::path plugin_path,
+      |                                              ^~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\common.cpp:53:30: note: the last parameter in the range is 'parent_pid'
+   53 |                        pid_t parent_pid)
+      |                              ^~~~~~~~~~
+Suppressed 42594 warnings (42594 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\bridges\group.cpp ---
+45087 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\group.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\group.cpp:145:23: warning: unused local variable 'plugin_path' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable]
+  145 |     const std::string plugin_path = bridge->plugin_path_.string();
+      |                       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\group.cpp:307:5: warning: 2 adjacent parameters of 'create_acceptor_if_inactive' of similar type ('int &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  307 |     asio::io_context& io_context,
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  308 |     asio::local::stream_protocol::endpoint& endpoint) {
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\group.cpp:307:23: note: the first parameter in the range is 'io_context'
+  307 |     asio::io_context& io_context,
+      |                       ^~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\group.cpp:308:45: note: the last parameter in the range is 'endpoint'
+  308 |     asio::local::stream_protocol::endpoint& endpoint) {
+      |                                             ^~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\group.cpp:317:27: warning: unused local variable 'endpoint_path' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable]
+  317 |         const std::string endpoint_path = endpoint.path();
+      |                           ^
+Suppressed 45088 warnings (45084 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\bridges\vst2.cpp ---
+43101 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:531:34: warning: 3 adjacent parameters of 'read_data' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  531 |     Vst2Event::Payload read_data(const int opcode,
+      |                                  ^~~~~~~~~~~~~~~~~
+  532 |                                  const int index,
+      |                                  ~~~~~~~~~~~~~~~~
+  533 |                                  const intptr_t value,
+      |                                  ~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:531:44: note: the first parameter in the range is 'opcode'
+  531 |     Vst2Event::Payload read_data(const int opcode,
+      |                                            ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:533:49: note: the last parameter in the range is 'value'
+  533 |                                  const intptr_t value,
+      |                                                 ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:531:34: note: 
+  531 |     Vst2Event::Payload read_data(const int opcode,
+      |                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:533:34: note: 'const int' and 'const intptr_t' may be implicitly converted: 'const int' (as 'int') -> 'const intptr_t' (as 'long long'), 'const intptr_t' (as 'long long') -> 'const int' (as 'int')
+  533 |                                  const intptr_t value,
+      |                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:596:9: warning: 2 adjacent parameters of 'read_value' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  596 |         const int opcode,
+      |         ^~~~~~~~~~~~~~~~~
+  597 |         const intptr_t value) const override {
+      |         ~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:596:19: note: the first parameter in the range is 'opcode'
+  596 |         const int opcode,
+      |                   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:597:24: note: the last parameter in the range is 'value'
+  597 |         const intptr_t value) const override {
+      |                        ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:596:9: note: 
+  596 |         const int opcode,
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:597:9: note: 'const int' and 'const intptr_t' may be implicitly converted: 'const int' (as 'int') -> 'const intptr_t' (as 'long long'), 'const intptr_t' (as 'long long') -> 'const int' (as 'int')
+  597 |         const intptr_t value) const override {
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:662:36: warning: 3 adjacent parameters of 'host_callback' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  662 |                                    int opcode,
+      |                                    ^~~~~~~~~~~
+  663 |                                    int index,
+      |                                    ~~~~~~~~~~
+  664 |                                    intptr_t value,
+      |                                    ~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:662:40: note: the first parameter in the range is 'opcode'
+  662 |                                    int opcode,
+      |                                        ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:664:45: note: the last parameter in the range is 'value'
+  664 |                                    intptr_t value,
+      |                                             ^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:662:36: note: 
+  662 |                                    int opcode,
+      |                                    ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:664:36: note: 'int' and 'intptr_t' may be implicitly converted: 'int' -> 'intptr_t' (as 'long long'), 'intptr_t' (as 'long long') -> 'int'
+  664 |                                    intptr_t value,
+      |                                    ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:667:5: warning: switching on non-enum value without default case may not cover all cases [bugprone-switch-missing-default-case]
+  667 |     switch (opcode) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:837:5: warning: if with identical then and else branches [bugprone-branch-clone]
+  837 |     if (!process_buffers_) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:839:7: note: else branch starts here
+  839 |     } else {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:847:9: warning: if with identical then and else branches [bugprone-branch-clone]
+  847 |         if (double_precision_) {
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:850:11: note: else branch starts here
+  850 |         } else {
+      |           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:858:9: warning: if with identical then and else branches [bugprone-branch-clone]
+  858 |         if (double_precision_) {
+      |         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:861:11: note: else branch starts here
+  861 |         } else {
+      |           ^
+Suppressed 43099 warnings (43094 in non-user code, 5 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\bridges\vst3.cpp ---
+44389 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:1327:32: warning: 2 adjacent parameters of 'resize_editor' of convertible types are easily swapped by mistake [bugprone-easily-swappable-parameters]
+ 1327 | bool Vst3Bridge::resize_editor(size_t instance_id,
+      |                                ^~~~~~~~~~~~~~~~~~~
+ 1328 |                                const Steinberg::ViewRect& new_size) {
+      |                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:1327:39: note: the first parameter in the range is 'instance_id'
+ 1327 | bool Vst3Bridge::resize_editor(size_t instance_id,
+      |                                       ^~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:1328:59: note: the last parameter in the range is 'new_size'
+ 1328 |                                const Steinberg::ViewRect& new_size) {
+      |                                                           ^~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:1327:32: note: 
+ 1327 | bool Vst3Bridge::resize_editor(size_t instance_id,
+      |                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:1328:32: note: 'size_t' and 'const int &' parameters accept and bind the same kind of values
+ 1328 |                                const Steinberg::ViewRect& new_size) {
+      |                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:1328:32: note: 'size_t' and 'const int &' may be implicitly converted: 'size_t' (as 'unsigned long long') -> 'const int &' (as 'int'), 'const int &' (as 'int') -> 'size_t' (as 'unsigned long long')
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:1474:5: warning: if with identical then and else branches [bugprone-branch-clone]
+ 1474 |     if (!instance.process_buffers) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:1476:7: note: else branch starts here
+ 1476 |     } else {
+      |       ^
+Suppressed 44393 warnings (44387 in non-user code, 6 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\bridges\clap-impls\host-proxy.cpp ---
+43475 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\clap-impls\host-proxy.cpp.
+Suppressed 43479 warnings (43475 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\bridges\vst3-impls\component-handler-proxy.cpp ---
+44275 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\component-handler-proxy.cpp.
+Suppressed 44279 warnings (44275 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\bridges\vst3-impls\connection-point-proxy.cpp ---
+44275 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\connection-point-proxy.cpp.
+Suppressed 44279 warnings (44275 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\bridges\vst3-impls\context-menu-proxy.cpp ---
+44275 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\context-menu-proxy.cpp.
+Suppressed 44279 warnings (44275 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\bridges\vst3-impls\host-context-proxy.cpp ---
+44275 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\host-context-proxy.cpp.
+Suppressed 44279 warnings (44275 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\wine-host\bridges\vst3-impls\plug-frame-proxy.cpp ---
+44275 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\plug-frame-proxy.cpp.
+Suppressed 44279 warnings (44275 in non-user code, 4 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).

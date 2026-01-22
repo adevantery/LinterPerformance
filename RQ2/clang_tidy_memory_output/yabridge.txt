@@ -1,0 +1,1591 @@
+=== clang-tidy MEMORY CHECKS for yabridge ===
+Using config: memory_clang_tidy\yabridge__.clang-tidy.yaml
+
+
+--- File: src\chainloader\clap-chainloader.cpp ---
+113 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\chainloader\clap-chainloader.cpp.
+Suppressed 113 warnings (113 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\chainloader\utils.cpp ---
+171 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\chainloader\utils.cpp.
+Suppressed 171 warnings (171 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\chainloader\vst2-chainloader.cpp ---
+113 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\chainloader\vst2-chainloader.cpp.
+Suppressed 113 warnings (113 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\chainloader\vst3-chainloader.cpp ---
+113 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\chainloader\vst3-chainloader.cpp.
+Suppressed 113 warnings (113 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\audio-shm.cpp ---
+172 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\audio-shm.cpp.
+Suppressed 172 warnings (172 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\configuration.cpp ---
+165 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\configuration.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\configuration.cpp:27:1: warning: constructor does not initialize these fields: group, disable_pipes, frame_rate, matched_file, matched_pattern, invalid_options, unknown_options [cppcoreguidelines-pro-type-member-init]
+   27 | Configuration::Configuration() noexcept {}
+      | ^
+Suppressed 164 warnings (164 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\linking.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\linking.cpp.
+Found compiler error(s).
+--- File: src\common\notifications.cpp ---
+195 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\notifications.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\notifications.cpp:36:1: warning: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects]
+   36 | std::mutex libdbus_mutex;
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\notifications.cpp:206:23: warning: unused local variable 'formatted_body_str' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable]
+  206 |     const std::string formatted_body_str = formatted_body.str();
+      |                       ^
+Suppressed 193 warnings (193 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\plugins.cpp ---
+171 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\plugins.cpp.
+Suppressed 171 warnings (171 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\process.cpp ---
+173 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\process.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\process.cpp:138:1: warning: constructor does not initialize these fields: variables_, recreated_environ_ [cppcoreguidelines-pro-type-member-init]
+  138 | ProcessEnvironment::ProcessEnvironment(char** initial_env) {
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\process.cpp:249:1: warning: constructor does not initialize these fields: args_, env_, argv_ [cppcoreguidelines-pro-type-member-init]
+  249 | Process::Process(std::string command) : command_(command) {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\process.cpp:249:18: warning: pass by value and use std::move [modernize-pass-by-value]
+   21 | Process::Process(std::string command) : command_(command) {}
+      |                  ^                                      
+      |                                                  std::move( )
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\process.cpp:249:50: warning: parameter 'command' is passed by value and only copied once; consider moving it to avoid unnecessary copies [performance-unnecessary-value-param]
+   21 | Process::Process(std::string command) : command_(command) {}
+      |                                                  ^      
+      |                                                  std::move( )
+Suppressed 169 warnings (169 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\utils.cpp ---
+5 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp:219:1: warning: constructor does not initialize these fields: old_ftz_mode_ [cppcoreguidelines-pro-type-member-init]
+  219 | ScopedFlushToZero::ScopedFlushToZero() noexcept {
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\utils.cpp:230:1: warning: constructor does not initialize these fields: old_ftz_mode_ [cppcoreguidelines-pro-type-member-init]
+  230 | ScopedFlushToZero::ScopedFlushToZero(ScopedFlushToZero&& o) noexcept
+      | ^
+Suppressed 3 warnings (3 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\communication\common.cpp ---
+224 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\communication\common.cpp.
+Suppressed 224 warnings (224 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\communication\vst2.cpp ---
+219 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\communication\vst2.cpp.
+Suppressed 219 warnings (219 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\logging\clap.cpp ---
+261 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\clap.cpp.
+Suppressed 261 warnings (261 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\logging\common.cpp ---
+194 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\common.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\common.cpp:47:16: warning: pass by value and use std::move [modernize-pass-by-value]
+   24 |                std::string prefix,
+      |                ^
+   25 |                bool prefix_timestamp)
+   26 |     : verbosity_(verbosity_level),
+   27 |       editor_tracing_(editor_tracing),
+   28 |       stream_(stream),
+   29 |       prefix_(prefix),
+      |                     
+      |               std::move( )
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\common.cpp:52:15: warning: parameter 'prefix' is passed by value and only copied once; consider moving it to avoid unnecessary copies [performance-unnecessary-value-param]
+   24 |       prefix_(prefix),
+      |               ^     
+      |               std::move( )
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\common.cpp:133:9: warning: uninitialized record type: 'tm' [cppcoreguidelines-pro-type-member-init]
+  133 |         std::tm tm;
+      |         ^         
+      |                   {}
+Suppressed 191 warnings (191 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\logging\vst2.cpp ---
+192 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst2.cpp.
+Suppressed 192 warnings (192 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\logging\vst3.cpp ---
+414 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\logging\vst3.cpp.
+Suppressed 414 warnings (414 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst2.cpp ---
+68 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst2.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst2.cpp:37:1: warning: constructor does not initialize these fields: events_, sysex_data_, vst_events_buffer_ [cppcoreguidelines-pro-type-member-init]
+   37 | DynamicVstEvents::DynamicVstEvents() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst2.cpp:39:1: warning: constructor does not initialize these fields: events_, sysex_data_, vst_events_buffer_ [cppcoreguidelines-pro-type-member-init]
+   39 | DynamicVstEvents::DynamicVstEvents(const VstEvents& c_events)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst2.cpp:90:1: warning: constructor does not initialize these fields: flags_, speakers_, speaker_arrangement_buffer_ [cppcoreguidelines-pro-type-member-init]
+   90 | DynamicSpeakerArrangement::DynamicSpeakerArrangement() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst2.cpp:92:1: warning: constructor does not initialize these fields: speakers_, speaker_arrangement_buffer_ [cppcoreguidelines-pro-type-member-init]
+   92 | DynamicSpeakerArrangement::DynamicSpeakerArrangement(
+      | ^
+Suppressed 64 warnings (64 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\clap\events.cpp ---
+55 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\events.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\events.cpp:131:1: warning: constructor does not initialize these fields: events_ [cppcoreguidelines-pro-type-member-init]
+  131 | EventList::EventList() noexcept {}
+      | ^
+Suppressed 54 warnings (54 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\clap\host.cpp ---
+54 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\host.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\host.cpp:34:1: warning: constructor does not initialize these fields: clap_version, vendor, url [cppcoreguidelines-pro-type-member-init]
+   34 | Host::Host(const clap_host_t& original)
+      | ^
+Suppressed 53 warnings (53 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\clap\plugin.cpp ---
+74 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\plugin.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\plugin.cpp:36:1: warning: constructor does not initialize these fields: clap_version, vendor, url, manual_url, support_url, version, description, features, features_ptrs, clap_descriptor [cppcoreguidelines-pro-type-member-init]
+   36 | Descriptor::Descriptor(const clap_plugin_descriptor_t& original)
+      | ^
+Suppressed 73 warnings (73 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\clap\process.cpp ---
+64 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\process.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\process.cpp:22:1: warning: constructor does not initialize these fields: transport_, audio_inputs_, audio_inputs_type_, audio_outputs_, audio_outputs_type_ [cppcoreguidelines-pro-type-member-init]
+   22 | Process::Process() noexcept {}
+      | ^
+Suppressed 63 warnings (63 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\clap\stream.cpp ---
+36 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\stream.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\stream.cpp:27:1: warning: constructor does not initialize these fields: buffer_ [cppcoreguidelines-pro-type-member-init]
+   27 | Stream::Stream() {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\stream.cpp:29:1: warning: constructor does not initialize these fields: buffer_ [cppcoreguidelines-pro-type-member-init]
+   29 | Stream::Stream(const clap_istream_t& original) {
+      | ^
+Suppressed 34 warnings (34 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\clap\ext\audio-ports-config.cpp ---
+64 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\audio-ports-config.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\audio-ports-config.cpp:25:1: warning: constructor does not initialize these fields: id [cppcoreguidelines-pro-type-member-init]
+   25 | AudioPortsConfig::AudioPortsConfig(const clap_audio_ports_config_t& original)
+      | ^
+Suppressed 63 warnings (63 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\clap\ext\audio-ports.cpp ---
+60 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\audio-ports.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\audio-ports.cpp:53:1: warning: constructor does not initialize these fields: id, in_place_pair [cppcoreguidelines-pro-type-member-init]
+   53 | AudioPortInfo::AudioPortInfo(const clap_audio_port_info_t& original)
+      | ^
+Suppressed 59 warnings (59 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\clap\ext\note-name.cpp ---
+57 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\note-name.cpp.
+Suppressed 57 warnings (57 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\clap\ext\note-ports.cpp ---
+58 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\note-ports.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\note-ports.cpp:25:1: warning: constructor does not initialize these fields: id [cppcoreguidelines-pro-type-member-init]
+   25 | NotePortInfo::NotePortInfo(const clap_note_port_info_t& original)
+      | ^
+Suppressed 57 warnings (57 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\clap\ext\params.cpp ---
+71 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\params.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\clap\ext\params.cpp:25:1: warning: constructor does not initialize these fields: id, flags [cppcoreguidelines-pro-type-member-init]
+   25 | ParamInfo::ParamInfo(const clap_param_info_t& original)
+      | ^
+Suppressed 70 warnings (70 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\attribute-list.cpp ---
+215 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\attribute-list.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\attribute-list.cpp:79:1: warning: constructor does not initialize these fields: vector, PLUGIN_API, attrs_int_, attrs_float_, attrs_string_, attrs_binary_ [cppcoreguidelines-pro-type-member-init]
+   79 | YaAttributeList::YaAttributeList() noexcept {FUNKNOWN_CTOR}
+      | ^
+Suppressed 214 warnings (214 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\base.cpp ---
+201 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\base.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\base.cpp:74:1: warning: constructor does not initialize these fields: uid_ [cppcoreguidelines-pro-type-member-init]
+   74 | WineUID::WineUID() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\base.cpp:75:1: warning: constructor does not initialize these fields: uid_ [cppcoreguidelines-pro-type-member-init]
+   75 | WineUID::WineUID(const Steinberg::TUID& tuid) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\base.cpp:100:1: warning: constructor does not initialize these fields: uid_ [cppcoreguidelines-pro-type-member-init]
+  100 | NativeUID::NativeUID() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\base.cpp:101:1: warning: constructor does not initialize these fields: uid_ [cppcoreguidelines-pro-type-member-init]
+  101 | NativeUID::NativeUID(const Steinberg::TUID& tuid) noexcept
+      | ^
+Suppressed 197 warnings (197 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\bstream.cpp ---
+94 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\bstream.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\bstream.cpp:22:1: warning: constructor does not initialize these fields: tresult, PLUGIN_API, file_name_, attributes_, buffer_ [cppcoreguidelines-pro-type-member-init]
+   22 | YaBStream::YaBStream() noexcept {FUNKNOWN_CTOR}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\bstream.cpp:24:1: warning: constructor does not initialize these fields: tresult, PLUGIN_API, file_name_, attributes_, buffer_ [cppcoreguidelines-pro-type-member-init]
+   24 | YaBStream::YaBStream(Steinberg::IBStream* stream) {
+      | ^
+Suppressed 92 warnings (92 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\component-handler-proxy.cpp ---
+90 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler-proxy.cpp:19:1: warning: constructor does not initialize these fields: owner_instance_id [cppcoreguidelines-pro-type-member-init]
+   19 | Vst3ComponentHandlerProxy::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler-proxy.cpp:33:1: warning: constructor does not initialize these fields: size_t [cppcoreguidelines-pro-type-member-init]
+   33 | Vst3ComponentHandlerProxy::Vst3ComponentHandlerProxy(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler-proxy.cpp:34:21: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   34 |     ConstructArgs&& args) noexcept
+      |                     ^
+Suppressed 87 warnings (87 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\connection-point-proxy.cpp ---
+106 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\connection-point-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\connection-point-proxy.cpp:19:1: warning: constructor does not initialize these fields: size_t [cppcoreguidelines-pro-type-member-init]
+   19 | Vst3ConnectionPointProxy::Vst3ConnectionPointProxy(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\connection-point-proxy.cpp:20:21: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   20 |     ConstructArgs&& args) noexcept
+      |                     ^
+Suppressed 104 warnings (104 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\context-menu-proxy.cpp ---
+66 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu-proxy.cpp:19:1: warning: constructor does not initialize these fields: owner_instance_id, context_menu_id [cppcoreguidelines-pro-type-member-init]
+   19 | Vst3ContextMenuProxy::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu-proxy.cpp:29:1: warning: constructor does not initialize these fields: size_t [cppcoreguidelines-pro-type-member-init]
+   29 | Vst3ContextMenuProxy::Vst3ContextMenuProxy(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu-proxy.cpp:29:60: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   29 | Vst3ContextMenuProxy::Vst3ContextMenuProxy(ConstructArgs&& args) noexcept
+      |                                                            ^
+Suppressed 63 warnings (63 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\context-menu-target.cpp ---
+59 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu-target.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu-target.cpp:19:1: warning: constructor does not initialize these fields: size_t, PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   19 | YaContextMenuTarget::YaContextMenuTarget(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu-target.cpp:19:58: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   19 | YaContextMenuTarget::YaContextMenuTarget(ConstructArgs&& args) noexcept
+      |                                                          ^
+Suppressed 57 warnings (57 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\event-list.cpp ---
+63 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\event-list.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\event-list.cpp:21:1: warning: constructor does not initialize these fields: type [cppcoreguidelines-pro-type-member-init]
+   21 | YaDataEvent::YaDataEvent() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\event-list.cpp:23:1: warning: constructor does not initialize these fields: type [cppcoreguidelines-pro-type-member-init]
+   23 | YaDataEvent::YaDataEvent(const Steinberg::Vst::DataEvent& event) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\event-list.cpp:35:1: warning: constructor does not initialize these fields: type_id, note_id [cppcoreguidelines-pro-type-member-init]
+   35 | YaNoteExpressionTextEvent::YaNoteExpressionTextEvent() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\event-list.cpp:37:1: warning: constructor does not initialize these fields: type_id, note_id [cppcoreguidelines-pro-type-member-init]
+   37 | YaNoteExpressionTextEvent::YaNoteExpressionTextEvent(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\event-list.cpp:52:1: warning: constructor does not initialize these fields: root, bass_note, mask [cppcoreguidelines-pro-type-member-init]
+   52 | YaChordEvent::YaChordEvent() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\event-list.cpp:54:1: warning: constructor does not initialize these fields: root, bass_note, mask [cppcoreguidelines-pro-type-member-init]
+   54 | YaChordEvent::YaChordEvent(const Steinberg::Vst::ChordEvent& event) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\event-list.cpp:69:1: warning: constructor does not initialize these fields: root, mask [cppcoreguidelines-pro-type-member-init]
+   69 | YaScaleEvent::YaScaleEvent() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\event-list.cpp:71:1: warning: constructor does not initialize these fields: root, mask [cppcoreguidelines-pro-type-member-init]
+   71 | YaScaleEvent::YaScaleEvent(const Steinberg::Vst::ScaleEvent& event) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\event-list.cpp:84:1: warning: constructor does not initialize these fields: bus_index, sample_offset, ppq_position, flags, payload [cppcoreguidelines-pro-type-member-init]
+   84 | YaEvent::YaEvent() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\event-list.cpp:86:1: warning: constructor does not initialize these fields: bus_index, sample_offset, ppq_position, flags, payload [cppcoreguidelines-pro-type-member-init]
+   86 | YaEvent::YaEvent(const Steinberg::Vst::Event& event) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\event-list.cpp:181:1: warning: constructor does not initialize these fields: size_t, PLUGIN_API, events_ [cppcoreguidelines-pro-type-member-init]
+  181 | YaEventList::YaEventList() noexcept {
+      | ^
+Suppressed 52 warnings (52 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\host-context-proxy.cpp ---
+64 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context-proxy.cpp:19:1: warning: constructor does not initialize these fields: owner_instance_id [cppcoreguidelines-pro-type-member-init]
+   19 | Vst3HostContextProxy::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context-proxy.cpp:21:1: warning: constructor does not initialize these fields: owner_instance_id [cppcoreguidelines-pro-type-member-init]
+   21 | Vst3HostContextProxy::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context-proxy.cpp:28:1: warning: constructor does not initialize these fields: optional [cppcoreguidelines-pro-type-member-init]
+   28 | Vst3HostContextProxy::Vst3HostContextProxy(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context-proxy.cpp:28:60: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   28 | Vst3HostContextProxy::Vst3HostContextProxy(ConstructArgs&& args) noexcept
+      |                                                            ^
+Suppressed 60 warnings (60 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\message.cpp ---
+100 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\message.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\message.cpp:19:1: warning: constructor does not initialize these fields: PLUGIN_API, message_id_ [cppcoreguidelines-pro-type-member-init]
+   19 | YaMessagePtr::YaMessagePtr() noexcept {FUNKNOWN_CTOR}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\message.cpp:21:1: warning: constructor does not initialize these fields: PLUGIN_API, message_id_ [cppcoreguidelines-pro-type-member-init]
+   21 | YaMessagePtr::YaMessagePtr(IMessage& message)
+      | ^
+Suppressed 98 warnings (98 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\param-value-queue.cpp ---
+52 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\param-value-queue.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\param-value-queue.cpp:19:1: warning: constructor does not initialize these fields: PLUGIN_API, parameter_id_, queue_ [cppcoreguidelines-pro-type-member-init]
+   19 | YaParamValueQueue::YaParamValueQueue() noexcept {FUNKNOWN_CTOR}
+      | ^
+Suppressed 51 warnings (51 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\parameter-changes.cpp ---
+53 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\parameter-changes.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\parameter-changes.cpp:19:1: warning: constructor does not initialize these fields: size_t, PLUGIN_API, queues_ [cppcoreguidelines-pro-type-member-init]
+   19 | YaParameterChanges::YaParameterChanges() noexcept {FUNKNOWN_CTOR}
+      | ^
+Suppressed 52 warnings (52 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\physical-ui-map-list.cpp ---
+36 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\physical-ui-map-list.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\physical-ui-map-list.cpp:21:1: warning: constructor does not initialize these fields: maps_ [cppcoreguidelines-pro-type-member-init]
+   21 | YaPhysicalUIMapList::YaPhysicalUIMapList() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\physical-ui-map-list.cpp:23:1: warning: constructor does not initialize these fields: maps_ [cppcoreguidelines-pro-type-member-init]
+   23 | YaPhysicalUIMapList::YaPhysicalUIMapList(
+      | ^
+Suppressed 34 warnings (34 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plug-frame-proxy.cpp ---
+62 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame-proxy.cpp:19:1: warning: constructor does not initialize these fields: owner_instance_id [cppcoreguidelines-pro-type-member-init]
+   19 | Vst3PlugFrameProxy::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame-proxy.cpp:26:1: warning: constructor does not initialize these fields: size_t [cppcoreguidelines-pro-type-member-init]
+   26 | Vst3PlugFrameProxy::Vst3PlugFrameProxy(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame-proxy.cpp:26:56: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | Vst3PlugFrameProxy::Vst3PlugFrameProxy(ConstructArgs&& args) noexcept
+      |                                                        ^
+Suppressed 59 warnings (59 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plug-view-proxy.cpp ---
+81 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view-proxy.cpp:19:1: warning: constructor does not initialize these fields: owner_instance_id [cppcoreguidelines-pro-type-member-init]
+   19 | Vst3PlugViewProxy::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view-proxy.cpp:29:1: warning: constructor does not initialize these fields: size_t [cppcoreguidelines-pro-type-member-init]
+   29 | Vst3PlugViewProxy::Vst3PlugViewProxy(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view-proxy.cpp:29:54: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   29 | Vst3PlugViewProxy::Vst3PlugViewProxy(ConstructArgs&& args) noexcept
+      |                                                      ^
+Suppressed 78 warnings (78 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin-factory-proxy.cpp ---
+63 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-factory-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-factory-proxy.cpp:25:64: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   25 | Vst3PluginFactoryProxy::Vst3PluginFactoryProxy(ConstructArgs&& args) noexcept
+      |                                                                ^
+Suppressed 62 warnings (62 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin-proxy.cpp ---
+270 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-proxy.cpp:19:1: warning: constructor does not initialize these fields: instance_id [cppcoreguidelines-pro-type-member-init]
+   19 | Vst3PluginProxy::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-proxy.cpp:49:1: warning: constructor does not initialize these fields: size_t [cppcoreguidelines-pro-type-member-init]
+   49 | Vst3PluginProxy::Vst3PluginProxy(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-proxy.cpp:49:50: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   49 | Vst3PluginProxy::Vst3PluginProxy(ConstructArgs&& args) noexcept
+      |                                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-proxy.cpp:204:21: warning: rvalue reference parameter 'updated_interfaces' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+  204 |     ConstructArgs&& updated_interfaces) {
+      |                     ^
+Suppressed 266 warnings (266 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\process-data.cpp ---
+56 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\process-data.cpp:21:1: warning: constructor does not initialize these fields: inputs_, outputs_, output_parameter_changes_, input_events_, output_events_, process_context_ [cppcoreguidelines-pro-type-member-init]
+   21 | YaProcessData::YaProcessData() noexcept {}
+      | ^
+Suppressed 55 warnings (55 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\component-handler\component-handler-2.cpp ---
+62 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-2.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-2.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaComponentHandler2::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-2.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaComponentHandler2::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-2.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaComponentHandler2::YaComponentHandler2(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-2.cpp:26:58: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaComponentHandler2::YaComponentHandler2(ConstructArgs&& args) noexcept
+      |                                                          ^
+Suppressed 58 warnings (58 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\component-handler\component-handler-3.cpp ---
+70 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-3.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-3.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaComponentHandler3::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-3.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaComponentHandler3::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-3.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaComponentHandler3::YaComponentHandler3(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-3.cpp:26:58: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaComponentHandler3::YaComponentHandler3(ConstructArgs&& args) noexcept
+      |                                                          ^
+Suppressed 66 warnings (66 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\component-handler\component-handler-bus-activation.cpp ---
+69 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-bus-activation.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-bus-activation.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaComponentHandlerBusActivation::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-bus-activation.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaComponentHandlerBusActivation::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-bus-activation.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaComponentHandlerBusActivation::YaComponentHandlerBusActivation(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler-bus-activation.cpp:27:21: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   27 |     ConstructArgs&& args) noexcept
+      |                     ^
+Suppressed 65 warnings (65 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\component-handler\component-handler.cpp ---
+64 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaComponentHandler::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaComponentHandler::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaComponentHandler::YaComponentHandler(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\component-handler.cpp:26:56: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaComponentHandler::YaComponentHandler(ConstructArgs&& args) noexcept
+      |                                                        ^
+Suppressed 60 warnings (60 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\component-handler\progress.cpp ---
+64 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\progress.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\progress.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaProgress::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\progress.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaProgress::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\progress.cpp:25:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   25 | YaProgress::YaProgress(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\progress.cpp:25:40: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   25 | YaProgress::YaProgress(ConstructArgs&& args) noexcept
+      |                                        ^
+Suppressed 60 warnings (60 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\component-handler\unit-handler-2.cpp ---
+60 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\unit-handler-2.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\unit-handler-2.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaUnitHandler2::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\unit-handler-2.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaUnitHandler2::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\unit-handler-2.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaUnitHandler2::YaUnitHandler2(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\unit-handler-2.cpp:26:48: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaUnitHandler2::YaUnitHandler2(ConstructArgs&& args) noexcept
+      |                                                ^
+Suppressed 56 warnings (56 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\component-handler\unit-handler.cpp ---
+62 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\unit-handler.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\unit-handler.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaUnitHandler::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\unit-handler.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaUnitHandler::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\unit-handler.cpp:25:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   25 | YaUnitHandler::YaUnitHandler(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\component-handler\unit-handler.cpp:25:46: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   25 | YaUnitHandler::YaUnitHandler(ConstructArgs&& args) noexcept
+      |                                              ^
+Suppressed 58 warnings (58 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\context-menu\context-menu.cpp ---
+65 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu\context-menu.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu\context-menu.cpp:19:1: warning: constructor does not initialize these fields: supported, items [cppcoreguidelines-pro-type-member-init]
+   19 | YaContextMenu::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu\context-menu.cpp:21:1: warning: constructor does not initialize these fields: supported, items [cppcoreguidelines-pro-type-member-init]
+   21 | YaContextMenu::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu\context-menu.cpp:42:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   42 | YaContextMenu::YaContextMenu(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\context-menu\context-menu.cpp:42:46: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   42 | YaContextMenu::YaContextMenu(ConstructArgs&& args) noexcept
+      |                                              ^
+Suppressed 61 warnings (61 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\host-context\host-application.cpp ---
+61 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context\host-application.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context\host-application.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaHostApplication::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context\host-application.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaHostApplication::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context\host-application.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaHostApplication::YaHostApplication(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context\host-application.cpp:26:54: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaHostApplication::YaHostApplication(ConstructArgs&& args) noexcept
+      |                                                      ^
+Suppressed 57 warnings (57 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\host-context\plug-interface-support.cpp ---
+61 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context\plug-interface-support.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context\plug-interface-support.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaPlugInterfaceSupport::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context\plug-interface-support.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaPlugInterfaceSupport::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context\plug-interface-support.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaPlugInterfaceSupport::YaPlugInterfaceSupport(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\host-context\plug-interface-support.cpp:26:64: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaPlugInterfaceSupport::YaPlugInterfaceSupport(ConstructArgs&& args) noexcept
+      |                                                                ^
+Suppressed 57 warnings (57 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plug-frame\plug-frame.cpp ---
+61 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame\plug-frame.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame\plug-frame.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaPlugFrame::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame\plug-frame.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaPlugFrame::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame\plug-frame.cpp:25:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   25 | YaPlugFrame::YaPlugFrame(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-frame\plug-frame.cpp:25:42: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   25 | YaPlugFrame::YaPlugFrame(ConstructArgs&& args) noexcept
+      |                                          ^
+Suppressed 57 warnings (57 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plug-view\parameter-finder.cpp ---
+62 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\parameter-finder.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\parameter-finder.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaParameterFinder::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\parameter-finder.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaParameterFinder::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\parameter-finder.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaParameterFinder::YaParameterFinder(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\parameter-finder.cpp:26:54: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaParameterFinder::YaParameterFinder(ConstructArgs&& args) noexcept
+      |                                                      ^
+Suppressed 58 warnings (58 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plug-view\plug-view-content-scale-support.cpp ---
+61 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\plug-view-content-scale-support.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\plug-view-content-scale-support.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaPlugViewContentScaleSupport::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\plug-view-content-scale-support.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaPlugViewContentScaleSupport::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\plug-view-content-scale-support.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaPlugViewContentScaleSupport::YaPlugViewContentScaleSupport(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\plug-view-content-scale-support.cpp:27:21: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   27 |     ConstructArgs&& args) noexcept
+      |                     ^
+Suppressed 57 warnings (57 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plug-view\plug-view.cpp ---
+75 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\plug-view.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\plug-view.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaPlugView::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\plug-view.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaPlugView::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\plug-view.cpp:25:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   25 | YaPlugView::YaPlugView(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plug-view\plug-view.cpp:25:40: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   25 | YaPlugView::YaPlugView(ConstructArgs&& args) noexcept
+      |                                        ^
+Suppressed 71 warnings (71 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\audio-presentation-latency.cpp ---
+61 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\audio-presentation-latency.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\audio-presentation-latency.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaAudioPresentationLatency::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\audio-presentation-latency.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaAudioPresentationLatency::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\audio-presentation-latency.cpp:27:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   27 | YaAudioPresentationLatency::YaAudioPresentationLatency(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\audio-presentation-latency.cpp:28:21: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   28 |     ConstructArgs&& args) noexcept
+      |                     ^
+Suppressed 57 warnings (57 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\audio-processor.cpp ---
+70 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\audio-processor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\audio-processor.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaAudioProcessor::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\audio-processor.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaAudioProcessor::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\audio-processor.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaAudioProcessor::YaAudioProcessor(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\audio-processor.cpp:26:52: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaAudioProcessor::YaAudioProcessor(ConstructArgs&& args) noexcept
+      |                                                    ^
+Suppressed 66 warnings (66 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\automation-state.cpp ---
+61 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\automation-state.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\automation-state.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaAutomationState::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\automation-state.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaAutomationState::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\automation-state.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaAutomationState::YaAutomationState(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\automation-state.cpp:26:54: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaAutomationState::YaAutomationState(ConstructArgs&& args) noexcept
+      |                                                      ^
+Suppressed 57 warnings (57 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\component.cpp ---
+69 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\component.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\component.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaComponent::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\component.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaComponent::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\component.cpp:25:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   25 | YaComponent::YaComponent(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\component.cpp:25:42: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   25 | YaComponent::YaComponent(ConstructArgs&& args) noexcept
+      |                                          ^
+Suppressed 65 warnings (65 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\connection-point.cpp ---
+108 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\connection-point.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\connection-point.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaConnectionPoint::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\connection-point.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaConnectionPoint::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\connection-point.cpp:26:1: warning: constructor does not initialize these fields: owner_instance_id [cppcoreguidelines-pro-type-member-init]
+   26 | YaConnectionPoint::Vst3ConnectionPointProxyConstructArgs::
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\connection-point.cpp:35:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   35 | YaConnectionPoint::YaConnectionPoint(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\connection-point.cpp:35:54: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   35 | YaConnectionPoint::YaConnectionPoint(ConstructArgs&& args) noexcept
+      |                                                      ^
+Suppressed 103 warnings (103 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\edit-controller-2.cpp ---
+63 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller-2.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller-2.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaEditController2::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller-2.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaEditController2::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller-2.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaEditController2::YaEditController2(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller-2.cpp:26:54: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaEditController2::YaEditController2(ConstructArgs&& args) noexcept
+      |                                                      ^
+Suppressed 59 warnings (59 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\edit-controller-host-editing.cpp ---
+62 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller-host-editing.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller-host-editing.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaEditControllerHostEditing::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller-host-editing.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaEditControllerHostEditing::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller-host-editing.cpp:27:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   27 | YaEditControllerHostEditing::YaEditControllerHostEditing(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller-host-editing.cpp:28:21: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   28 |     ConstructArgs&& args) noexcept
+      |                     ^
+Suppressed 58 warnings (58 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\edit-controller.cpp ---
+168 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaEditController::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaEditController::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaEditController::YaEditController(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\edit-controller.cpp:26:52: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaEditController::YaEditController(ConstructArgs&& args) noexcept
+      |                                                    ^
+Suppressed 164 warnings (164 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\info-listener.cpp ---
+102 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\info-listener.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\info-listener.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaInfoListener::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\info-listener.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaInfoListener::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\info-listener.cpp:27:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   27 | YaInfoListener::YaInfoListener(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\info-listener.cpp:27:48: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   27 | YaInfoListener::YaInfoListener(ConstructArgs&& args) noexcept
+      |                                                ^
+Suppressed 98 warnings (98 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\keyswitch-controller.cpp ---
+63 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\keyswitch-controller.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\keyswitch-controller.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaKeyswitchController::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\keyswitch-controller.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaKeyswitchController::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\keyswitch-controller.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaKeyswitchController::YaKeyswitchController(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\keyswitch-controller.cpp:26:62: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaKeyswitchController::YaKeyswitchController(ConstructArgs&& args) noexcept
+      |                                                              ^
+Suppressed 59 warnings (59 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\midi-learn.cpp ---
+61 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\midi-learn.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\midi-learn.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaMidiLearn::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\midi-learn.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaMidiLearn::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\midi-learn.cpp:25:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   25 | YaMidiLearn::YaMidiLearn(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\midi-learn.cpp:25:42: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   25 | YaMidiLearn::YaMidiLearn(ConstructArgs&& args) noexcept
+      |                                          ^
+Suppressed 57 warnings (57 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\midi-mapping.cpp ---
+62 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\midi-mapping.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\midi-mapping.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaMidiMapping::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\midi-mapping.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaMidiMapping::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\midi-mapping.cpp:25:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   25 | YaMidiMapping::YaMidiMapping(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\midi-mapping.cpp:25:46: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   25 | YaMidiMapping::YaMidiMapping(ConstructArgs&& args) noexcept
+      |                                              ^
+Suppressed 58 warnings (58 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\note-expression-controller.cpp ---
+66 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\note-expression-controller.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\note-expression-controller.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaNoteExpressionController::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\note-expression-controller.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaNoteExpressionController::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\note-expression-controller.cpp:27:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   27 | YaNoteExpressionController::YaNoteExpressionController(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\note-expression-controller.cpp:28:21: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   28 |     ConstructArgs&& args) noexcept
+      |                     ^
+Suppressed 62 warnings (62 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\note-expression-physical-ui-mapping.cpp ---
+61 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\note-expression-physical-ui-mapping.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\note-expression-physical-ui-mapping.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaNoteExpressionPhysicalUIMapping::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\note-expression-physical-ui-mapping.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaNoteExpressionPhysicalUIMapping::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\note-expression-physical-ui-mapping.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaNoteExpressionPhysicalUIMapping::YaNoteExpressionPhysicalUIMapping(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\note-expression-physical-ui-mapping.cpp:27:21: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   27 |     ConstructArgs&& args) noexcept
+      |                     ^
+Suppressed 57 warnings (57 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\parameter-function-name.cpp ---
+67 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\parameter-function-name.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\parameter-function-name.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaParameterFunctionName::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\parameter-function-name.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaParameterFunctionName::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\parameter-function-name.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaParameterFunctionName::YaParameterFunctionName(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\parameter-function-name.cpp:26:66: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaParameterFunctionName::YaParameterFunctionName(ConstructArgs&& args) noexcept
+      |                                                                  ^
+Suppressed 63 warnings (63 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\plugin-base.cpp ---
+65 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\plugin-base.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\plugin-base.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaPluginBase::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\plugin-base.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaPluginBase::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\plugin-base.cpp:25:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   25 | YaPluginBase::YaPluginBase(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\plugin-base.cpp:25:44: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   25 | YaPluginBase::YaPluginBase(ConstructArgs&& args) noexcept
+      |                                            ^
+Suppressed 61 warnings (61 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\prefetchable-support.cpp ---
+103 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\prefetchable-support.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\prefetchable-support.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaPrefetchableSupport::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\prefetchable-support.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaPrefetchableSupport::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\prefetchable-support.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaPrefetchableSupport::YaPrefetchableSupport(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\prefetchable-support.cpp:26:62: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaPrefetchableSupport::YaPrefetchableSupport(ConstructArgs&& args) noexcept
+      |                                                              ^
+Suppressed 99 warnings (99 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\process-context-requirements.cpp ---
+65 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\process-context-requirements.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\process-context-requirements.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaProcessContextRequirements::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\process-context-requirements.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaProcessContextRequirements::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\process-context-requirements.cpp:27:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   27 | YaProcessContextRequirements::YaProcessContextRequirements(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\process-context-requirements.cpp:28:21: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   28 |     ConstructArgs&& args) noexcept
+      |                     ^
+Suppressed 61 warnings (61 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\program-list-data.cpp ---
+105 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\program-list-data.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\program-list-data.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaProgramListData::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\program-list-data.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaProgramListData::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\program-list-data.cpp:26:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   26 | YaProgramListData::YaProgramListData(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\program-list-data.cpp:26:54: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 | YaProgramListData::YaProgramListData(ConstructArgs&& args) noexcept
+      |                                                      ^
+Suppressed 101 warnings (101 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\unit-data.cpp ---
+105 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\unit-data.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\unit-data.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaUnitData::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\unit-data.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaUnitData::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\unit-data.cpp:25:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   25 | YaUnitData::YaUnitData(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\unit-data.cpp:25:40: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   25 | YaUnitData::YaUnitData(ConstructArgs&& args) noexcept
+      |                                        ^
+Suppressed 101 warnings (101 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\unit-info.cpp ---
+114 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\unit-info.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\unit-info.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaUnitInfo::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\unit-info.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaUnitInfo::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\unit-info.cpp:25:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   25 | YaUnitInfo::YaUnitInfo(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\unit-info.cpp:25:40: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   25 | YaUnitInfo::YaUnitInfo(ConstructArgs&& args) noexcept
+      |                                        ^
+Suppressed 110 warnings (110 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin\xml-representation-controller.cpp ---
+103 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\xml-representation-controller.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\xml-representation-controller.cpp:19:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   19 | YaXmlRepresentationController::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\xml-representation-controller.cpp:21:1: warning: constructor does not initialize these fields: supported [cppcoreguidelines-pro-type-member-init]
+   21 | YaXmlRepresentationController::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\xml-representation-controller.cpp:27:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   27 | YaXmlRepresentationController::YaXmlRepresentationController(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin\xml-representation-controller.cpp:28:21: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   28 |     ConstructArgs&& args) noexcept
+      |                     ^
+Suppressed 99 warnings (99 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\common\serialization\vst3\plugin-factory\plugin-factory.cpp ---
+185 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-factory\plugin-factory.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-factory\plugin-factory.cpp:24:1: warning: constructor does not initialize these fields: factory_info, num_classes [cppcoreguidelines-pro-type-member-init]
+   24 | YaPluginFactory3::ConstructArgs::ConstructArgs() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-factory\plugin-factory.cpp:26:1: warning: constructor does not initialize these fields: factory_info, num_classes [cppcoreguidelines-pro-type-member-init]
+   26 | YaPluginFactory3::ConstructArgs::ConstructArgs(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-factory\plugin-factory.cpp:102:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+  102 | YaPluginFactory3::YaPluginFactory3(ConstructArgs&& args) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\common\serialization\vst3\plugin-factory\plugin-factory.cpp:102:52: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+  102 | YaPluginFactory3::YaPluginFactory3(ConstructArgs&& args) noexcept
+      |                                                    ^
+Suppressed 181 warnings (181 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\include\llvm\small-vector.cpp ---
+134 warnings and 3 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\include\llvm\small-vector.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\include\llvm\small-vector.cpp:34:8: warning: accessing fields in struct 'Struct16B' is inefficient due to padding; only needs 8 bytes but is using 16 bytes [altera-struct-pack-align]
+   34 | struct Struct16B {
+      |        ^
+   35 |     alignas(16) void* X;
+   36 | };
+      |  
+      |   __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\include\llvm\small-vector.cpp:34:8: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'Struct16B'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\include\llvm\small-vector.cpp:34:8: warning: accessing fields in struct 'Struct16B' is inefficient due to poor alignment; currently aligned to 16 bytes, but recommended alignment is 8 bytes [altera-struct-pack-align]
+   34 | struct Struct16B {
+      |        ^
+   35 |     alignas(16) void* X;
+   36 | };
+      |  
+      |   __attribute__((aligned(8)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\include\llvm\small-vector.cpp:34:8: note: use "__attribute__((aligned(8)))" to align struct 'Struct16B' to 8 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\include\llvm\small-vector.cpp:37:8: warning: accessing fields in struct 'Struct32B' is inefficient due to padding; only needs 8 bytes but is using 32 bytes [altera-struct-pack-align]
+   37 | struct Struct32B {
+      |        ^
+   38 |     alignas(32) void* X;
+   39 | };
+      |  
+      |   __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\include\llvm\small-vector.cpp:37:8: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'Struct32B'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\include\llvm\small-vector.cpp:37:8: warning: accessing fields in struct 'Struct32B' is inefficient due to poor alignment; currently aligned to 32 bytes, but recommended alignment is 8 bytes [altera-struct-pack-align]
+   37 | struct Struct32B {
+      |        ^
+   38 |     alignas(32) void* X;
+   39 | };
+      |  
+      |   __attribute__((aligned(8)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\include\llvm\small-vector.cpp:37:8: note: use "__attribute__((aligned(8)))" to align struct 'Struct32B' to 8 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\include\llvm\small-vector.cpp:123:12: warning: do not manage memory manually; consider a container or a smart pointer [cppcoreguidelines-no-malloc]
+  123 |     return malloc(NewCapacity * TSize);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\include\llvm\small-vector.cpp:135:19: warning: do not manage memory manually; consider a container or a smart pointer [cppcoreguidelines-no-malloc]
+  135 |         NewElts = malloc(NewCapacity * TSize);
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\include\llvm\small-vector.cpp:141:19: warning: do not manage memory manually; consider std::vector or std::string [cppcoreguidelines-no-malloc]
+  141 |         NewElts = realloc(this->BeginX, NewCapacity * TSize);
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Suppressed 121 warnings (121 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\plugin\clap-plugin.cpp ---
+399 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\clap-plugin.cpp.
+Suppressed 399 warnings (399 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\plugin\host-process.cpp ---
+216 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\host-process.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\host-process.cpp:25:1: warning: constructor does not initialize these fields: stdout_pipe_, stderr_pipe_, stdout_buffer_, stderr_buffer_ [cppcoreguidelines-pro-type-member-init]
+   25 | HostProcess::HostProcess(asio::io_context& io_context, Sockets& sockets)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\host-process.cpp:102:1: warning: constructor does not initialize these fields: host_path_ [cppcoreguidelines-pro-type-member-init]
+  102 | IndividualHost::IndividualHost(asio::io_context& io_context,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\host-process.cpp:163:1: warning: constructor does not initialize these fields: host_path_, group_host_connect_handler_ [cppcoreguidelines-pro-type-member-init]
+  163 | GroupHost::GroupHost(asio::io_context& io_context,
+      | ^
+Suppressed 213 warnings (213 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\plugin\utils.cpp ---
+182 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\utils.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\utils.cpp:43:1: warning: constructor does not initialize these fields: native_library_path_, windows_library_path_, plugin_arch_, windows_plugin_path_, wine_prefix_ [cppcoreguidelines-pro-type-member-init]
+   43 | PluginInfo::PluginInfo(PluginType plugin_type,
+      | ^
+Suppressed 181 warnings (181 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\plugin\vst2-plugin.cpp ---
+331 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\vst2-plugin.cpp.
+Suppressed 331 warnings (331 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\plugin\vst3-plugin.cpp ---
+533 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\vst3-plugin.cpp.
+Suppressed 533 warnings (533 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\plugin\bridges\clap.cpp ---
+418 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\clap.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\clap.cpp:21:1: warning: constructor does not initialize these fields: host_callback_handler_, plugin_factory_, plugin_proxies_, mutual_recursion_ [cppcoreguidelines-pro-type-member-init]
+   21 | ClapPluginBridge::ClapPluginBridge(const ghc::filesystem::path& plugin_path)
+      | ^
+Suppressed 417 warnings (417 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\plugin\bridges\vst2.cpp ---
+331 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst2.cpp:38:1: warning: constructor does not initialize these fields: plugin_, host_callback_handler_, host_callback_function_, process_buffers_, chunk_data_, editor_rectangle_, incoming_midi_events_, incoming_resize_ [cppcoreguidelines-pro-type-member-init]
+   38 | Vst2PluginBridge::Vst2PluginBridge(const ghc::filesystem::path& plugin_path,
+      | ^
+Suppressed 330 warnings (330 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\plugin\bridges\vst3.cpp ---
+588 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3.cpp:27:1: warning: constructor does not initialize these fields: host_callback_handler_, plugin_proxies_, mutual_recursion_ [cppcoreguidelines-pro-type-member-init]
+   27 | Vst3PluginBridge::Vst3PluginBridge(const ghc::filesystem::path& plugin_path)
+      | ^
+Suppressed 587 warnings (587 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\plugin\bridges\clap-impls\plugin-factory-proxy.cpp ---
+401 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\clap-impls\plugin-factory-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\clap-impls\plugin-factory-proxy.cpp:21:1: warning: constructor does not initialize these fields: plugin_factory_vtable, descriptors_ [cppcoreguidelines-pro-type-member-init]
+   21 | clap_plugin_factory_proxy::clap_plugin_factory_proxy(
+      | ^
+Suppressed 400 warnings (400 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\plugin\bridges\clap-impls\plugin-proxy.cpp ---
+418 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\clap-impls\plugin-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\clap-impls\plugin-proxy.cpp:63:1: warning: constructor does not initialize these fields: host_, audio_thread_handler_, descriptor_, process_buffers_, process_request_, process_response_, plugin_vtable_, ext_audio_ports_vtable, ext_audio_ports_config_vtable, ext_gui_vtable, ext_latency_vtable, ext_note_name_vtable, ext_note_ports_vtable, ext_params_vtable, ext_render_vtable, ext_state_vtable, ext_tail_vtable, ext_voice_info_vtable, supported_extensions_, pending_callbacks_ [cppcoreguidelines-pro-type-member-init]
+   63 | clap_plugin_proxy::clap_plugin_proxy(ClapPluginBridge& bridge,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\clap-impls\plugin-proxy.cpp:65:63: warning: the parameter 'descriptor' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param]
+   65 |                                      clap::plugin::Descriptor descriptor,
+      |                                                               ^
+      |                                      const                   &
+Suppressed 416 warnings (416 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\plugin\bridges\vst3-impls\plug-view-proxy.cpp ---
+539 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plug-view-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plug-view-proxy.cpp:19:1: warning: constructor does not initialize these fields: run_loop_ [cppcoreguidelines-pro-type-member-init]
+   19 | RunLoopTasks::RunLoopTasks(Steinberg::IPtr<Steinberg::IPlugFrame> plug_frame)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plug-view-proxy.cpp:88:1: warning: constructor does not initialize these fields: PLUGIN_API, plug_frame_, run_loop_tasks_, can_resize_cache_ [cppcoreguidelines-pro-type-member-init]
+   88 | Vst3PlugViewProxyImpl::Vst3PlugViewProxyImpl(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plug-view-proxy.cpp:90:40: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   90 |     Vst3PlugViewProxy::ConstructArgs&& args) noexcept
+      |                                        ^
+Suppressed 536 warnings (536 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\plugin\bridges\vst3-impls\plugin-factory-proxy.cpp ---
+562 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plugin-factory-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plugin-factory-proxy.cpp:24:1: warning: constructor does not initialize these fields: PLUGIN_API, host_application_, plug_interface_support_, host_context_ [cppcoreguidelines-pro-type-member-init]
+   24 | Vst3PluginFactoryProxyImpl::Vst3PluginFactoryProxyImpl(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plugin-factory-proxy.cpp:26:45: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 |     Vst3PluginFactoryProxy::ConstructArgs&& args) noexcept
+      |                                             ^
+Suppressed 560 warnings (560 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\plugin\bridges\vst3-impls\plugin-proxy.cpp ---
+589 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plugin-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plugin-proxy.cpp:40:1: warning: constructor does not initialize these fields: menu [cppcoreguidelines-pro-type-member-init]
+   40 | Vst3PluginProxyImpl::ContextMenu::ContextMenu(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plugin-proxy.cpp:44:1: warning: constructor does not initialize these fields: PLUGIN_API, component_handler_, connected_instance_id_, connection_point_proxy_, context_menus_, host_application_, plug_interface_support_, component_handler_2_, component_handler_3_, component_handler_bus_activation_, progress_, unit_handler_, unit_handler_2_, host_context_, process_buffers_, processing_bus_cache_ [cppcoreguidelines-pro-type-member-init]
+   44 | Vst3PluginProxyImpl::Vst3PluginProxyImpl(Vst3PluginBridge& bridge,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\plugin\bridges\vst3-impls\plugin-proxy.cpp:45:75: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   45 |                                          Vst3PluginProxy::ConstructArgs&& args)
+      |                                                                           ^
+Suppressed 586 warnings (586 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\editor.cpp ---
+317 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:195:1: warning: constructor does not initialize these fields: x11_connection_ [cppcoreguidelines-pro-type-member-init]
+  195 | DeferredWin32Window::DeferredWin32Window(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\editor.cpp:258:1: warning: constructor does not initialize these fields: x11_connection_, client_area_, idle_timer_proc_, xcb_wm_state_property_, parent_window_, wine_window_, host_window_, active_window_property_, supports_ewmh_active_window_cache_, xcb_xembed_message_ [cppcoreguidelines-pro-type-member-init]
+  258 | Editor::Editor(MainContext& main_context,
+      | ^
+Suppressed 315 warnings (315 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\host.cpp ---
+346 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\host.cpp.
+Suppressed 346 warnings (346 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\utils.cpp ---
+310 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\utils.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\utils.cpp:33:1: warning: constructor does not initialize these fields: handle_ [cppcoreguidelines-pro-type-member-init]
+   33 | Win32Thread::Win32Thread() noexcept : handle_(nullptr, nullptr) {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\utils.cpp:41:1: warning: constructor does not initialize these fields: handle_ [cppcoreguidelines-pro-type-member-init]
+   41 | Win32Thread::Win32Thread(Win32Thread&& o) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\utils.cpp:53:1: warning: constructor does not initialize these fields: window_handle_, timer_id_ [cppcoreguidelines-pro-type-member-init]
+   53 | Win32Timer::Win32Timer() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\utils.cpp:55:1: warning: constructor does not initialize these fields: timer_id_ [cppcoreguidelines-pro-type-member-init]
+   55 | Win32Timer::Win32Timer(HWND window_handle,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\utils.cpp:68:1: warning: constructor does not initialize these fields: timer_id_ [cppcoreguidelines-pro-type-member-init]
+   68 | Win32Timer::Win32Timer(Win32Timer&& o) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\utils.cpp:81:1: warning: constructor does not initialize these fields: gui_thread_id_, events_timer_, watchdog_context_, watchdog_timer_, watched_bridges_ [cppcoreguidelines-pro-type-member-init]
+   81 | MainContext::MainContext()
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\utils.cpp:132:1: warning: constructor does not initialize these fields: watched_bridges_ [cppcoreguidelines-pro-type-member-init]
+  132 | MainContext::WatchdogGuard::WatchdogGuard(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\utils.cpp:150:1: warning: constructor does not initialize these fields: watched_bridges_ [cppcoreguidelines-pro-type-member-init]
+  150 | MainContext::WatchdogGuard::WatchdogGuard(WatchdogGuard&& o) noexcept
+      | ^
+Suppressed 302 warnings (302 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\xdnd-proxy.cpp ---
+317 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\xdnd-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\xdnd-proxy.cpp:100:1: warning: constructor does not initialize these fields: x11_connection_, window_ [cppcoreguidelines-pro-type-member-init]
+  100 | X11Window::X11Window(X11Window&& o) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\xdnd-proxy.cpp:116:1: warning: constructor does not initialize these fields: x11_connection_, tracker_window_, root_window_, escape_keycode_, xcb_xdnd_selection_, xcb_xdnd_aware_property_, xcb_xdnd_proxy_property_, xcb_xdnd_drop_message_, xcb_xdnd_enter_message_, xcb_xdnd_finished_message_, xcb_xdnd_position_message_, xcb_xdnd_status_message_, xcb_xdnd_leave_message_, xcb_xdnd_copy_action_, xcb_mime_text_uri_list_, xcb_mime_text_plain_ [cppcoreguidelines-pro-type-member-init]
+  116 | WineXdndProxy::WineXdndProxy()
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\xdnd-proxy.cpp:737:8: warning: accessing fields in struct 'TrackerWindowInfo' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align]
+  737 | struct TrackerWindowInfo {
+      |        ^
+  738 |     IDataObject* dataObject;
+  739 |     IDropSource* dropSource;
+  740 |     // ... more fields that we don't need
+  741 | };
+      |  
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\xdnd-proxy.cpp:737:8: note: use "__attribute__((aligned(16)))" to align struct 'TrackerWindowInfo' to 16 bytes
+Suppressed 314 warnings (314 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\bridges\clap.cpp ---
+465 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\clap.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\clap.cpp:73:1: warning: constructor does not initialize these fields: host_proxy, process_buffers, process_buffers_input_pointers, process_buffers_output_pointers, editor, plugin [cppcoreguidelines-pro-type-member-init]
+   73 | ClapPluginInstance::ClapPluginInstance(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\clap.cpp:82:1: warning: constructor does not initialize these fields: plugin_handle_, entry_, object_instances_ [cppcoreguidelines-pro-type-member-init]
+   82 | ClapBridge::ClapBridge(MainContext& main_context,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\clap.cpp:85:36: warning: the parameter 'endpoint_base_dir' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param]
+   85 |                        std::string endpoint_base_dir,
+      |                                    ^
+      |                        const      &
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\clap.cpp:1014:17: warning: rvalue reference parameter 'get_channel_pointer' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+ 1014 |             F&& get_channel_pointer) {
+      |                 ^
+Suppressed 461 warnings (461 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\bridges\common.cpp ---
+310 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\common.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\common.cpp:51:1: warning: constructor does not initialize these fields: plugin_path_, parent_pid_ [cppcoreguidelines-pro-type-member-init]
+   51 | HostBridge::HostBridge(MainContext& main_context,
+      | ^
+Suppressed 309 warnings (309 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\bridges\group.cpp ---
+397 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\group.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\group.cpp:64:1: warning: constructor does not initialize these fields: pipe_, pipe_fd_ [cppcoreguidelines-pro-type-member-init]
+   64 | StdIoCapture::StdIoCapture(asio::io_context& io_context, int file_descriptor)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\group.cpp:91:1: warning: constructor does not initialize these fields: stdio_context_, stdout_buffer_, stderr_buffer_, group_socket_endpoint_, group_socket_acceptor_, active_plugins_, shutdown_timer_ [cppcoreguidelines-pro-type-member-init]
+   91 | GroupBridge::GroupBridge(ghc::filesystem::path group_socket_path)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\group.cpp:145:23: warning: unused local variable 'plugin_path' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable]
+  145 |     const std::string plugin_path = bridge->plugin_path_.string();
+      |                       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\group.cpp:317:27: warning: unused local variable 'endpoint_path' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable]
+  317 |         const std::string endpoint_path = endpoint.path();
+      |                           ^
+Suppressed 393 warnings (393 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\bridges\vst2.cpp ---
+355 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:157:1: warning: constructor does not initialize these fields: process_buffers_, process_buffers_input_pointers_, process_buffers_output_pointers_, max_samples_per_block_, last_time_info_, time_info_cache_, plugin_handle_, plugin_, editor_, next_audio_buffer_midi_events_ [cppcoreguidelines-pro-type-member-init]
+  157 | Vst2Bridge::Vst2Bridge(MainContext& main_context,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst2.cpp:523:5: warning: constructor does not initialize these fields: plugin_ [cppcoreguidelines-pro-type-member-init]
+  523 |     HostCallbackDataConverter(
+      |     ^
+Suppressed 353 warnings (353 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\bridges\vst3.cpp ---
+566 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:46:1: warning: constructor does not initialize these fields: plug_view, parameter_finder, plug_view_content_scale_support [cppcoreguidelines-pro-type-member-init]
+   46 | Vst3PlugViewInterfaces::Vst3PlugViewInterfaces() noexcept {}
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:48:1: warning: constructor does not initialize these fields: plug_view, parameter_finder, plug_view_content_scale_support [cppcoreguidelines-pro-type-member-init]
+   48 | Vst3PlugViewInterfaces::Vst3PlugViewInterfaces(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:54:1: warning: constructor does not initialize these fields: audio_presentation_latency, audio_processor, automation_state, component, connection_point, edit_controller, edit_controller_2, edit_controller_host_editing, info_listener, keyswitch_controller, midi_learn, midi_mapping, note_expression_controller, note_expression_physical_ui_mapping, plugin_base, unit_data, parameter_function_name, prefetchable_support, process_context_requirements, program_list_data, unit_info, xml_representation_controller [cppcoreguidelines-pro-type-member-init]
+   54 | Vst3PluginInterfaces::Vst3PluginInterfaces(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:79:1: warning: constructor does not initialize these fields: host_context_proxy, connection_point_proxy, component_handler_proxy, plug_frame_proxy, registered_context_menus, process_buffers, process_buffers_input_pointers, process_buffers_output_pointers, editor, object, plug_view_instance, process_setup [cppcoreguidelines-pro-type-member-init]
+   79 | Vst3PluginInstance::Vst3PluginInstance(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:88:1: warning: constructor does not initialize these fields: module_, plugin_factory_host_context_, object_instances_ [cppcoreguidelines-pro-type-member-init]
+   88 | Vst3Bridge::Vst3Bridge(MainContext& main_context,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:91:36: warning: the parameter 'endpoint_base_dir' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param]
+   91 |                        std::string endpoint_base_dir,
+      |                                    ^
+      |                        const      &
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3.cpp:1489:17: warning: rvalue reference parameter 'get_channel_pointer' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+ 1489 |             F&& get_channel_pointer) {
+      |                 ^
+Suppressed 559 warnings (559 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\bridges\clap-impls\host-proxy.cpp ---
+428 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\clap-impls\host-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\clap-impls\host-proxy.cpp:27:1: warning: constructor does not initialize these fields: supported_extensions_, host_args_, host_vtable_, ext_audio_ports_vtable, ext_audio_ports_config_vtable, ext_gui_vtable, ext_latency_vtable, ext_log_vtable, ext_note_name_vtable, ext_note_ports_vtable, ext_params_vtable, ext_state_vtable, ext_tail_vtable, ext_thread_check_vtable, ext_timer_support_vtable, ext_voice_info_vtable, timers_ [cppcoreguidelines-pro-type-member-init]
+   27 | clap_host_proxy::clap_host_proxy(ClapBridge& bridge,
+      | ^
+Suppressed 427 warnings (427 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\bridges\vst3-impls\component-handler-proxy.cpp ---
+557 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\component-handler-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\component-handler-proxy.cpp:23:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   23 | Vst3ComponentHandlerProxyImpl::Vst3ComponentHandlerProxyImpl(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\component-handler-proxy.cpp:25:48: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   25 |     Vst3ComponentHandlerProxy::ConstructArgs&& args) noexcept
+      |                                                ^
+Suppressed 555 warnings (555 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\bridges\vst3-impls\connection-point-proxy.cpp ---
+556 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\connection-point-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\connection-point-proxy.cpp:21:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   21 | Vst3ConnectionPointProxyImpl::Vst3ConnectionPointProxyImpl(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\connection-point-proxy.cpp:23:47: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   23 |     Vst3ConnectionPointProxy::ConstructArgs&& args) noexcept
+      |                                               ^
+Suppressed 554 warnings (554 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\bridges\vst3-impls\context-menu-proxy.cpp ---
+557 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\context-menu-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\context-menu-proxy.cpp:23:1: warning: constructor does not initialize these fields: PLUGIN_API, items_ [cppcoreguidelines-pro-type-member-init]
+   23 | Vst3ContextMenuProxyImpl::Vst3ContextMenuProxyImpl(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\context-menu-proxy.cpp:25:43: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   25 |     Vst3ContextMenuProxy::ConstructArgs&& args)
+      |                                           ^
+Suppressed 555 warnings (555 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\bridges\vst3-impls\host-context-proxy.cpp ---
+556 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\host-context-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\host-context-proxy.cpp:24:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   24 | Vst3HostContextProxyImpl::Vst3HostContextProxyImpl(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\host-context-proxy.cpp:26:43: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   26 |     Vst3HostContextProxy::ConstructArgs&& args) noexcept
+      |                                           ^
+Suppressed 554 warnings (554 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\wine-host\bridges\vst3-impls\plug-frame-proxy.cpp ---
+556 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\plug-frame-proxy.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\plug-frame-proxy.cpp:21:1: warning: constructor does not initialize these fields: PLUGIN_API [cppcoreguidelines-pro-type-member-init]
+   21 | Vst3PlugFrameProxyImpl::Vst3PlugFrameProxyImpl(
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\yabridge\src\wine-host\bridges\vst3-impls\plug-frame-proxy.cpp:23:41: warning: rvalue reference parameter 'args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   23 |     Vst3PlugFrameProxy::ConstructArgs&& args) noexcept
+      |                                         ^
+Suppressed 554 warnings (554 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).

@@ -1,0 +1,926 @@
+=== clang-tidy MEMORY CHECKS for pslab-mini-firmware ===
+Using config: memory_clang_tidy\pslab-mini-firmware__src__.clang-tidy.yaml
+
+
+--- File: boot\hooks.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\hooks.c.
+Found compiler error(s).
+--- File: boot\led.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\led.c.
+Found compiler error(s).
+--- File: boot\main.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\main.c.
+Found compiler error(s).
+--- File: boot\lib\TinyUSB\cfg\usb_descriptors.c ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\cfg\usb_descriptors.c.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\cfg\usb_descriptors.c:60:3: warning: accessing fields in struct 'struct (unnamed at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\cfg\usb_descriptors.c:60:3)' is inefficient due to padding; only needs 1 bytes but is using 4 bytes [altera-struct-pack-align]
+   60 |   struct
+      |   ^
+   61 |   {
+   62 |     union
+   63 |     {
+   64 |       uint8_t b[UID_STR_BYTE_LEN];
+   65 |       uint32_t w[UID_STR_WORD_LEN];
+   66 |     };
+   67 |   } uidData;
+      |     __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\cfg\usb_descriptors.c:60:3: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'struct (unnamed at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\cfg\usb_descriptors.c:60:3)'
+Found compiler error(s).
+--- File: boot\lib\TinyUSB\port\st\stm32h5\dcd_stm32_fsdev.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\port\st\stm32h5\dcd_stm32_fsdev.c.
+Found compiler error(s).
+--- File: boot\lib\TinyUSB\src\tusb.c ---
+3 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\src\tusb.c.
+Found compiler error(s).
+--- File: boot\lib\TinyUSB\src\class\hid\hid_device.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\src\class\hid\hid_device.c.
+Found compiler error(s).
+--- File: boot\lib\TinyUSB\src\class\hid\hid_host.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\src\class\hid\hid_host.c.
+Found compiler error(s).
+--- File: boot\lib\TinyUSB\src\class\vendor\vendor_device.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\src\class\vendor\vendor_device.c.
+Found compiler error(s).
+--- File: boot\lib\TinyUSB\src\class\vendor\vendor_host.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\src\class\vendor\vendor_host.c.
+Found compiler error(s).
+--- File: boot\lib\TinyUSB\src\common\tusb_fifo.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\src\common\tusb_fifo.c.
+Found compiler error(s).
+--- File: boot\lib\TinyUSB\src\device\usbd.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\src\device\usbd.c.
+Found compiler error(s).
+--- File: boot\lib\TinyUSB\src\device\usbd_control.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\lib\TinyUSB\src\device\usbd_control.c.
+Found compiler error(s).
+--- File: boot\openblt\asserts.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\asserts.c.
+Found compiler error(s).
+--- File: boot\openblt\backdoor.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\backdoor.c.
+Found compiler error(s).
+--- File: boot\openblt\boot.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\boot.c.
+Found compiler error(s).
+--- File: boot\openblt\com.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\com.c.
+Found compiler error(s).
+--- File: boot\openblt\cop.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\cop.c.
+Found compiler error(s).
+--- File: boot\openblt\file.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\file.c.
+Found compiler error(s).
+--- File: boot\openblt\infotable.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\infotable.c.
+Found compiler error(s).
+--- File: boot\openblt\mb.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\mb.c.
+Found compiler error(s).
+--- File: boot\openblt\net.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\net.c.
+Found compiler error(s).
+--- File: boot\openblt\xcp.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\xcp.c.
+Found compiler error(s).
+--- File: boot\openblt\ARMCM33_STM32H5\can.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\ARMCM33_STM32H5\can.c.
+Found compiler error(s).
+--- File: boot\openblt\ARMCM33_STM32H5\cpu.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\ARMCM33_STM32H5\cpu.c.
+Found compiler error(s).
+--- File: boot\openblt\ARMCM33_STM32H5\flash.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\ARMCM33_STM32H5\flash.c.
+Found compiler error(s).
+--- File: boot\openblt\ARMCM33_STM32H5\mbrtu.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\ARMCM33_STM32H5\mbrtu.c.
+Found compiler error(s).
+--- File: boot\openblt\ARMCM33_STM32H5\nvm.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\ARMCM33_STM32H5\nvm.c.
+Found compiler error(s).
+--- File: boot\openblt\ARMCM33_STM32H5\rs232.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\ARMCM33_STM32H5\rs232.c.
+Found compiler error(s).
+--- File: boot\openblt\ARMCM33_STM32H5\timer.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\ARMCM33_STM32H5\timer.c.
+Found compiler error(s).
+--- File: boot\openblt\ARMCM33_STM32H5\usb.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\ARMCM33_STM32H5\usb.c.
+Found compiler error(s).
+--- File: boot\openblt\ARMCM33_STM32H5\GCC\cpu_comp.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\ARMCM33_STM32H5\GCC\cpu_comp.c.
+Found compiler error(s).
+--- File: boot\openblt\ARMCM33_STM32H5\IAR\cpu_comp.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\ARMCM33_STM32H5\IAR\cpu_comp.c.
+Found compiler error(s).
+--- File: boot\openblt\ARMCM33_STM32H5\Keil\cpu_comp.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\boot\openblt\ARMCM33_STM32H5\Keil\cpu_comp.c.
+Found compiler error(s).
+--- File: lib\CException-1.3.4\CException.c ---
+1 warning generated.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+--- File: lib\scpi-parser-2.3\src\error.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\scpi-parser-2.3\src\error.c.
+Found compiler error(s).
+--- File: lib\scpi-parser-2.3\src\expression.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\scpi-parser-2.3\src\expression.c.
+Found compiler error(s).
+--- File: lib\scpi-parser-2.3\src\fifo.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\scpi-parser-2.3\src\fifo.c.
+Found compiler error(s).
+--- File: lib\scpi-parser-2.3\src\ieee488.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\scpi-parser-2.3\src\ieee488.c.
+Found compiler error(s).
+--- File: lib\scpi-parser-2.3\src\lexer.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\scpi-parser-2.3\src\lexer.c.
+Found compiler error(s).
+--- File: lib\scpi-parser-2.3\src\minimal.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\scpi-parser-2.3\src\minimal.c.
+Found compiler error(s).
+--- File: lib\scpi-parser-2.3\src\parser.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\scpi-parser-2.3\src\parser.c.
+Found compiler error(s).
+--- File: lib\scpi-parser-2.3\src\units.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\scpi-parser-2.3\src\units.c.
+Found compiler error(s).
+--- File: lib\scpi-parser-2.3\src\utils.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\scpi-parser-2.3\src\utils.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\CMSIS\Device\ST\STM32H5xx\Source\Templates\system_stm32h5xx.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\CMSIS\Device\ST\STM32H5xx\Source\Templates\system_stm32h5xx.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\CMSIS\Device\ST\STM32H5xx\Source\Templates\system_stm32h5xx_ns.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\CMSIS\Device\ST\STM32H5xx\Source\Templates\system_stm32h5xx_ns.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\CMSIS\Device\ST\STM32H5xx\Source\Templates\system_stm32h5xx_s.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\CMSIS\Device\ST\STM32H5xx\Source\Templates\system_stm32h5xx_s.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_adc.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_adc.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_adc_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_adc_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_cec.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_cec.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_comp.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_comp.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_cordic.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_cordic.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_cortex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_cortex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_crc.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_crc.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_crc_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_crc_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_cryp.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_cryp.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_cryp_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_cryp_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dac.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dac.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dac_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dac_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dcache.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dcache.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dcmi.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dcmi.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dma.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dma.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dma_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dma_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dts.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_dts.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_eth.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_eth.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_eth_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_eth_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_exti.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_exti.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_fdcan.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_fdcan.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_flash.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_flash.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_flash_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_flash_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_fmac.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_fmac.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_gpio.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_gpio.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_gtzc.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_gtzc.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_hash.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_hash.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_hcd.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_hcd.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_i2c.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_i2c.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_i2c_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_i2c_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_i2s.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_i2s.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_i2s_ex.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_i3c.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_i3c.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_icache.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_icache.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_irda.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_irda.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_iwdg.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_iwdg.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_lptim.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_lptim.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_mmc.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_mmc.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_mmc_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_mmc_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_msp_template.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_msp_template.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_nand.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_nand.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_nor.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_nor.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_opamp.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_opamp.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_opamp_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_opamp_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_otfdec.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_otfdec.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_pcd.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_pcd.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_pcd_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_pcd_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_pka.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_pka.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_pssi.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_pssi.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_pwr.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_pwr.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_pwr_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_pwr_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_ramcfg.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_ramcfg.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_rcc.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_rcc.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_rcc_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_rcc_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_rng.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_rng.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_rng_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_rng_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_rtc.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_rtc.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_rtc_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_rtc_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sai.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sai.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sai_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sai_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sd.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sd.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sdio.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sdio.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sdram.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sdram.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sd_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sd_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_smartcard.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_smartcard.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_smartcard_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_smartcard_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_smbus.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_smbus.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_smbus_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_smbus_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_spi.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_spi.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_spi_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_spi_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sram.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_sram.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_tim.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_tim.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_timebase_rtc_alarm_template.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_timebase_rtc_alarm_template.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_timebase_rtc_wakeup_template.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_timebase_rtc_wakeup_template.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_timebase_tim_template.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_timebase_tim_template.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_tim_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_tim_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_uart.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_uart.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_uart_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_uart_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_usart.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_usart.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_usart_ex.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_usart_ex.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_wwdg.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_wwdg.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_xspi.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_hal_xspi.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_adc.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_comp.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_cordic.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_crc.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_crs.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_dac.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_dlyb.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_dlyb.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_dma.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_exti.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_fmac.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_fmc.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_fmc.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_gpio.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_i2c.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_i3c.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_icache.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_lptim.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_lpuart.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_opamp.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_pka.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_pwr.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_rcc.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_rng.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_rtc.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_sdmmc.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_sdmmc.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_spi.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_tim.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_ucpd.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_usart.c ---
+
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_usb.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_usb.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_utils.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_ll_utils.c.
+Found compiler error(s).
+--- File: lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_util_i3c.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\STM32H5_CMSIS_HAL-1.5.0\Drivers\STM32H5xx_HAL_Driver\Src\stm32h5xx_util_i3c.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\tusb.c ---
+14 warnings and 20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\tusb.c.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:331:16: note: previous definition is here
+  331 | typedef struct TU_ATTR_PACKED {
+      |                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:361:43: note: expression evaluates to '1 == 5'
+  361 | TU_VERIFY_STATIC( sizeof(tusb_desc_bos_t) == 5, "size is not correct");
+      |                   ~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:331:16: note: previous definition is here
+  331 | typedef struct TU_ATTR_PACKED {
+      |                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:376:53: note: expression evaluates to '1 == 9'
+  376 | TU_VERIFY_STATIC( sizeof(tusb_desc_configuration_t) == 9, "size is not correct");
+      |                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:331:16: note: previous definition is here
+  331 | typedef struct TU_ATTR_PACKED {
+      |                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:392:49: note: expression evaluates to '1 == 9'
+  392 | TU_VERIFY_STATIC( sizeof(tusb_desc_interface_t) == 9, "size is not correct");
+      |                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:331:16: note: previous definition is here
+  331 | typedef struct TU_ATTR_PACKED {
+      |                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:331:16: note: previous definition is here
+  331 | typedef struct TU_ATTR_PACKED {
+      |                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:412:48: note: expression evaluates to '1 == 7'
+  412 | TU_VERIFY_STATIC( sizeof(tusb_desc_endpoint_t) == 7, "size is not correct");
+      |                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:331:16: note: previous definition is here
+  331 | typedef struct TU_ATTR_PACKED {
+      |                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:331:16: note: previous definition is here
+  331 | typedef struct TU_ATTR_PACKED {
+      |                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:442:56: note: expression evaluates to '1 == 10'
+  442 | TU_VERIFY_STATIC( sizeof(tusb_desc_device_qualifier_t) == 10, "size is not correct");
+      |                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:331:16: note: previous definition is here
+  331 | typedef struct TU_ATTR_PACKED {
+      |                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:459:55: note: expression evaluates to '1 == 8'
+  459 | TU_VERIFY_STATIC( sizeof(tusb_desc_interface_assoc_t) == 8, "size is not correct");
+      |                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_types.h:331:16: note: previous definition is here
+  331 | typedef struct TU_ATTR_PACKED {
+      |                ^
+Suppressed 14 warnings (14 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\class\cdc\cdc_device.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\class\cdc\cdc_device.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\class\cdc\cdc_host.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\class\cdc\cdc_host.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\class\cdc\cdc_rndis_host.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\class\cdc\cdc_rndis_host.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\class\usbtmc\usbtmc_device.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\class\usbtmc\usbtmc_device.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\class\vendor\vendor_device.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\class\vendor\vendor_device.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\class\vendor\vendor_host.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\class\vendor\vendor_host.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\common\tusb_fifo.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\common\tusb_fifo.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\device\usbd.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\device\usbd.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\device\usbd_control.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\device\usbd_control.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\host\hub.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\host\hub.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\host\usbh.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\host\usbh.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\portable\st\stm32_fsdev\dcd_stm32_fsdev.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\portable\st\stm32_fsdev\dcd_stm32_fsdev.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\portable\st\typec\typec_stm32.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\portable\st\typec\typec_stm32.c.
+Found compiler error(s).
+--- File: lib\tinyusb-0.18.0\src\typec\usbc.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\lib\tinyusb-0.18.0\src\typec\usbc.c.
+Found compiler error(s).
+--- File: src\application\main.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\application\main.c.
+Found compiler error(s).
+--- File: src\application\protocol\common.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\application\protocol\common.c.
+Found compiler error(s).
+--- File: src\application\protocol\dmm.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\application\protocol\dmm.c.
+Found compiler error(s).
+--- File: src\application\protocol\dso.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\application\protocol\dso.c.
+Found compiler error(s).
+--- File: src\platform\h563xx\adc_ll.c ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\platform\h563xx\adc_ll.c.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\platform\h563xx\adc_ll.c:1011:9: warning: accessing fields in struct 'Lookup' is inefficient due to poor alignment; currently aligned to 4 bytes, but recommended alignment is 8 bytes [altera-struct-pack-align]
+ 1011 | typedef struct {
+      |         ^
+ 1012 |     uint32_t key;
+ 1013 |     uint32_t value;
+ 1014 | } Lookup;
+      |   __attribute__((aligned(8)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\platform\h563xx\adc_ll.c:1011:9: note: use "__attribute__((aligned(8)))" to align struct 'Lookup' to 8 bytes
+Found compiler error(s).
+--- File: src\platform\h563xx\led_ll.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\platform\h563xx\led_ll.c.
+Found compiler error(s).
+--- File: src\platform\h563xx\platform.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\platform\h563xx\platform.c.
+Found compiler error(s).
+--- File: src\platform\h563xx\system_stm32h5xx.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\platform\h563xx\system_stm32h5xx.c.
+Found compiler error(s).
+--- File: src\platform\h563xx\tim_ll.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\platform\h563xx\tim_ll.c.
+Found compiler error(s).
+--- File: src\platform\h563xx\uart_ll.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\platform\h563xx\uart_ll.c.
+Found compiler error(s).
+--- File: src\platform\h563xx\usb_descriptors.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\platform\h563xx\usb_descriptors.c.
+Found compiler error(s).
+--- File: src\platform\h563xx\usb_ll.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\platform\h563xx\usb_ll.c.
+Found compiler error(s).
+--- File: src\system\led.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\led.c.
+Found compiler error(s).
+--- File: src\system\stubs.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\stubs.c.
+Found compiler error(s).
+--- File: src\system\syscalls.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\syscalls.c.
+Found compiler error(s).
+--- File: src\system\system.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\system.c.
+Found compiler error(s).
+--- File: src\system\bus\uart.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\bus\uart.c.
+Found compiler error(s).
+--- File: src\system\bus\usb.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\bus\usb.c.
+Found compiler error(s).
+--- File: src\system\instrument\dmm.c ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\instrument\dmm.c.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\instrument\dmm.c:29:8: warning: accessing fields in struct 'DMM_Handle' is inefficient due to poor alignment; currently aligned to 4 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align]
+   29 | struct DMM_Handle {
+      |        ^
+   30 |     DMM_Config config;
+   31 |     uint16_t adc_value; // Single value buffer for single sample mode
+   32 |     bool volatile conversion_complete;
+   33 |     bool initialized;
+   34 | };
+      |  
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\instrument\dmm.c:29:8: note: use "__attribute__((aligned(16)))" to align struct 'DMM_Handle' to 16 bytes
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\system\instrument\dso.c ---
+4 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\instrument\dso.c.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\instrument\dso.c:27:8: warning: accessing fields in struct 'DSO_Handle' is inefficient due to padding; only needs 41 bytes but is using 48 bytes [altera-struct-pack-align]
+   27 | struct DSO_Handle {
+      |        ^
+   28 |     DSO_Config config;
+   29 |     bool running;
+   30 | };
+      |  
+      |   __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\instrument\dso.c:27:8: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'DSO_Handle'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\instrument\dso.c:27:8: warning: accessing fields in struct 'DSO_Handle' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 64 bytes [altera-struct-pack-align]
+   27 | struct DSO_Handle {
+      |        ^
+   28 |     DSO_Config config;
+   29 |     bool running;
+   30 | };
+      |  
+      |   __attribute__((aligned(64)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\instrument\dso.c:27:8: note: use "__attribute__((aligned(64)))" to align struct 'DSO_Handle' to 64 bytes
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\system\timer\tim.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\system\timer\tim.c.
+Found compiler error(s).
+--- File: src\util\circular_buffer.c ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\util\circular_buffer.c.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\util\fixed_point.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\util\fixed_point.c.
+Found compiler error(s).
+--- File: src\util\logging.c ---
+5 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\util\logging.c.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\util\logging.c:20:8: warning: accessing fields in struct 'LOG_Handle' is inefficient due to padding; only needs 1049 bytes but is using 1056 bytes [altera-struct-pack-align]
+   20 | struct LOG_Handle {
+      |        ^
+   21 |     CircularBuffer buffer;
+   22 |     uint8_t buffer_data[LOG_BUFFER_SIZE];
+   23 |     bool initialized;
+   24 | };
+      |  
+      |   __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\util\logging.c:20:8: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'LOG_Handle'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\util\logging.c:20:8: warning: accessing fields in struct 'LOG_Handle' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 128 bytes [altera-struct-pack-align]
+   20 | struct LOG_Handle {
+      |        ^
+   21 |     CircularBuffer buffer;
+   22 |     uint8_t buffer_data[LOG_BUFFER_SIZE];
+   23 |     bool initialized;
+   24 | };
+      |  
+      |   __attribute__((aligned(128)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\src\util\logging.c:20:8: note: use "__attribute__((aligned(128)))" to align struct 'LOG_Handle' to 128 bytes
+Suppressed 3 warnings (3 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: tests\test_circular_buffer.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\tests\test_circular_buffer.c.
+Found compiler error(s).
+--- File: tests\test_dmm.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\tests\test_dmm.c.
+Found compiler error(s).
+--- File: tests\test_fixed_point.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\tests\test_fixed_point.c.
+Found compiler error(s).
+--- File: tests\test_logging.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\tests\test_logging.c.
+Found compiler error(s).
+--- File: tests\test_protocol_common.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\tests\test_protocol_common.c.
+Found compiler error(s).
+--- File: tests\test_protocol_dmm.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\tests\test_protocol_dmm.c.
+Found compiler error(s).
+--- File: tests\test_protocol_dso.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\tests\test_protocol_dso.c.
+Found compiler error(s).
+--- File: tests\test_syscalls.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\tests\test_syscalls.c.
+Found compiler error(s).
+--- File: tests\test_uart.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\tests\test_uart.c.
+Found compiler error(s).
+--- File: tests\test_headers\exception_test.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\tests\test_headers\exception_test.c.
+Found compiler error(s).
+--- File: tests\test_headers\reent-stub.c ---
+
+--- File: tests\test_helpers\scpi_test_helpers.c ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\tests\test_helpers\scpi_test_helpers.c.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pslab-mini-firmware\tests\test_helpers\scpi_test_helpers.c:64:9: warning: the result from calling 'memcpy' is not null-terminated [bugprone-not-null-terminated-result]
+   64 |         memcpy(g_scpi_test_injected_data + g_scpi_test_injected_data_len, command, cmd_len);
+      |         ^~~~~~                                                                   ~~~~~~~~~
+      |         strcpy
+Found compiler error(s).

@@ -1,0 +1,56 @@
+Checks: abseil-redundant-strcat-calls,abseil-str-cat-append,altera-struct-pack-align,boost-use-to-string,bugprone-dynamic-static-initializers,bugprone-inaccurate-erase,bugprone-multiple-new-in-one-expression,bugprone-not-null-terminated-result,bugprone-optional-value-conversion,bugprone-sizeof-expression,bugprone-string-constructor,bugprone-suspicious-memset-usage,bugprone-suspicious-realloc-usage,bugprone-unhandled-self-assignment,bugprone-unique-ptr-array-mismatch,bugprone-unused-local-non-trivial-variable,bugprone-unused-return-value,cert-mem57-cpp,cppcoreguidelines-avoid-capturing-lambda-coroutines,cppcoreguidelines-no-malloc,cppcoreguidelines-prefer-member-initializer,cppcoreguidelines-pro-type-member-init,cppcoreguidelines-rvalue-reference-param-not-moved,cppcoreguidelines-slicing,cppcoreguidelines-special-member-functions,fuchsia-statically-constructed-objects,hicpp-ignored-remove-result,llvm-twine-local,misc-non-copyable-objects,misc-throw-by-value-catch-by-reference,modernize-make-shared,modernize-min-max-use-initializer-list,modernize-pass-by-value,modernize-replace-auto-ptr,modernize-shrink-to-fit,modernize-use-emplace,performance-enum-size,performance-for-range-copy,performance-implicit-conversion-in-loop,performance-inefficient-string-concatenation,performance-inefficient-vector-operation,performance-move-constructor-init,performance-no-automatic-move,performance-unnecessary-copy-initialization,performance-unnecessary-value-param
+CheckOptions:
+- key: bugprone-easily-swappable-parameters.ModelImplicitConversions
+  value: false
+- key: readability-function-cognitive-complexity.Threshold
+  value: '20'
+- key: readability-function-size.LineThreshold
+  value: '80'
+- key: readability-identifier-length.MinimumParameterNameLength
+  value: '1'
+- key: readability-identifier-length.IgnoredVariableNames
+  value: ^dt|pu$
+- key: readability-magic-numbers.IgnorePowersOf2IntegerValues
+  value: 'true'
+- key: readability-magic-numbers.IgnoredIntegerValues
+  value: 15;255;4095;65535;
+- key: readability-braces-around-statements.ShortStatementLines
+  value: '1'
+- key: hicpp-braces-around-statements.ShortStatementLines
+  value: '1'
+- key: readability-identifier-naming.EnumCase
+  value: CamelCase
+- key: readability-identifier-naming.FunctionCase
+  value: aNy_CasE
+- key: readability-identifier-naming.VariableCase
+  value: lower_case
+- key: readability-identifier-naming.VariableIgnoredRegexp
+  value: '[A-Z][A-Z0-9]+(bits)?'
+- key: readability-identifier-naming.GlobalVariableCase
+  value: lower_case
+- key: readability-identifier-naming.GlobalVariablePrefix
+  value: g_
+- key: readability-identifier-naming.GlobalVariableIgnoredRegexp
+  value: (g_)[A-Z_]+[a-z0-9_]+
+- key: readability-identifier-naming.StructCase
+  value: CamelCase
+- key: readability-identifier-naming.TypedefCase
+  value: CamelCase
+- key: readability-identifier-naming.TypedefIgnoredRegexp
+  value: '[A-Z_]+_[a-zA-Z0-9]+'
+- key: readability-identifier-naming.EnumIgnoredRegexp
+  value: '[A-Z]+_[a-zA-Z0-9]+'
+- key: readability-identifier-naming.StructIgnoredRegexp
+  value: '[A-Z]+_[a-zA-Z0-9]+'
+- key: readability-identifier-naming.UnionIgnoredRegexp
+  value: '[A-Z]+_[a-zA-Z0-9]+'
+- key: readability-identifier-naming.UnionCase
+  value: CamelCase
+- key: readability-identifier-naming.GlobalConstantCase
+  value: UPPER_CASE
+- key: readability-identifier-naming.GlobalConstantPrefix
+  value: g_
+- key: readability-identifier-naming.MacroDefinitionCase
+  value: UPPER_CASE
+FormatStyle: file
+SystemHeaders: false

@@ -1,0 +1,16 @@
+Checks: abseil-redundant-strcat-calls,abseil-str-cat-append,altera-struct-pack-align,boost-use-to-string,bugprone-dynamic-static-initializers,bugprone-inaccurate-erase,bugprone-multiple-new-in-one-expression,bugprone-not-null-terminated-result,bugprone-optional-value-conversion,bugprone-sizeof-expression,bugprone-string-constructor,bugprone-suspicious-memset-usage,bugprone-suspicious-realloc-usage,bugprone-unhandled-self-assignment,bugprone-unique-ptr-array-mismatch,bugprone-unused-local-non-trivial-variable,bugprone-unused-return-value,cert-mem57-cpp,cppcoreguidelines-avoid-capturing-lambda-coroutines,cppcoreguidelines-no-malloc,cppcoreguidelines-prefer-member-initializer,cppcoreguidelines-pro-type-member-init,cppcoreguidelines-rvalue-reference-param-not-moved,cppcoreguidelines-slicing,cppcoreguidelines-special-member-functions,fuchsia-statically-constructed-objects,hicpp-ignored-remove-result,llvm-twine-local,misc-non-copyable-objects,misc-throw-by-value-catch-by-reference,modernize-make-shared,modernize-min-max-use-initializer-list,modernize-pass-by-value,modernize-replace-auto-ptr,modernize-shrink-to-fit,modernize-use-emplace,performance-enum-size,performance-for-range-copy,performance-implicit-conversion-in-loop,performance-inefficient-string-concatenation,performance-inefficient-vector-operation,performance-move-constructor-init,performance-no-automatic-move,performance-unnecessary-copy-initialization,performance-unnecessary-value-param
+WarningsAsErrors: 'cppcoreguidelines-no-malloc, modernize-deprecated-headers, modernize-loop-convert,
+  modernize-make-shared, modernize-pass-by-value, modernize-make-unique, modernize-raw-string-literal,
+  modernize-redundant-void-arg, modernize-replace-auto-ptr, modernize-replace-random-shuffle,
+  modernize-return-braced-init-list, modernize-shrink-to-fit, modernize-unary-static-assert,
+  modernize-use-bool-literals, modernize-use-default-member-init, modernize-use-emplace,
+  modernize-use-equals-default, modernize-use-equals-delete, modernize-use-noexcept,
+  modernize-use-nullptr, modernize-use-override, modernize-use-transparent-functors,
+  modernize-use-using, performance-faster-string-find, performance-implicit-conversion-in-loop,
+  performance-inefficient-algorithm, performance-inefficient-string-concatenation,
+  performance-trivially-destructible, performance-inefficient-vector-operation, performance-move-const-arg,
+  performance-move-constructor-init, performance-noexcept-move-constructor, performance-no-automatic-move,
+  performance-unnecessary-copy-initialization, performance-type-promotion-in-math-fn
+
+  '
+HeaderFilterRegex: ^src/.*

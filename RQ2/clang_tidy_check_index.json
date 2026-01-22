@@ -1,0 +1,1947 @@
+{
+  "abseil-cleanup-ctad": {
+    "category": "abseil",
+    "link": "abseil/cleanup-ctad",
+    "offers_fix": true
+  },
+  "abseil-duration-addition": {
+    "category": "abseil",
+    "link": "abseil/duration-addition",
+    "offers_fix": true
+  },
+  "abseil-duration-comparison": {
+    "category": "abseil",
+    "link": "abseil/duration-comparison",
+    "offers_fix": true
+  },
+  "abseil-duration-conversion-cast": {
+    "category": "abseil",
+    "link": "abseil/duration-conversion-cast",
+    "offers_fix": true
+  },
+  "abseil-duration-division": {
+    "category": "abseil",
+    "link": "abseil/duration-division",
+    "offers_fix": true
+  },
+  "abseil-duration-factory-float": {
+    "category": "abseil",
+    "link": "abseil/duration-factory-float",
+    "offers_fix": true
+  },
+  "abseil-duration-factory-scale": {
+    "category": "abseil",
+    "link": "abseil/duration-factory-scale",
+    "offers_fix": true
+  },
+  "abseil-duration-subtraction": {
+    "category": "abseil",
+    "link": "abseil/duration-subtraction",
+    "offers_fix": true
+  },
+  "abseil-duration-unnecessary-conversion": {
+    "category": "abseil",
+    "link": "abseil/duration-unnecessary-conversion",
+    "offers_fix": true
+  },
+  "abseil-faster-strsplit-delimiter": {
+    "category": "abseil",
+    "link": "abseil/faster-strsplit-delimiter",
+    "offers_fix": true
+  },
+  "abseil-no-internal-dependencies": {
+    "category": "abseil",
+    "link": "abseil/no-internal-dependencies",
+    "offers_fix": false
+  },
+  "abseil-no-namespace": {
+    "category": "abseil",
+    "link": "abseil/no-namespace",
+    "offers_fix": false
+  },
+  "abseil-redundant-strcat-calls": {
+    "category": "abseil",
+    "link": "abseil/redundant-strcat-calls",
+    "offers_fix": true
+  },
+  "abseil-str-cat-append": {
+    "category": "abseil",
+    "link": "abseil/str-cat-append",
+    "offers_fix": true
+  },
+  "abseil-string-find-startswith": {
+    "category": "abseil",
+    "link": "abseil/string-find-startswith",
+    "offers_fix": true
+  },
+  "abseil-string-find-str-contains": {
+    "category": "abseil",
+    "link": "abseil/string-find-str-contains",
+    "offers_fix": true
+  },
+  "abseil-time-comparison": {
+    "category": "abseil",
+    "link": "abseil/time-comparison",
+    "offers_fix": true
+  },
+  "abseil-time-subtraction": {
+    "category": "abseil",
+    "link": "abseil/time-subtraction",
+    "offers_fix": true
+  },
+  "abseil-upgrade-duration-conversions": {
+    "category": "abseil",
+    "link": "abseil/upgrade-duration-conversions",
+    "offers_fix": true
+  },
+  "altera-id-dependent-backward-branch": {
+    "category": "altera",
+    "link": "altera/id-dependent-backward-branch",
+    "offers_fix": false
+  },
+  "altera-kernel-name-restriction": {
+    "category": "altera",
+    "link": "altera/kernel-name-restriction",
+    "offers_fix": false
+  },
+  "altera-single-work-item-barrier": {
+    "category": "altera",
+    "link": "altera/single-work-item-barrier",
+    "offers_fix": false
+  },
+  "altera-struct-pack-align": {
+    "category": "altera",
+    "link": "altera/struct-pack-align",
+    "offers_fix": true
+  },
+  "altera-unroll-loops": {
+    "category": "altera",
+    "link": "altera/unroll-loops",
+    "offers_fix": false
+  },
+  "android-cloexec-accept": {
+    "category": "android",
+    "link": "android/cloexec-accept",
+    "offers_fix": true
+  },
+  "android-cloexec-accept4": {
+    "category": "android",
+    "link": "android/cloexec-accept4",
+    "offers_fix": true
+  },
+  "android-cloexec-creat": {
+    "category": "android",
+    "link": "android/cloexec-creat",
+    "offers_fix": true
+  },
+  "android-cloexec-dup": {
+    "category": "android",
+    "link": "android/cloexec-dup",
+    "offers_fix": true
+  },
+  "android-cloexec-epoll-create": {
+    "category": "android",
+    "link": "android/cloexec-epoll-create",
+    "offers_fix": true
+  },
+  "android-cloexec-epoll-create1": {
+    "category": "android",
+    "link": "android/cloexec-epoll-create1",
+    "offers_fix": true
+  },
+  "android-cloexec-fopen": {
+    "category": "android",
+    "link": "android/cloexec-fopen",
+    "offers_fix": true
+  },
+  "android-cloexec-inotify-init": {
+    "category": "android",
+    "link": "android/cloexec-inotify-init",
+    "offers_fix": true
+  },
+  "android-cloexec-inotify-init1": {
+    "category": "android",
+    "link": "android/cloexec-inotify-init1",
+    "offers_fix": true
+  },
+  "android-cloexec-memfd-create": {
+    "category": "android",
+    "link": "android/cloexec-memfd-create",
+    "offers_fix": true
+  },
+  "android-cloexec-open": {
+    "category": "android",
+    "link": "android/cloexec-open",
+    "offers_fix": true
+  },
+  "android-cloexec-pipe": {
+    "category": "android",
+    "link": "android/cloexec-pipe",
+    "offers_fix": true
+  },
+  "android-cloexec-pipe2": {
+    "category": "android",
+    "link": "android/cloexec-pipe2",
+    "offers_fix": true
+  },
+  "android-cloexec-socket": {
+    "category": "android",
+    "link": "android/cloexec-socket",
+    "offers_fix": true
+  },
+  "android-comparison-in-temp-failure-retry": {
+    "category": "android",
+    "link": "android/comparison-in-temp-failure-retry",
+    "offers_fix": false
+  },
+  "boost-use-ranges": {
+    "category": "boost",
+    "link": "boost/use-ranges",
+    "offers_fix": true
+  },
+  "boost-use-to-string": {
+    "category": "boost",
+    "link": "boost/use-to-string",
+    "offers_fix": true
+  },
+  "bugprone-argument-comment": {
+    "category": "bugprone",
+    "link": "bugprone/argument-comment",
+    "offers_fix": true
+  },
+  "bugprone-assert-side-effect": {
+    "category": "bugprone",
+    "link": "bugprone/assert-side-effect",
+    "offers_fix": false
+  },
+  "bugprone-assignment-in-if-condition": {
+    "category": "bugprone",
+    "link": "bugprone/assignment-in-if-condition",
+    "offers_fix": false
+  },
+  "bugprone-bad-signal-to-kill-thread": {
+    "category": "bugprone",
+    "link": "bugprone/bad-signal-to-kill-thread",
+    "offers_fix": false
+  },
+  "bugprone-bitwise-pointer-cast": {
+    "category": "bugprone",
+    "link": "bugprone/bitwise-pointer-cast",
+    "offers_fix": false
+  },
+  "bugprone-bool-pointer-implicit-conversion": {
+    "category": "bugprone",
+    "link": "bugprone/bool-pointer-implicit-conversion",
+    "offers_fix": true
+  },
+  "bugprone-branch-clone": {
+    "category": "bugprone",
+    "link": "bugprone/branch-clone",
+    "offers_fix": false
+  },
+  "bugprone-capturing-this-in-member-variable": {
+    "category": "bugprone",
+    "link": "bugprone/capturing-this-in-member-variable",
+    "offers_fix": false
+  },
+  "bugprone-casting-through-void": {
+    "category": "bugprone",
+    "link": "bugprone/casting-through-void",
+    "offers_fix": false
+  },
+  "bugprone-chained-comparison": {
+    "category": "bugprone",
+    "link": "bugprone/chained-comparison",
+    "offers_fix": false
+  },
+  "bugprone-command-processor": {
+    "category": "bugprone",
+    "link": "bugprone/command-processor",
+    "offers_fix": false
+  },
+  "bugprone-compare-pointer-to-member-virtual-function": {
+    "category": "bugprone",
+    "link": "bugprone/compare-pointer-to-member-virtual-function",
+    "offers_fix": false
+  },
+  "bugprone-copy-constructor-init": {
+    "category": "bugprone",
+    "link": "bugprone/copy-constructor-init",
+    "offers_fix": true
+  },
+  "bugprone-copy-constructor-mutates-argument": {
+    "category": "bugprone",
+    "link": "bugprone/copy-constructor-mutates-argument",
+    "offers_fix": false
+  },
+  "bugprone-crtp-constructor-accessibility": {
+    "category": "bugprone",
+    "link": "bugprone/crtp-constructor-accessibility",
+    "offers_fix": true
+  },
+  "bugprone-dangling-handle": {
+    "category": "bugprone",
+    "link": "bugprone/dangling-handle",
+    "offers_fix": false
+  },
+  "bugprone-default-operator-new-on-overaligned-type": {
+    "category": "bugprone",
+    "link": "bugprone/default-operator-new-on-overaligned-type",
+    "offers_fix": false
+  },
+  "bugprone-derived-method-shadowing-base-method": {
+    "category": "bugprone",
+    "link": "bugprone/derived-method-shadowing-base-method",
+    "offers_fix": false
+  },
+  "bugprone-dynamic-static-initializers": {
+    "category": "bugprone",
+    "link": "bugprone/dynamic-static-initializers",
+    "offers_fix": false
+  },
+  "bugprone-easily-swappable-parameters": {
+    "category": "bugprone",
+    "link": "bugprone/easily-swappable-parameters",
+    "offers_fix": false
+  },
+  "bugprone-empty-catch": {
+    "category": "bugprone",
+    "link": "bugprone/empty-catch",
+    "offers_fix": false
+  },
+  "bugprone-exception-escape": {
+    "category": "bugprone",
+    "link": "bugprone/exception-escape",
+    "offers_fix": false
+  },
+  "bugprone-float-loop-counter": {
+    "category": "bugprone",
+    "link": "bugprone/float-loop-counter",
+    "offers_fix": false
+  },
+  "bugprone-fold-init-type": {
+    "category": "bugprone",
+    "link": "bugprone/fold-init-type",
+    "offers_fix": false
+  },
+  "bugprone-forward-declaration-namespace": {
+    "category": "bugprone",
+    "link": "bugprone/forward-declaration-namespace",
+    "offers_fix": false
+  },
+  "bugprone-forwarding-reference-overload": {
+    "category": "bugprone",
+    "link": "bugprone/forwarding-reference-overload",
+    "offers_fix": false
+  },
+  "bugprone-implicit-widening-of-multiplication-result": {
+    "category": "bugprone",
+    "link": "bugprone/implicit-widening-of-multiplication-result",
+    "offers_fix": true
+  },
+  "bugprone-inaccurate-erase": {
+    "category": "bugprone",
+    "link": "bugprone/inaccurate-erase",
+    "offers_fix": true
+  },
+  "bugprone-inc-dec-in-conditions": {
+    "category": "bugprone",
+    "link": "bugprone/inc-dec-in-conditions",
+    "offers_fix": false
+  },
+  "bugprone-incorrect-enable-if": {
+    "category": "bugprone",
+    "link": "bugprone/incorrect-enable-if",
+    "offers_fix": true
+  },
+  "bugprone-incorrect-enable-shared-from-this": {
+    "category": "bugprone",
+    "link": "bugprone/incorrect-enable-shared-from-this",
+    "offers_fix": true
+  },
+  "bugprone-incorrect-roundings": {
+    "category": "bugprone",
+    "link": "bugprone/incorrect-roundings",
+    "offers_fix": false
+  },
+  "bugprone-infinite-loop": {
+    "category": "bugprone",
+    "link": "bugprone/infinite-loop",
+    "offers_fix": false
+  },
+  "bugprone-integer-division": {
+    "category": "bugprone",
+    "link": "bugprone/integer-division",
+    "offers_fix": false
+  },
+  "bugprone-invalid-enum-default-initialization": {
+    "category": "bugprone",
+    "link": "bugprone/invalid-enum-default-initialization",
+    "offers_fix": false
+  },
+  "bugprone-lambda-function-name": {
+    "category": "bugprone",
+    "link": "bugprone/lambda-function-name",
+    "offers_fix": false
+  },
+  "bugprone-macro-parentheses": {
+    "category": "bugprone",
+    "link": "bugprone/macro-parentheses",
+    "offers_fix": true
+  },
+  "bugprone-macro-repeated-side-effects": {
+    "category": "bugprone",
+    "link": "bugprone/macro-repeated-side-effects",
+    "offers_fix": false
+  },
+  "bugprone-misleading-setter-of-reference": {
+    "category": "bugprone",
+    "link": "bugprone/misleading-setter-of-reference",
+    "offers_fix": false
+  },
+  "bugprone-misplaced-operator-in-strlen-in-alloc": {
+    "category": "bugprone",
+    "link": "bugprone/misplaced-operator-in-strlen-in-alloc",
+    "offers_fix": true
+  },
+  "bugprone-misplaced-pointer-arithmetic-in-alloc": {
+    "category": "bugprone",
+    "link": "bugprone/misplaced-pointer-arithmetic-in-alloc",
+    "offers_fix": true
+  },
+  "bugprone-misplaced-widening-cast": {
+    "category": "bugprone",
+    "link": "bugprone/misplaced-widening-cast",
+    "offers_fix": false
+  },
+  "bugprone-move-forwarding-reference": {
+    "category": "bugprone",
+    "link": "bugprone/move-forwarding-reference",
+    "offers_fix": true
+  },
+  "bugprone-multi-level-implicit-pointer-conversion": {
+    "category": "bugprone",
+    "link": "bugprone/multi-level-implicit-pointer-conversion",
+    "offers_fix": false
+  },
+  "bugprone-multiple-new-in-one-expression": {
+    "category": "bugprone",
+    "link": "bugprone/multiple-new-in-one-expression",
+    "offers_fix": false
+  },
+  "bugprone-multiple-statement-macro": {
+    "category": "bugprone",
+    "link": "bugprone/multiple-statement-macro",
+    "offers_fix": false
+  },
+  "bugprone-narrowing-conversions": {
+    "category": "bugprone",
+    "link": "bugprone/narrowing-conversions",
+    "offers_fix": false
+  },
+  "bugprone-no-escape": {
+    "category": "bugprone",
+    "link": "bugprone/no-escape",
+    "offers_fix": false
+  },
+  "bugprone-non-zero-enum-to-bool-conversion": {
+    "category": "bugprone",
+    "link": "bugprone/non-zero-enum-to-bool-conversion",
+    "offers_fix": false
+  },
+  "bugprone-nondeterministic-pointer-iteration-order": {
+    "category": "bugprone",
+    "link": "bugprone/nondeterministic-pointer-iteration-order",
+    "offers_fix": false
+  },
+  "bugprone-not-null-terminated-result": {
+    "category": "bugprone",
+    "link": "bugprone/not-null-terminated-result",
+    "offers_fix": true
+  },
+  "bugprone-optional-value-conversion": {
+    "category": "bugprone",
+    "link": "bugprone/optional-value-conversion",
+    "offers_fix": true
+  },
+  "bugprone-parent-virtual-call": {
+    "category": "bugprone",
+    "link": "bugprone/parent-virtual-call",
+    "offers_fix": true
+  },
+  "bugprone-pointer-arithmetic-on-polymorphic-object": {
+    "category": "bugprone",
+    "link": "bugprone/pointer-arithmetic-on-polymorphic-object",
+    "offers_fix": false
+  },
+  "bugprone-posix-return": {
+    "category": "bugprone",
+    "link": "bugprone/posix-return",
+    "offers_fix": true
+  },
+  "bugprone-raw-memory-call-on-non-trivial-type": {
+    "category": "bugprone",
+    "link": "bugprone/raw-memory-call-on-non-trivial-type",
+    "offers_fix": false
+  },
+  "bugprone-redundant-branch-condition": {
+    "category": "bugprone",
+    "link": "bugprone/redundant-branch-condition",
+    "offers_fix": true
+  },
+  "bugprone-reserved-identifier": {
+    "category": "bugprone",
+    "link": "bugprone/reserved-identifier",
+    "offers_fix": true
+  },
+  "bugprone-return-const-ref-from-parameter": {
+    "category": "bugprone",
+    "link": "bugprone/return-const-ref-from-parameter",
+    "offers_fix": false
+  },
+  "bugprone-shared-ptr-array-mismatch": {
+    "category": "bugprone",
+    "link": "bugprone/shared-ptr-array-mismatch",
+    "offers_fix": true
+  },
+  "bugprone-signal-handler": {
+    "category": "bugprone",
+    "link": "bugprone/signal-handler",
+    "offers_fix": false
+  },
+  "bugprone-signed-char-misuse": {
+    "category": "bugprone",
+    "link": "bugprone/signed-char-misuse",
+    "offers_fix": false
+  },
+  "bugprone-sizeof-container": {
+    "category": "bugprone",
+    "link": "bugprone/sizeof-container",
+    "offers_fix": false
+  },
+  "bugprone-sizeof-expression": {
+    "category": "bugprone",
+    "link": "bugprone/sizeof-expression",
+    "offers_fix": false
+  },
+  "bugprone-spuriously-wake-up-functions": {
+    "category": "bugprone",
+    "link": "bugprone/spuriously-wake-up-functions",
+    "offers_fix": false
+  },
+  "bugprone-standalone-empty": {
+    "category": "bugprone",
+    "link": "bugprone/standalone-empty",
+    "offers_fix": true
+  },
+  "bugprone-std-namespace-modification": {
+    "category": "bugprone",
+    "link": "bugprone/std-namespace-modification",
+    "offers_fix": false
+  },
+  "bugprone-string-constructor": {
+    "category": "bugprone",
+    "link": "bugprone/string-constructor",
+    "offers_fix": true
+  },
+  "bugprone-string-integer-assignment": {
+    "category": "bugprone",
+    "link": "bugprone/string-integer-assignment",
+    "offers_fix": true
+  },
+  "bugprone-string-literal-with-embedded-nul": {
+    "category": "bugprone",
+    "link": "bugprone/string-literal-with-embedded-nul",
+    "offers_fix": false
+  },
+  "bugprone-stringview-nullptr": {
+    "category": "bugprone",
+    "link": "bugprone/stringview-nullptr",
+    "offers_fix": true
+  },
+  "bugprone-suspicious-enum-usage": {
+    "category": "bugprone",
+    "link": "bugprone/suspicious-enum-usage",
+    "offers_fix": false
+  },
+  "bugprone-suspicious-include": {
+    "category": "bugprone",
+    "link": "bugprone/suspicious-include",
+    "offers_fix": false
+  },
+  "bugprone-suspicious-memory-comparison": {
+    "category": "bugprone",
+    "link": "bugprone/suspicious-memory-comparison",
+    "offers_fix": false
+  },
+  "bugprone-suspicious-memset-usage": {
+    "category": "bugprone",
+    "link": "bugprone/suspicious-memset-usage",
+    "offers_fix": true
+  },
+  "bugprone-suspicious-missing-comma": {
+    "category": "bugprone",
+    "link": "bugprone/suspicious-missing-comma",
+    "offers_fix": false
+  },
+  "bugprone-suspicious-realloc-usage": {
+    "category": "bugprone",
+    "link": "bugprone/suspicious-realloc-usage",
+    "offers_fix": false
+  },
+  "bugprone-suspicious-semicolon": {
+    "category": "bugprone",
+    "link": "bugprone/suspicious-semicolon",
+    "offers_fix": true
+  },
+  "bugprone-suspicious-string-compare": {
+    "category": "bugprone",
+    "link": "bugprone/suspicious-string-compare",
+    "offers_fix": true
+  },
+  "bugprone-suspicious-stringview-data-usage": {
+    "category": "bugprone",
+    "link": "bugprone/suspicious-stringview-data-usage",
+    "offers_fix": false
+  },
+  "bugprone-swapped-arguments": {
+    "category": "bugprone",
+    "link": "bugprone/swapped-arguments",
+    "offers_fix": true
+  },
+  "bugprone-switch-missing-default-case": {
+    "category": "bugprone",
+    "link": "bugprone/switch-missing-default-case",
+    "offers_fix": false
+  },
+  "bugprone-tagged-union-member-count": {
+    "category": "bugprone",
+    "link": "bugprone/tagged-union-member-count",
+    "offers_fix": false
+  },
+  "bugprone-terminating-continue": {
+    "category": "bugprone",
+    "link": "bugprone/terminating-continue",
+    "offers_fix": true
+  },
+  "bugprone-throw-keyword-missing": {
+    "category": "bugprone",
+    "link": "bugprone/throw-keyword-missing",
+    "offers_fix": false
+  },
+  "bugprone-throwing-static-initialization": {
+    "category": "bugprone",
+    "link": "bugprone/throwing-static-initialization",
+    "offers_fix": false
+  },
+  "bugprone-too-small-loop-variable": {
+    "category": "bugprone",
+    "link": "bugprone/too-small-loop-variable",
+    "offers_fix": false
+  },
+  "bugprone-unchecked-optional-access": {
+    "category": "bugprone",
+    "link": "bugprone/unchecked-optional-access",
+    "offers_fix": false
+  },
+  "bugprone-unchecked-string-to-number-conversion": {
+    "category": "bugprone",
+    "link": "bugprone/unchecked-string-to-number-conversion",
+    "offers_fix": false
+  },
+  "bugprone-undefined-memory-manipulation": {
+    "category": "bugprone",
+    "link": "bugprone/undefined-memory-manipulation",
+    "offers_fix": false
+  },
+  "bugprone-undelegated-constructor": {
+    "category": "bugprone",
+    "link": "bugprone/undelegated-constructor",
+    "offers_fix": false
+  },
+  "bugprone-unhandled-exception-at-new": {
+    "category": "bugprone",
+    "link": "bugprone/unhandled-exception-at-new",
+    "offers_fix": false
+  },
+  "bugprone-unhandled-self-assignment": {
+    "category": "bugprone",
+    "link": "bugprone/unhandled-self-assignment",
+    "offers_fix": false
+  },
+  "bugprone-unintended-char-ostream-output": {
+    "category": "bugprone",
+    "link": "bugprone/unintended-char-ostream-output",
+    "offers_fix": true
+  },
+  "bugprone-unique-ptr-array-mismatch": {
+    "category": "bugprone",
+    "link": "bugprone/unique-ptr-array-mismatch",
+    "offers_fix": true
+  },
+  "bugprone-unsafe-functions": {
+    "category": "bugprone",
+    "link": "bugprone/unsafe-functions",
+    "offers_fix": false
+  },
+  "bugprone-unused-local-non-trivial-variable": {
+    "category": "bugprone",
+    "link": "bugprone/unused-local-non-trivial-variable",
+    "offers_fix": false
+  },
+  "bugprone-unused-raii": {
+    "category": "bugprone",
+    "link": "bugprone/unused-raii",
+    "offers_fix": true
+  },
+  "bugprone-unused-return-value": {
+    "category": "bugprone",
+    "link": "bugprone/unused-return-value",
+    "offers_fix": false
+  },
+  "bugprone-use-after-move": {
+    "category": "bugprone",
+    "link": "bugprone/use-after-move",
+    "offers_fix": false
+  },
+  "bugprone-virtual-near-miss": {
+    "category": "bugprone",
+    "link": "bugprone/virtual-near-miss",
+    "offers_fix": true
+  },
+  "cert-err33-c": {
+    "category": "cert",
+    "link": "cert/err33-c",
+    "offers_fix": false
+  },
+  "cert-err60-cpp": {
+    "category": "cert",
+    "link": "cert/err60-cpp",
+    "offers_fix": false
+  },
+  "cert-msc50-cpp": {
+    "category": "cert",
+    "link": "cert/msc50-cpp",
+    "offers_fix": false
+  },
+  "cert-msc51-cpp": {
+    "category": "cert",
+    "link": "cert/msc51-cpp",
+    "offers_fix": false
+  },
+  "cert-oop58-cpp": {
+    "category": "cert",
+    "link": "cert/oop58-cpp",
+    "offers_fix": false
+  },
+  "concurrency-mt-unsafe": {
+    "category": "concurrency",
+    "link": "concurrency/mt-unsafe",
+    "offers_fix": false
+  },
+  "concurrency-thread-canceltype-asynchronous": {
+    "category": "concurrency",
+    "link": "concurrency/thread-canceltype-asynchronous",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-avoid-capturing-lambda-coroutines": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/avoid-capturing-lambda-coroutines",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-avoid-const-or-ref-data-members": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/avoid-const-or-ref-data-members",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-avoid-do-while": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/avoid-do-while",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-avoid-goto": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/avoid-goto",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-avoid-non-const-global-variables": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/avoid-non-const-global-variables",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-avoid-reference-coroutine-parameters": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/avoid-reference-coroutine-parameters",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-init-variables": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/init-variables",
+    "offers_fix": true
+  },
+  "cppcoreguidelines-interfaces-global-init": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/interfaces-global-init",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-macro-usage": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/macro-usage",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-misleading-capture-default-by-value": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/misleading-capture-default-by-value",
+    "offers_fix": true
+  },
+  "cppcoreguidelines-missing-std-forward": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/missing-std-forward",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-no-malloc": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/no-malloc",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-no-suspend-with-lock": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/no-suspend-with-lock",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-owning-memory": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/owning-memory",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-prefer-member-initializer": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/prefer-member-initializer",
+    "offers_fix": true
+  },
+  "cppcoreguidelines-pro-bounds-array-to-pointer-decay": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/pro-bounds-array-to-pointer-decay",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-pro-bounds-avoid-unchecked-container-access": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/pro-bounds-avoid-unchecked-container-access",
+    "offers_fix": true
+  },
+  "cppcoreguidelines-pro-bounds-constant-array-index": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/pro-bounds-constant-array-index",
+    "offers_fix": true
+  },
+  "cppcoreguidelines-pro-bounds-pointer-arithmetic": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/pro-bounds-pointer-arithmetic",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-pro-type-const-cast": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/pro-type-const-cast",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-pro-type-cstyle-cast": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/pro-type-cstyle-cast",
+    "offers_fix": true
+  },
+  "cppcoreguidelines-pro-type-member-init": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/pro-type-member-init",
+    "offers_fix": true
+  },
+  "cppcoreguidelines-pro-type-reinterpret-cast": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/pro-type-reinterpret-cast",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-pro-type-static-cast-downcast": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/pro-type-static-cast-downcast",
+    "offers_fix": true
+  },
+  "cppcoreguidelines-pro-type-union-access": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/pro-type-union-access",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-pro-type-vararg": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/pro-type-vararg",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-rvalue-reference-param-not-moved": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/rvalue-reference-param-not-moved",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-slicing": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/slicing",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-special-member-functions": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/special-member-functions",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-use-enum-class": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/use-enum-class",
+    "offers_fix": false
+  },
+  "cppcoreguidelines-virtual-class-destructor": {
+    "category": "cppcoreguidelines",
+    "link": "cppcoreguidelines/virtual-class-destructor",
+    "offers_fix": true
+  },
+  "darwin-avoid-spinlock": {
+    "category": "darwin",
+    "link": "darwin/avoid-spinlock",
+    "offers_fix": false
+  },
+  "darwin-dispatch-once-nonstatic": {
+    "category": "darwin",
+    "link": "darwin/dispatch-once-nonstatic",
+    "offers_fix": true
+  },
+  "fuchsia-default-arguments-calls": {
+    "category": "fuchsia",
+    "link": "fuchsia/default-arguments-calls",
+    "offers_fix": false
+  },
+  "fuchsia-default-arguments-declarations": {
+    "category": "fuchsia",
+    "link": "fuchsia/default-arguments-declarations",
+    "offers_fix": true
+  },
+  "fuchsia-multiple-inheritance": {
+    "category": "fuchsia",
+    "link": "fuchsia/multiple-inheritance",
+    "offers_fix": false
+  },
+  "fuchsia-overloaded-operator": {
+    "category": "fuchsia",
+    "link": "fuchsia/overloaded-operator",
+    "offers_fix": false
+  },
+  "fuchsia-statically-constructed-objects": {
+    "category": "fuchsia",
+    "link": "fuchsia/statically-constructed-objects",
+    "offers_fix": false
+  },
+  "fuchsia-temporary-objects": {
+    "category": "fuchsia",
+    "link": "fuchsia/temporary-objects",
+    "offers_fix": false
+  },
+  "fuchsia-trailing-return": {
+    "category": "fuchsia",
+    "link": "fuchsia/trailing-return",
+    "offers_fix": false
+  },
+  "fuchsia-virtual-inheritance": {
+    "category": "fuchsia",
+    "link": "fuchsia/virtual-inheritance",
+    "offers_fix": false
+  },
+  "google-build-explicit-make-pair": {
+    "category": "google",
+    "link": "google/build-explicit-make-pair",
+    "offers_fix": false
+  },
+  "google-build-namespaces": {
+    "category": "google",
+    "link": "google/build-namespaces",
+    "offers_fix": false
+  },
+  "google-build-using-namespace": {
+    "category": "google",
+    "link": "google/build-using-namespace",
+    "offers_fix": false
+  },
+  "google-default-arguments": {
+    "category": "google",
+    "link": "google/default-arguments",
+    "offers_fix": false
+  },
+  "google-explicit-constructor": {
+    "category": "google",
+    "link": "google/explicit-constructor",
+    "offers_fix": true
+  },
+  "google-global-names-in-headers": {
+    "category": "google",
+    "link": "google/global-names-in-headers",
+    "offers_fix": false
+  },
+  "google-objc-avoid-nsobject-new": {
+    "category": "google",
+    "link": "google/objc-avoid-nsobject-new",
+    "offers_fix": false
+  },
+  "google-objc-avoid-throwing-exception": {
+    "category": "google",
+    "link": "google/objc-avoid-throwing-exception",
+    "offers_fix": false
+  },
+  "google-objc-function-naming": {
+    "category": "google",
+    "link": "google/objc-function-naming",
+    "offers_fix": false
+  },
+  "google-objc-global-variable-declaration": {
+    "category": "google",
+    "link": "google/objc-global-variable-declaration",
+    "offers_fix": false
+  },
+  "google-readability-avoid-underscore-in-googletest-name": {
+    "category": "google",
+    "link": "google/readability-avoid-underscore-in-googletest-name",
+    "offers_fix": false
+  },
+  "google-readability-casting": {
+    "category": "google",
+    "link": "google/readability-casting",
+    "offers_fix": false
+  },
+  "google-readability-todo": {
+    "category": "google",
+    "link": "google/readability-todo",
+    "offers_fix": false
+  },
+  "google-runtime-float": {
+    "category": "google",
+    "link": "google/runtime-float",
+    "offers_fix": false
+  },
+  "google-runtime-int": {
+    "category": "google",
+    "link": "google/runtime-int",
+    "offers_fix": false
+  },
+  "google-runtime-operator": {
+    "category": "google",
+    "link": "google/runtime-operator",
+    "offers_fix": false
+  },
+  "google-upgrade-googletest-case": {
+    "category": "google",
+    "link": "google/upgrade-googletest-case",
+    "offers_fix": true
+  },
+  "hicpp-exception-baseclass": {
+    "category": "hicpp",
+    "link": "hicpp/exception-baseclass",
+    "offers_fix": false
+  },
+  "hicpp-ignored-remove-result": {
+    "category": "hicpp",
+    "link": "hicpp/ignored-remove-result",
+    "offers_fix": false
+  },
+  "hicpp-multiway-paths-covered": {
+    "category": "hicpp",
+    "link": "hicpp/multiway-paths-covered",
+    "offers_fix": false
+  },
+  "hicpp-no-assembler": {
+    "category": "hicpp",
+    "link": "hicpp/no-assembler",
+    "offers_fix": false
+  },
+  "hicpp-signed-bitwise": {
+    "category": "hicpp",
+    "link": "hicpp/signed-bitwise",
+    "offers_fix": false
+  },
+  "linuxkernel-must-check-errs": {
+    "category": "linuxkernel",
+    "link": "linuxkernel/must-check-errs",
+    "offers_fix": false
+  },
+  "llvm-header-guard": {
+    "category": "llvm",
+    "link": "llvm/header-guard",
+    "offers_fix": false
+  },
+  "llvm-include-order": {
+    "category": "llvm",
+    "link": "llvm/include-order",
+    "offers_fix": true
+  },
+  "llvm-namespace-comment": {
+    "category": "llvm",
+    "link": "llvm/namespace-comment",
+    "offers_fix": false
+  },
+  "llvm-prefer-isa-or-dyn-cast-in-conditionals": {
+    "category": "llvm",
+    "link": "llvm/prefer-isa-or-dyn-cast-in-conditionals",
+    "offers_fix": true
+  },
+  "llvm-prefer-register-over-unsigned": {
+    "category": "llvm",
+    "link": "llvm/prefer-register-over-unsigned",
+    "offers_fix": true
+  },
+  "llvm-prefer-static-over-anonymous-namespace": {
+    "category": "llvm",
+    "link": "llvm/prefer-static-over-anonymous-namespace",
+    "offers_fix": false
+  },
+  "llvm-twine-local": {
+    "category": "llvm",
+    "link": "llvm/twine-local",
+    "offers_fix": true
+  },
+  "llvm-use-new-mlir-op-builder": {
+    "category": "llvm",
+    "link": "llvm/use-new-mlir-op-builder",
+    "offers_fix": true
+  },
+  "llvm-use-ranges": {
+    "category": "llvm",
+    "link": "llvm/use-ranges",
+    "offers_fix": true
+  },
+  "llvmlibc-callee-namespace": {
+    "category": "llvmlibc",
+    "link": "llvmlibc/callee-namespace",
+    "offers_fix": false
+  },
+  "llvmlibc-implementation-in-namespace": {
+    "category": "llvmlibc",
+    "link": "llvmlibc/implementation-in-namespace",
+    "offers_fix": false
+  },
+  "llvmlibc-inline-function-decl": {
+    "category": "llvmlibc",
+    "link": "llvmlibc/inline-function-decl",
+    "offers_fix": true
+  },
+  "llvmlibc-restrict-system-libc-headers": {
+    "category": "llvmlibc",
+    "link": "llvmlibc/restrict-system-libc-headers",
+    "offers_fix": true
+  },
+  "misc-confusable-identifiers": {
+    "category": "misc",
+    "link": "misc/confusable-identifiers",
+    "offers_fix": false
+  },
+  "misc-const-correctness": {
+    "category": "misc",
+    "link": "misc/const-correctness",
+    "offers_fix": true
+  },
+  "misc-coroutine-hostile-raii": {
+    "category": "misc",
+    "link": "misc/coroutine-hostile-raii",
+    "offers_fix": false
+  },
+  "misc-definitions-in-headers": {
+    "category": "misc",
+    "link": "misc/definitions-in-headers",
+    "offers_fix": true
+  },
+  "misc-header-include-cycle": {
+    "category": "misc",
+    "link": "misc/header-include-cycle",
+    "offers_fix": false
+  },
+  "misc-include-cleaner": {
+    "category": "misc",
+    "link": "misc/include-cleaner",
+    "offers_fix": true
+  },
+  "misc-misleading-bidirectional": {
+    "category": "misc",
+    "link": "misc/misleading-bidirectional",
+    "offers_fix": false
+  },
+  "misc-misleading-identifier": {
+    "category": "misc",
+    "link": "misc/misleading-identifier",
+    "offers_fix": false
+  },
+  "misc-misplaced-const": {
+    "category": "misc",
+    "link": "misc/misplaced-const",
+    "offers_fix": false
+  },
+  "misc-new-delete-overloads": {
+    "category": "misc",
+    "link": "misc/new-delete-overloads",
+    "offers_fix": false
+  },
+  "misc-no-recursion": {
+    "category": "misc",
+    "link": "misc/no-recursion",
+    "offers_fix": false
+  },
+  "misc-non-copyable-objects": {
+    "category": "misc",
+    "link": "misc/non-copyable-objects",
+    "offers_fix": false
+  },
+  "misc-non-private-member-variables-in-classes": {
+    "category": "misc",
+    "link": "misc/non-private-member-variables-in-classes",
+    "offers_fix": false
+  },
+  "misc-override-with-different-visibility": {
+    "category": "misc",
+    "link": "misc/override-with-different-visibility",
+    "offers_fix": false
+  },
+  "misc-redundant-expression": {
+    "category": "misc",
+    "link": "misc/redundant-expression",
+    "offers_fix": true
+  },
+  "misc-static-assert": {
+    "category": "misc",
+    "link": "misc/static-assert",
+    "offers_fix": true
+  },
+  "misc-throw-by-value-catch-by-reference": {
+    "category": "misc",
+    "link": "misc/throw-by-value-catch-by-reference",
+    "offers_fix": false
+  },
+  "misc-unconventional-assign-operator": {
+    "category": "misc",
+    "link": "misc/unconventional-assign-operator",
+    "offers_fix": false
+  },
+  "misc-uniqueptr-reset-release": {
+    "category": "misc",
+    "link": "misc/uniqueptr-reset-release",
+    "offers_fix": true
+  },
+  "misc-unused-alias-decls": {
+    "category": "misc",
+    "link": "misc/unused-alias-decls",
+    "offers_fix": true
+  },
+  "misc-unused-parameters": {
+    "category": "misc",
+    "link": "misc/unused-parameters",
+    "offers_fix": true
+  },
+  "misc-unused-using-decls": {
+    "category": "misc",
+    "link": "misc/unused-using-decls",
+    "offers_fix": true
+  },
+  "misc-use-anonymous-namespace": {
+    "category": "misc",
+    "link": "misc/use-anonymous-namespace",
+    "offers_fix": false
+  },
+  "misc-use-internal-linkage": {
+    "category": "misc",
+    "link": "misc/use-internal-linkage",
+    "offers_fix": true
+  },
+  "modernize-avoid-bind": {
+    "category": "modernize",
+    "link": "modernize/avoid-bind",
+    "offers_fix": true
+  },
+  "modernize-avoid-c-arrays": {
+    "category": "modernize",
+    "link": "modernize/avoid-c-arrays",
+    "offers_fix": false
+  },
+  "modernize-avoid-setjmp-longjmp": {
+    "category": "modernize",
+    "link": "modernize/avoid-setjmp-longjmp",
+    "offers_fix": false
+  },
+  "modernize-avoid-variadic-functions": {
+    "category": "modernize",
+    "link": "modernize/avoid-variadic-functions",
+    "offers_fix": false
+  },
+  "modernize-concat-nested-namespaces": {
+    "category": "modernize",
+    "link": "modernize/concat-nested-namespaces",
+    "offers_fix": true
+  },
+  "modernize-deprecated-headers": {
+    "category": "modernize",
+    "link": "modernize/deprecated-headers",
+    "offers_fix": true
+  },
+  "modernize-deprecated-ios-base-aliases": {
+    "category": "modernize",
+    "link": "modernize/deprecated-ios-base-aliases",
+    "offers_fix": true
+  },
+  "modernize-loop-convert": {
+    "category": "modernize",
+    "link": "modernize/loop-convert",
+    "offers_fix": true
+  },
+  "modernize-macro-to-enum": {
+    "category": "modernize",
+    "link": "modernize/macro-to-enum",
+    "offers_fix": true
+  },
+  "modernize-make-shared": {
+    "category": "modernize",
+    "link": "modernize/make-shared",
+    "offers_fix": true
+  },
+  "modernize-make-unique": {
+    "category": "modernize",
+    "link": "modernize/make-unique",
+    "offers_fix": true
+  },
+  "modernize-min-max-use-initializer-list": {
+    "category": "modernize",
+    "link": "modernize/min-max-use-initializer-list",
+    "offers_fix": true
+  },
+  "modernize-pass-by-value": {
+    "category": "modernize",
+    "link": "modernize/pass-by-value",
+    "offers_fix": true
+  },
+  "modernize-raw-string-literal": {
+    "category": "modernize",
+    "link": "modernize/raw-string-literal",
+    "offers_fix": true
+  },
+  "modernize-redundant-void-arg": {
+    "category": "modernize",
+    "link": "modernize/redundant-void-arg",
+    "offers_fix": true
+  },
+  "modernize-replace-auto-ptr": {
+    "category": "modernize",
+    "link": "modernize/replace-auto-ptr",
+    "offers_fix": true
+  },
+  "modernize-replace-disallow-copy-and-assign-macro": {
+    "category": "modernize",
+    "link": "modernize/replace-disallow-copy-and-assign-macro",
+    "offers_fix": true
+  },
+  "modernize-replace-random-shuffle": {
+    "category": "modernize",
+    "link": "modernize/replace-random-shuffle",
+    "offers_fix": true
+  },
+  "modernize-return-braced-init-list": {
+    "category": "modernize",
+    "link": "modernize/return-braced-init-list",
+    "offers_fix": true
+  },
+  "modernize-shrink-to-fit": {
+    "category": "modernize",
+    "link": "modernize/shrink-to-fit",
+    "offers_fix": true
+  },
+  "modernize-type-traits": {
+    "category": "modernize",
+    "link": "modernize/type-traits",
+    "offers_fix": true
+  },
+  "modernize-unary-static-assert": {
+    "category": "modernize",
+    "link": "modernize/unary-static-assert",
+    "offers_fix": true
+  },
+  "modernize-use-auto": {
+    "category": "modernize",
+    "link": "modernize/use-auto",
+    "offers_fix": true
+  },
+  "modernize-use-bool-literals": {
+    "category": "modernize",
+    "link": "modernize/use-bool-literals",
+    "offers_fix": true
+  },
+  "modernize-use-constraints": {
+    "category": "modernize",
+    "link": "modernize/use-constraints",
+    "offers_fix": true
+  },
+  "modernize-use-default-member-init": {
+    "category": "modernize",
+    "link": "modernize/use-default-member-init",
+    "offers_fix": true
+  },
+  "modernize-use-designated-initializers": {
+    "category": "modernize",
+    "link": "modernize/use-designated-initializers",
+    "offers_fix": true
+  },
+  "modernize-use-emplace": {
+    "category": "modernize",
+    "link": "modernize/use-emplace",
+    "offers_fix": true
+  },
+  "modernize-use-equals-default": {
+    "category": "modernize",
+    "link": "modernize/use-equals-default",
+    "offers_fix": true
+  },
+  "modernize-use-equals-delete": {
+    "category": "modernize",
+    "link": "modernize/use-equals-delete",
+    "offers_fix": true
+  },
+  "modernize-use-integer-sign-comparison": {
+    "category": "modernize",
+    "link": "modernize/use-integer-sign-comparison",
+    "offers_fix": true
+  },
+  "modernize-use-nodiscard": {
+    "category": "modernize",
+    "link": "modernize/use-nodiscard",
+    "offers_fix": true
+  },
+  "modernize-use-noexcept": {
+    "category": "modernize",
+    "link": "modernize/use-noexcept",
+    "offers_fix": true
+  },
+  "modernize-use-nullptr": {
+    "category": "modernize",
+    "link": "modernize/use-nullptr",
+    "offers_fix": true
+  },
+  "modernize-use-override": {
+    "category": "modernize",
+    "link": "modernize/use-override",
+    "offers_fix": true
+  },
+  "modernize-use-ranges": {
+    "category": "modernize",
+    "link": "modernize/use-ranges",
+    "offers_fix": true
+  },
+  "modernize-use-scoped-lock": {
+    "category": "modernize",
+    "link": "modernize/use-scoped-lock",
+    "offers_fix": true
+  },
+  "modernize-use-starts-ends-with": {
+    "category": "modernize",
+    "link": "modernize/use-starts-ends-with",
+    "offers_fix": true
+  },
+  "modernize-use-std-format": {
+    "category": "modernize",
+    "link": "modernize/use-std-format",
+    "offers_fix": true
+  },
+  "modernize-use-std-numbers": {
+    "category": "modernize",
+    "link": "modernize/use-std-numbers",
+    "offers_fix": true
+  },
+  "modernize-use-std-print": {
+    "category": "modernize",
+    "link": "modernize/use-std-print",
+    "offers_fix": true
+  },
+  "modernize-use-trailing-return-type": {
+    "category": "modernize",
+    "link": "modernize/use-trailing-return-type",
+    "offers_fix": true
+  },
+  "modernize-use-transparent-functors": {
+    "category": "modernize",
+    "link": "modernize/use-transparent-functors",
+    "offers_fix": true
+  },
+  "modernize-use-uncaught-exceptions": {
+    "category": "modernize",
+    "link": "modernize/use-uncaught-exceptions",
+    "offers_fix": true
+  },
+  "modernize-use-using": {
+    "category": "modernize",
+    "link": "modernize/use-using",
+    "offers_fix": true
+  },
+  "mpi-buffer-deref": {
+    "category": "mpi",
+    "link": "mpi/buffer-deref",
+    "offers_fix": true
+  },
+  "mpi-type-mismatch": {
+    "category": "mpi",
+    "link": "mpi/type-mismatch",
+    "offers_fix": true
+  },
+  "objc-assert-equals": {
+    "category": "objc",
+    "link": "objc/assert-equals",
+    "offers_fix": true
+  },
+  "objc-avoid-nserror-init": {
+    "category": "objc",
+    "link": "objc/avoid-nserror-init",
+    "offers_fix": false
+  },
+  "objc-dealloc-in-category": {
+    "category": "objc",
+    "link": "objc/dealloc-in-category",
+    "offers_fix": false
+  },
+  "objc-forbidden-subclassing": {
+    "category": "objc",
+    "link": "objc/forbidden-subclassing",
+    "offers_fix": false
+  },
+  "objc-missing-hash": {
+    "category": "objc",
+    "link": "objc/missing-hash",
+    "offers_fix": false
+  },
+  "objc-nsdate-formatter": {
+    "category": "objc",
+    "link": "objc/nsdate-formatter",
+    "offers_fix": false
+  },
+  "objc-nsinvocation-argument-lifetime": {
+    "category": "objc",
+    "link": "objc/nsinvocation-argument-lifetime",
+    "offers_fix": true
+  },
+  "objc-property-declaration": {
+    "category": "objc",
+    "link": "objc/property-declaration",
+    "offers_fix": true
+  },
+  "objc-super-self": {
+    "category": "objc",
+    "link": "objc/super-self",
+    "offers_fix": true
+  },
+  "openmp-exception-escape": {
+    "category": "openmp",
+    "link": "openmp/exception-escape",
+    "offers_fix": false
+  },
+  "openmp-use-default-none": {
+    "category": "openmp",
+    "link": "openmp/use-default-none",
+    "offers_fix": false
+  },
+  "performance-avoid-endl": {
+    "category": "performance",
+    "link": "performance/avoid-endl",
+    "offers_fix": true
+  },
+  "performance-enum-size": {
+    "category": "performance",
+    "link": "performance/enum-size",
+    "offers_fix": false
+  },
+  "performance-faster-string-find": {
+    "category": "performance",
+    "link": "performance/faster-string-find",
+    "offers_fix": true
+  },
+  "performance-for-range-copy": {
+    "category": "performance",
+    "link": "performance/for-range-copy",
+    "offers_fix": true
+  },
+  "performance-implicit-conversion-in-loop": {
+    "category": "performance",
+    "link": "performance/implicit-conversion-in-loop",
+    "offers_fix": false
+  },
+  "performance-inefficient-algorithm": {
+    "category": "performance",
+    "link": "performance/inefficient-algorithm",
+    "offers_fix": true
+  },
+  "performance-inefficient-string-concatenation": {
+    "category": "performance",
+    "link": "performance/inefficient-string-concatenation",
+    "offers_fix": false
+  },
+  "performance-inefficient-vector-operation": {
+    "category": "performance",
+    "link": "performance/inefficient-vector-operation",
+    "offers_fix": true
+  },
+  "performance-move-const-arg": {
+    "category": "performance",
+    "link": "performance/move-const-arg",
+    "offers_fix": true
+  },
+  "performance-move-constructor-init": {
+    "category": "performance",
+    "link": "performance/move-constructor-init",
+    "offers_fix": false
+  },
+  "performance-no-automatic-move": {
+    "category": "performance",
+    "link": "performance/no-automatic-move",
+    "offers_fix": false
+  },
+  "performance-no-int-to-ptr": {
+    "category": "performance",
+    "link": "performance/no-int-to-ptr",
+    "offers_fix": false
+  },
+  "performance-noexcept-destructor": {
+    "category": "performance",
+    "link": "performance/noexcept-destructor",
+    "offers_fix": true
+  },
+  "performance-noexcept-move-constructor": {
+    "category": "performance",
+    "link": "performance/noexcept-move-constructor",
+    "offers_fix": true
+  },
+  "performance-noexcept-swap": {
+    "category": "performance",
+    "link": "performance/noexcept-swap",
+    "offers_fix": true
+  },
+  "performance-trivially-destructible": {
+    "category": "performance",
+    "link": "performance/trivially-destructible",
+    "offers_fix": true
+  },
+  "performance-type-promotion-in-math-fn": {
+    "category": "performance",
+    "link": "performance/type-promotion-in-math-fn",
+    "offers_fix": true
+  },
+  "performance-unnecessary-copy-initialization": {
+    "category": "performance",
+    "link": "performance/unnecessary-copy-initialization",
+    "offers_fix": true
+  },
+  "performance-unnecessary-value-param": {
+    "category": "performance",
+    "link": "performance/unnecessary-value-param",
+    "offers_fix": true
+  },
+  "portability-avoid-pragma-once": {
+    "category": "portability",
+    "link": "portability/avoid-pragma-once",
+    "offers_fix": false
+  },
+  "portability-restrict-system-includes": {
+    "category": "portability",
+    "link": "portability/restrict-system-includes",
+    "offers_fix": true
+  },
+  "portability-simd-intrinsics": {
+    "category": "portability",
+    "link": "portability/simd-intrinsics",
+    "offers_fix": false
+  },
+  "portability-std-allocator-const": {
+    "category": "portability",
+    "link": "portability/std-allocator-const",
+    "offers_fix": false
+  },
+  "portability-template-virtual-member-function": {
+    "category": "portability",
+    "link": "portability/template-virtual-member-function",
+    "offers_fix": false
+  },
+  "readability-ambiguous-smartptr-reset-call": {
+    "category": "readability",
+    "link": "readability/ambiguous-smartptr-reset-call",
+    "offers_fix": true
+  },
+  "readability-avoid-const-params-in-decls": {
+    "category": "readability",
+    "link": "readability/avoid-const-params-in-decls",
+    "offers_fix": true
+  },
+  "readability-avoid-nested-conditional-operator": {
+    "category": "readability",
+    "link": "readability/avoid-nested-conditional-operator",
+    "offers_fix": false
+  },
+  "readability-avoid-return-with-void-value": {
+    "category": "readability",
+    "link": "readability/avoid-return-with-void-value",
+    "offers_fix": true
+  },
+  "readability-avoid-unconditional-preprocessor-if": {
+    "category": "readability",
+    "link": "readability/avoid-unconditional-preprocessor-if",
+    "offers_fix": false
+  },
+  "readability-braces-around-statements": {
+    "category": "readability",
+    "link": "readability/braces-around-statements",
+    "offers_fix": true
+  },
+  "readability-const-return-type": {
+    "category": "readability",
+    "link": "readability/const-return-type",
+    "offers_fix": true
+  },
+  "readability-container-contains": {
+    "category": "readability",
+    "link": "readability/container-contains",
+    "offers_fix": true
+  },
+  "readability-container-data-pointer": {
+    "category": "readability",
+    "link": "readability/container-data-pointer",
+    "offers_fix": true
+  },
+  "readability-container-size-empty": {
+    "category": "readability",
+    "link": "readability/container-size-empty",
+    "offers_fix": true
+  },
+  "readability-convert-member-functions-to-static": {
+    "category": "readability",
+    "link": "readability/convert-member-functions-to-static",
+    "offers_fix": true
+  },
+  "readability-delete-null-pointer": {
+    "category": "readability",
+    "link": "readability/delete-null-pointer",
+    "offers_fix": true
+  },
+  "readability-duplicate-include": {
+    "category": "readability",
+    "link": "readability/duplicate-include",
+    "offers_fix": true
+  },
+  "readability-else-after-return": {
+    "category": "readability",
+    "link": "readability/else-after-return",
+    "offers_fix": true
+  },
+  "readability-enum-initial-value": {
+    "category": "readability",
+    "link": "readability/enum-initial-value",
+    "offers_fix": true
+  },
+  "readability-function-cognitive-complexity": {
+    "category": "readability",
+    "link": "readability/function-cognitive-complexity",
+    "offers_fix": false
+  },
+  "readability-function-size": {
+    "category": "readability",
+    "link": "readability/function-size",
+    "offers_fix": false
+  },
+  "readability-identifier-length": {
+    "category": "readability",
+    "link": "readability/identifier-length",
+    "offers_fix": false
+  },
+  "readability-identifier-naming": {
+    "category": "readability",
+    "link": "readability/identifier-naming",
+    "offers_fix": true
+  },
+  "readability-implicit-bool-conversion": {
+    "category": "readability",
+    "link": "readability/implicit-bool-conversion",
+    "offers_fix": true
+  },
+  "readability-inconsistent-declaration-parameter-name": {
+    "category": "readability",
+    "link": "readability/inconsistent-declaration-parameter-name",
+    "offers_fix": true
+  },
+  "readability-isolate-declaration": {
+    "category": "readability",
+    "link": "readability/isolate-declaration",
+    "offers_fix": true
+  },
+  "readability-magic-numbers": {
+    "category": "readability",
+    "link": "readability/magic-numbers",
+    "offers_fix": false
+  },
+  "readability-make-member-function-const": {
+    "category": "readability",
+    "link": "readability/make-member-function-const",
+    "offers_fix": true
+  },
+  "readability-math-missing-parentheses": {
+    "category": "readability",
+    "link": "readability/math-missing-parentheses",
+    "offers_fix": true
+  },
+  "readability-misleading-indentation": {
+    "category": "readability",
+    "link": "readability/misleading-indentation",
+    "offers_fix": false
+  },
+  "readability-misplaced-array-index": {
+    "category": "readability",
+    "link": "readability/misplaced-array-index",
+    "offers_fix": true
+  },
+  "readability-named-parameter": {
+    "category": "readability",
+    "link": "readability/named-parameter",
+    "offers_fix": true
+  },
+  "readability-non-const-parameter": {
+    "category": "readability",
+    "link": "readability/non-const-parameter",
+    "offers_fix": true
+  },
+  "readability-operators-representation": {
+    "category": "readability",
+    "link": "readability/operators-representation",
+    "offers_fix": true
+  },
+  "readability-qualified-auto": {
+    "category": "readability",
+    "link": "readability/qualified-auto",
+    "offers_fix": true
+  },
+  "readability-redundant-access-specifiers": {
+    "category": "readability",
+    "link": "readability/redundant-access-specifiers",
+    "offers_fix": true
+  },
+  "readability-redundant-casting": {
+    "category": "readability",
+    "link": "readability/redundant-casting",
+    "offers_fix": true
+  },
+  "readability-redundant-control-flow": {
+    "category": "readability",
+    "link": "readability/redundant-control-flow",
+    "offers_fix": true
+  },
+  "readability-redundant-declaration": {
+    "category": "readability",
+    "link": "readability/redundant-declaration",
+    "offers_fix": true
+  },
+  "readability-redundant-function-ptr-dereference": {
+    "category": "readability",
+    "link": "readability/redundant-function-ptr-dereference",
+    "offers_fix": true
+  },
+  "readability-redundant-inline-specifier": {
+    "category": "readability",
+    "link": "readability/redundant-inline-specifier",
+    "offers_fix": true
+  },
+  "readability-redundant-member-init": {
+    "category": "readability",
+    "link": "readability/redundant-member-init",
+    "offers_fix": true
+  },
+  "readability-redundant-parentheses": {
+    "category": "readability",
+    "link": "readability/redundant-parentheses",
+    "offers_fix": true
+  },
+  "readability-redundant-preprocessor": {
+    "category": "readability",
+    "link": "readability/redundant-preprocessor",
+    "offers_fix": false
+  },
+  "readability-redundant-smartptr-get": {
+    "category": "readability",
+    "link": "readability/redundant-smartptr-get",
+    "offers_fix": true
+  },
+  "readability-redundant-string-cstr": {
+    "category": "readability",
+    "link": "readability/redundant-string-cstr",
+    "offers_fix": true
+  },
+  "readability-redundant-string-init": {
+    "category": "readability",
+    "link": "readability/redundant-string-init",
+    "offers_fix": true
+  },
+  "readability-redundant-typename": {
+    "category": "readability",
+    "link": "readability/redundant-typename",
+    "offers_fix": true
+  },
+  "readability-reference-to-constructed-temporary": {
+    "category": "readability",
+    "link": "readability/reference-to-constructed-temporary",
+    "offers_fix": false
+  },
+  "readability-simplify-boolean-expr": {
+    "category": "readability",
+    "link": "readability/simplify-boolean-expr",
+    "offers_fix": true
+  },
+  "readability-simplify-subscript-expr": {
+    "category": "readability",
+    "link": "readability/simplify-subscript-expr",
+    "offers_fix": true
+  },
+  "readability-static-accessed-through-instance": {
+    "category": "readability",
+    "link": "readability/static-accessed-through-instance",
+    "offers_fix": true
+  },
+  "readability-static-definition-in-anonymous-namespace": {
+    "category": "readability",
+    "link": "readability/static-definition-in-anonymous-namespace",
+    "offers_fix": true
+  },
+  "readability-string-compare": {
+    "category": "readability",
+    "link": "readability/string-compare",
+    "offers_fix": true
+  },
+  "readability-suspicious-call-argument": {
+    "category": "readability",
+    "link": "readability/suspicious-call-argument",
+    "offers_fix": false
+  },
+  "readability-uniqueptr-delete-release": {
+    "category": "readability",
+    "link": "readability/uniqueptr-delete-release",
+    "offers_fix": true
+  },
+  "readability-uppercase-literal-suffix": {
+    "category": "readability",
+    "link": "readability/uppercase-literal-suffix",
+    "offers_fix": true
+  },
+  "readability-use-anyofallof": {
+    "category": "readability",
+    "link": "readability/use-anyofallof",
+    "offers_fix": false
+  },
+  "readability-use-concise-preprocessor-directives": {
+    "category": "readability",
+    "link": "readability/use-concise-preprocessor-directives",
+    "offers_fix": true
+  },
+  "readability-use-std-min-max": {
+    "category": "readability",
+    "link": "readability/use-std-min-max",
+    "offers_fix": true
+  },
+  "zircon-temporary-objects": {
+    "category": "zircon",
+    "link": "zircon/temporary-objects",
+    "offers_fix": false
+  }
+}

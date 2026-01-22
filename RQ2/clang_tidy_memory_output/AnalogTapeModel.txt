@@ -1,0 +1,1272 @@
+=== clang-tidy MEMORY CHECKS for AnalogTapeModel ===
+Using config: memory_clang_tidy\AnalogTapeModel__Plugin__.clang-tidy.yaml
+
+
+--- File: Plugin\Source\PluginProcessor.cpp ---
+36 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\PluginProcessor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI/ModulatableSlider.h:5:7: warning: constructor does not initialize these fields: attachment, sharedAssets [cppcoreguidelines-pro-type-member-init]
+    5 | class ModulatableSlider : public foleys::AutoOrientationSlider,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI/OnOff/OnOffManager.h:7:7: warning: class 'OnOffManager' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class OnOffManager : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI/OnOff/PowerButton.h:11:10: warning: enum 'ColourIDs' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   11 |     enum ColourIDs
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI/OversamplingMenu.h:8:7: warning: class 'OversamplingMenu' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    8 | class OversamplingMenu : public BaseOSMenuType,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI/TitleComp.h:12:10: warning: enum 'ColourIDs' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   12 |     enum ColourIDs
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI/TooltipComp.h:12:10: warning: enum 'ColourIDs' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   12 |     enum ColourIDs
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI/Visualizers/MixGroupViz.h:7:7: warning: class 'MixGroupViz' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class MixGroupViz : public Component,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI/Visualizers/TapeScope.h:6:7: warning: constructor does not initialize these fields: inputSource, outputSource [cppcoreguidelines-pro-type-member-init]
+    6 | class TapeScope : public foleys::MagicOscilloscope
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI/Visualizers/TapeScope.h:6:7: warning: class 'TapeScope' defines a default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI/Visualizers/TapeScope.h:12:10: warning: enum 'AudioType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   12 |     enum AudioType
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI/WowFlutterMenu.h:7:7: warning: class 'WowFlutterMenu' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class WowFlutterMenu : public ComboBox
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI/WowFlutterMenu.h:29:5: warning: constructor does not initialize these fields: menu [cppcoreguidelines-pro-type-member-init]
+   29 |     WowFlutterMenuItem (foleys::MagicGUIBuilder& builder, const ValueTree& node, const String& type) : foleys::GuiItem (builder, node)
+      |     ^
+   30 |     {
+   31 |         const auto* proc = dynamic_cast<ChowtapeModelAudioProcessor*> (builder.getMagicState().getProcessor());
+   32 |         jassert (proc); // this should never be nullptr!
+   33 | 
+   34 |         menu = std::make_unique<WowFlutterMenu> (*proc, type);
+   35 |         addAndMakeVisible (menu.get());
+   36 |     }
+   37 | 
+   38 |     void update() override {}
+   39 | 
+   40 |     Component* getWrappedComponent() override { return menu.get(); }
+   41 | 
+   42 | private:
+   43 |     std::unique_ptr<WowFlutterMenu> menu;
+      |                                         
+      |                                         {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups/MixGroupsController.h:13:7: warning: class 'MixGroupsController' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   13 | class MixGroupsController : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to padding; only needs 1 bytes but is using 8 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'Listener'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 1 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((aligned(1)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((aligned(1)))" to align struct 'Listener' to 1 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: warning: class 'Listener' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   26 |     struct Listener
+      |            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\PluginProcessor.cpp:39:1: warning: constructor does not initialize these fields: pluginSettings, dryBuffer, positionInfo [cppcoreguidelines-pro-type-member-init]
+   39 | ChowtapeModelAudioProcessor::ChowtapeModelAudioProcessor() : inputFilters (vts),
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Chew\../BypassProcessor.h:7:7: warning: constructor does not initialize these fields: fadeBuffer [cppcoreguidelines-pro-type-member-init]
+    7 | class BypassProcessor
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Chew\../Degrade/DegradeFilter.h:7:7: warning: class 'DegradeFilter' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DegradeFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Chew\Dropout.h:9:5: warning: constructor does not initialize these fields: mixSmooth, powerSmooth [cppcoreguidelines-pro-type-member-init]
+    9 |     Dropout() {}
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Degrade\DegradeNoise.h:7:7: warning: constructor does not initialize these fields: random [cppcoreguidelines-pro-type-member-init]
+    7 | class DegradeNoise
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Degrade\DegradeNoise.h:7:7: warning: class 'DegradeNoise' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Hysteresis\DCBlocker.h:7:7: warning: class 'DCBlocker' defines a move constructor and a move assignment operator but does not define a destructor, a copy constructor or a copy assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DCBlocker
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Hysteresis\HysteresisOps.h:12:8: warning: constructor does not initialize these fields: Q, M_diff, L_prime, kap1, f1Denom, f1, f2, f3, nearZero, oneOverQ, oneOverQSq, oneOverQCubed, cothSq, oneOverF3, oneOverF1Denom [cppcoreguidelines-pro-type-member-init]
+   12 | struct HysteresisState
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Hysteresis\HysteresisProcessing.h:7:6: warning: enum 'SolverType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+    7 | enum SolverType
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Hysteresis\HysteresisProcessing.h:22:7: warning: class 'HysteresisProcessing' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   22 | class HysteresisProcessing
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Hysteresis\HysteresisSTN.h:15:7: warning: class 'HysteresisSTN' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   15 | class HysteresisSTN
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Hysteresis\HysteresisSTN.h:32:5: warning: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisSTN.h:32:5)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   32 |     enum
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Hysteresis\STNModel.h:11:7: warning: class 'STNModel' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   11 | class STNModel
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Loss_Effects/LossFilter.h:7:7: warning: class 'LossFilter' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class LossFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Loss_Effects\AzimuthProc.h:6:7: warning: constructor does not initialize these fields: delays, delaySampSmooth [cppcoreguidelines-pro-type-member-init]
+    6 | class AzimuthProc
+      |       ^
+    7 | {
+    8 | public:
+    9 |     AzimuthProc() = default;
+   10 | 
+   11 |     void prepare (double sampleRate, int samplesPerBlock);
+   12 |     void setAzimuthAngle (float angleDeg, float tapeSpeedIps);
+   13 |     void processBlock (AudioBuffer<float>& buffer);
+   14 | 
+   15 | private:
+   16 |     using ADelayLine = dsp::DelayLine<float, dsp::DelayLineInterpolationTypes::Lagrange3rd>;
+   17 |     std::unique_ptr<ADelayLine> delays[2];
+      |                                          
+      |                                          {}
+   18 |     SmoothedValue<float, ValueSmoothingTypes::Linear> delaySampSmooth[2];
+      |                                                                         
+      |                                                                         {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Timing_Effects\FlutterProcess.h:6:7: warning: constructor does not initialize these fields: phase1, phase2, phase3, depthSlew, flutterBuffer, flutterPtrs [cppcoreguidelines-pro-type-member-init]
+    6 | class FlutterProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Timing_Effects\OHProcess.h:11:7: warning: constructor does not initialize these fields: y, noiseGen, noiseBuffer, lpf [cppcoreguidelines-pro-type-member-init]
+   11 | class OHProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Timing_Effects\WowProcess.h:7:7: warning: constructor does not initialize these fields: phase, depthSlew, wowBuffer, driftRand [cppcoreguidelines-pro-type-member-init]
+    7 | class WowProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors/Timing_Effects\WowProcess.h:7:7: warning: class 'WowProcess' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: Plugin\Source\GUI\AutoUpdating.cpp ---
+196 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\AutoUpdating.cpp.
+Suppressed 196 warnings (196 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: Plugin\Source\GUI\ModulatableSlider.cpp ---
+30 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\ModulatableSlider.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\GUI/OnOff/OnOffManager.h:7:7: warning: class 'OnOffManager' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class OnOffManager : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\GUI/Visualizers/TapeScope.h:6:7: warning: constructor does not initialize these fields: inputSource, outputSource [cppcoreguidelines-pro-type-member-init]
+    6 | class TapeScope : public foleys::MagicOscilloscope
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\GUI/Visualizers/TapeScope.h:6:7: warning: class 'TapeScope' defines a default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\GUI/Visualizers/TapeScope.h:12:10: warning: enum 'AudioType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   12 |     enum AudioType
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups/MixGroupsController.h:13:7: warning: class 'MixGroupsController' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   13 | class MixGroupsController : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to padding; only needs 1 bytes but is using 8 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'Listener'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 1 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((aligned(1)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((aligned(1)))" to align struct 'Listener' to 1 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: warning: class 'Listener' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   26 |     struct Listener
+      |            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Chew\../BypassProcessor.h:7:7: warning: constructor does not initialize these fields: fadeBuffer [cppcoreguidelines-pro-type-member-init]
+    7 | class BypassProcessor
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Chew\../Degrade/DegradeFilter.h:7:7: warning: class 'DegradeFilter' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DegradeFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Chew\Dropout.h:9:5: warning: constructor does not initialize these fields: mixSmooth, powerSmooth [cppcoreguidelines-pro-type-member-init]
+    9 |     Dropout() {}
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Degrade\DegradeNoise.h:7:7: warning: constructor does not initialize these fields: random [cppcoreguidelines-pro-type-member-init]
+    7 | class DegradeNoise
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Degrade\DegradeNoise.h:7:7: warning: class 'DegradeNoise' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\DCBlocker.h:7:7: warning: class 'DCBlocker' defines a move constructor and a move assignment operator but does not define a destructor, a copy constructor or a copy assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DCBlocker
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisOps.h:12:8: warning: constructor does not initialize these fields: Q, M_diff, L_prime, kap1, f1Denom, f1, f2, f3, nearZero, oneOverQ, oneOverQSq, oneOverQCubed, cothSq, oneOverF3, oneOverF1Denom [cppcoreguidelines-pro-type-member-init]
+   12 | struct HysteresisState
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisProcessing.h:7:6: warning: enum 'SolverType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+    7 | enum SolverType
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisProcessing.h:22:7: warning: class 'HysteresisProcessing' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   22 | class HysteresisProcessing
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisSTN.h:15:7: warning: class 'HysteresisSTN' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   15 | class HysteresisSTN
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisSTN.h:32:5: warning: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors\Hysteresis\HysteresisSTN.h:32:5)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   32 |     enum
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\STNModel.h:11:7: warning: class 'STNModel' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   11 | class STNModel
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Loss_Effects/LossFilter.h:7:7: warning: class 'LossFilter' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class LossFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Loss_Effects\AzimuthProc.h:6:7: warning: constructor does not initialize these fields: delays, delaySampSmooth [cppcoreguidelines-pro-type-member-init]
+    6 | class AzimuthProc
+      |       ^
+    7 | {
+    8 | public:
+    9 |     AzimuthProc() = default;
+   10 | 
+   11 |     void prepare (double sampleRate, int samplesPerBlock);
+   12 |     void setAzimuthAngle (float angleDeg, float tapeSpeedIps);
+   13 |     void processBlock (AudioBuffer<float>& buffer);
+   14 | 
+   15 | private:
+   16 |     using ADelayLine = dsp::DelayLine<float, dsp::DelayLineInterpolationTypes::Lagrange3rd>;
+   17 |     std::unique_ptr<ADelayLine> delays[2];
+      |                                          
+      |                                          {}
+   18 |     SmoothedValue<float, ValueSmoothingTypes::Linear> delaySampSmooth[2];
+      |                                                                         
+      |                                                                         {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Timing_Effects\FlutterProcess.h:6:7: warning: constructor does not initialize these fields: phase1, phase2, phase3, depthSlew, flutterBuffer, flutterPtrs [cppcoreguidelines-pro-type-member-init]
+    6 | class FlutterProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Timing_Effects\OHProcess.h:11:7: warning: constructor does not initialize these fields: y, noiseGen, noiseBuffer, lpf [cppcoreguidelines-pro-type-member-init]
+   11 | class OHProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Timing_Effects\WowProcess.h:7:7: warning: constructor does not initialize these fields: phase, depthSlew, wowBuffer, driftRand [cppcoreguidelines-pro-type-member-init]
+    7 | class WowProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Timing_Effects\WowProcess.h:7:7: warning: class 'WowProcess' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\ModulatableSlider.cpp:41:73: warning: rvalue reference parameter 'newCallback' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved]
+   41 | void ModulatableSlider::setPluginEditorCallback (PluginEditorCallback&& newCallback)
+      |                                                                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\ModulatableSlider.cpp:196:1: warning: constructor does not initialize these fields: textBoxPosition [cppcoreguidelines-pro-type-member-init]
+  196 | ModSliderItem::ModSliderItem (foleys::MagicGUIBuilder& builder, const juce::ValueTree& node) : GuiItem (builder, node)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\ModulatableSlider.h:5:7: warning: constructor does not initialize these fields: attachment, sharedAssets [cppcoreguidelines-pro-type-member-init]
+    5 | class ModulatableSlider : public foleys::AutoOrientationSlider,
+      |       ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: Plugin\Source\GUI\MyLNF.cpp ---
+3 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\MyLNF.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\ModulatableSlider.h:5:7: warning: constructor does not initialize these fields: attachment, sharedAssets [cppcoreguidelines-pro-type-member-init]
+    5 | class ModulatableSlider : public foleys::AutoOrientationSlider,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\MyLNF.cpp:4:1: warning: constructor does not initialize these fields: roboto, robotoBold [cppcoreguidelines-pro-type-member-init]
+    4 | MyLNF::MyLNF()
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\MyLNF.cpp:287:12: warning: class 'ReturnFocusSliderLabel' defines a default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+  287 |     struct ReturnFocusSliderLabel : public juce::Label
+      |            ^
+Found compiler error(s).
+--- File: Plugin\Source\GUI\OversamplingMenu.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\OversamplingMenu.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\OversamplingMenu.h:8:7: warning: class 'OversamplingMenu' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    8 | class OversamplingMenu : public BaseOSMenuType,
+      |       ^
+Found compiler error(s).
+--- File: Plugin\Source\GUI\SettingsButton.cpp ---
+28 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\SettingsButton.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\GUI/OnOff/OnOffManager.h:7:7: warning: class 'OnOffManager' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class OnOffManager : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\GUI/Visualizers/TapeScope.h:6:7: warning: constructor does not initialize these fields: inputSource, outputSource [cppcoreguidelines-pro-type-member-init]
+    6 | class TapeScope : public foleys::MagicOscilloscope
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\GUI/Visualizers/TapeScope.h:6:7: warning: class 'TapeScope' defines a default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\GUI/Visualizers/TapeScope.h:12:10: warning: enum 'AudioType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   12 |     enum AudioType
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups/MixGroupsController.h:13:7: warning: class 'MixGroupsController' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   13 | class MixGroupsController : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to padding; only needs 1 bytes but is using 8 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'Listener'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 1 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((aligned(1)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((aligned(1)))" to align struct 'Listener' to 1 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: warning: class 'Listener' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   26 |     struct Listener
+      |            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Chew\../BypassProcessor.h:7:7: warning: constructor does not initialize these fields: fadeBuffer [cppcoreguidelines-pro-type-member-init]
+    7 | class BypassProcessor
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Chew\../Degrade/DegradeFilter.h:7:7: warning: class 'DegradeFilter' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DegradeFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Chew\Dropout.h:9:5: warning: constructor does not initialize these fields: mixSmooth, powerSmooth [cppcoreguidelines-pro-type-member-init]
+    9 |     Dropout() {}
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Degrade\DegradeNoise.h:7:7: warning: constructor does not initialize these fields: random [cppcoreguidelines-pro-type-member-init]
+    7 | class DegradeNoise
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Degrade\DegradeNoise.h:7:7: warning: class 'DegradeNoise' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\DCBlocker.h:7:7: warning: class 'DCBlocker' defines a move constructor and a move assignment operator but does not define a destructor, a copy constructor or a copy assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DCBlocker
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisOps.h:12:8: warning: constructor does not initialize these fields: Q, M_diff, L_prime, kap1, f1Denom, f1, f2, f3, nearZero, oneOverQ, oneOverQSq, oneOverQCubed, cothSq, oneOverF3, oneOverF1Denom [cppcoreguidelines-pro-type-member-init]
+   12 | struct HysteresisState
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisProcessing.h:7:6: warning: enum 'SolverType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+    7 | enum SolverType
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisProcessing.h:22:7: warning: class 'HysteresisProcessing' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   22 | class HysteresisProcessing
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisSTN.h:15:7: warning: class 'HysteresisSTN' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   15 | class HysteresisSTN
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisSTN.h:32:5: warning: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors\Hysteresis\HysteresisSTN.h:32:5)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   32 |     enum
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\STNModel.h:11:7: warning: class 'STNModel' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   11 | class STNModel
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Loss_Effects/LossFilter.h:7:7: warning: class 'LossFilter' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class LossFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Loss_Effects\AzimuthProc.h:6:7: warning: constructor does not initialize these fields: delays, delaySampSmooth [cppcoreguidelines-pro-type-member-init]
+    6 | class AzimuthProc
+      |       ^
+    7 | {
+    8 | public:
+    9 |     AzimuthProc() = default;
+   10 | 
+   11 |     void prepare (double sampleRate, int samplesPerBlock);
+   12 |     void setAzimuthAngle (float angleDeg, float tapeSpeedIps);
+   13 |     void processBlock (AudioBuffer<float>& buffer);
+   14 | 
+   15 | private:
+   16 |     using ADelayLine = dsp::DelayLine<float, dsp::DelayLineInterpolationTypes::Lagrange3rd>;
+   17 |     std::unique_ptr<ADelayLine> delays[2];
+      |                                          
+      |                                          {}
+   18 |     SmoothedValue<float, ValueSmoothingTypes::Linear> delaySampSmooth[2];
+      |                                                                         
+      |                                                                         {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Timing_Effects\FlutterProcess.h:6:7: warning: constructor does not initialize these fields: phase1, phase2, phase3, depthSlew, flutterBuffer, flutterPtrs [cppcoreguidelines-pro-type-member-init]
+    6 | class FlutterProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Timing_Effects\OHProcess.h:11:7: warning: constructor does not initialize these fields: y, noiseGen, noiseBuffer, lpf [cppcoreguidelines-pro-type-member-init]
+   11 | class OHProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Timing_Effects\WowProcess.h:7:7: warning: constructor does not initialize these fields: phase, depthSlew, wowBuffer, driftRand [cppcoreguidelines-pro-type-member-init]
+    7 | class WowProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Timing_Effects\WowProcess.h:7:7: warning: class 'WowProcess' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\SettingsButton.cpp:9:1: warning: constructor does not initialize these fields: openGLHelper, pluginSettings, lnfAllocator [cppcoreguidelines-pro-type-member-init]
+    9 | SettingsButton::SettingsButton (const ChowtapeModelAudioProcessor& processor, chowdsp::OpenGLHelper* oglHelper) : DrawableButton ("Settings", DrawableButton::ImageFitted),
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: Plugin\Source\GUI\TitleComp.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\TitleComp.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\TitleComp.cpp:3:1: warning: constructor does not initialize these fields: title, subtitle [cppcoreguidelines-pro-type-member-init]
+    3 | TitleComp::TitleComp()
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\TitleComp.h:12:10: warning: enum 'ColourIDs' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   12 |     enum ColourIDs
+      |          ^
+Found compiler error(s).
+--- File: Plugin\Source\GUI\TooltipComp.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\TooltipComp.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\TooltipComp.cpp:3:1: warning: constructor does not initialize these fields: name, tip, showTip [cppcoreguidelines-pro-type-member-init]
+    3 | TooltipComponent::TooltipComponent()
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\TooltipComp.h:12:10: warning: enum 'ColourIDs' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   12 |     enum ColourIDs
+      |          ^
+Found compiler error(s).
+--- File: Plugin\Source\GUI\WowFlutterMenu.cpp ---
+30 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\WowFlutterMenu.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\GUI/OnOff/OnOffManager.h:7:7: warning: class 'OnOffManager' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class OnOffManager : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\GUI/Visualizers/TapeScope.h:6:7: warning: constructor does not initialize these fields: inputSource, outputSource [cppcoreguidelines-pro-type-member-init]
+    6 | class TapeScope : public foleys::MagicOscilloscope
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\GUI/Visualizers/TapeScope.h:6:7: warning: class 'TapeScope' defines a default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\GUI/Visualizers/TapeScope.h:12:10: warning: enum 'AudioType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   12 |     enum AudioType
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups/MixGroupsController.h:13:7: warning: class 'MixGroupsController' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   13 | class MixGroupsController : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to padding; only needs 1 bytes but is using 8 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'Listener'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 1 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((aligned(1)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((aligned(1)))" to align struct 'Listener' to 1 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\MixGroups\MixGroupsSharedData.h:26:12: warning: class 'Listener' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   26 |     struct Listener
+      |            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Chew\../BypassProcessor.h:7:7: warning: constructor does not initialize these fields: fadeBuffer [cppcoreguidelines-pro-type-member-init]
+    7 | class BypassProcessor
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Chew\../Degrade/DegradeFilter.h:7:7: warning: class 'DegradeFilter' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DegradeFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Chew\Dropout.h:9:5: warning: constructor does not initialize these fields: mixSmooth, powerSmooth [cppcoreguidelines-pro-type-member-init]
+    9 |     Dropout() {}
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Degrade\DegradeNoise.h:7:7: warning: constructor does not initialize these fields: random [cppcoreguidelines-pro-type-member-init]
+    7 | class DegradeNoise
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Degrade\DegradeNoise.h:7:7: warning: class 'DegradeNoise' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\DCBlocker.h:7:7: warning: class 'DCBlocker' defines a move constructor and a move assignment operator but does not define a destructor, a copy constructor or a copy assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DCBlocker
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisOps.h:12:8: warning: constructor does not initialize these fields: Q, M_diff, L_prime, kap1, f1Denom, f1, f2, f3, nearZero, oneOverQ, oneOverQSq, oneOverQCubed, cothSq, oneOverF3, oneOverF1Denom [cppcoreguidelines-pro-type-member-init]
+   12 | struct HysteresisState
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisProcessing.h:7:6: warning: enum 'SolverType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+    7 | enum SolverType
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisProcessing.h:22:7: warning: class 'HysteresisProcessing' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   22 | class HysteresisProcessing
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisSTN.h:15:7: warning: class 'HysteresisSTN' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   15 | class HysteresisSTN
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\HysteresisSTN.h:32:5: warning: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors\Hysteresis\HysteresisSTN.h:32:5)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   32 |     enum
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Hysteresis\STNModel.h:11:7: warning: class 'STNModel' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   11 | class STNModel
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Loss_Effects/LossFilter.h:7:7: warning: class 'LossFilter' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class LossFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Loss_Effects\AzimuthProc.h:6:7: warning: constructor does not initialize these fields: delays, delaySampSmooth [cppcoreguidelines-pro-type-member-init]
+    6 | class AzimuthProc
+      |       ^
+    7 | {
+    8 | public:
+    9 |     AzimuthProc() = default;
+   10 | 
+   11 |     void prepare (double sampleRate, int samplesPerBlock);
+   12 |     void setAzimuthAngle (float angleDeg, float tapeSpeedIps);
+   13 |     void processBlock (AudioBuffer<float>& buffer);
+   14 | 
+   15 | private:
+   16 |     using ADelayLine = dsp::DelayLine<float, dsp::DelayLineInterpolationTypes::Lagrange3rd>;
+   17 |     std::unique_ptr<ADelayLine> delays[2];
+      |                                          
+      |                                          {}
+   18 |     SmoothedValue<float, ValueSmoothingTypes::Linear> delaySampSmooth[2];
+      |                                                                         
+      |                                                                         {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Timing_Effects\FlutterProcess.h:6:7: warning: constructor does not initialize these fields: phase1, phase2, phase3, depthSlew, flutterBuffer, flutterPtrs [cppcoreguidelines-pro-type-member-init]
+    6 | class FlutterProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Timing_Effects\OHProcess.h:11:7: warning: constructor does not initialize these fields: y, noiseGen, noiseBuffer, lpf [cppcoreguidelines-pro-type-member-init]
+   11 | class OHProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Timing_Effects\WowProcess.h:7:7: warning: constructor does not initialize these fields: phase, depthSlew, wowBuffer, driftRand [cppcoreguidelines-pro-type-member-init]
+    7 | class WowProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\..\Processors/Timing_Effects\WowProcess.h:7:7: warning: class 'WowProcess' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\WowFlutterMenu.cpp:52:1: warning: constructor does not initialize these fields: lnf [cppcoreguidelines-pro-type-member-init]
+   52 | WowFlutterMenu::WowFlutterMenu (const ChowtapeModelAudioProcessor& proc, const String& type) : proc (proc)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\WowFlutterMenu.h:7:7: warning: class 'WowFlutterMenu' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class WowFlutterMenu : public ComboBox
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\WowFlutterMenu.h:29:5: warning: constructor does not initialize these fields: menu [cppcoreguidelines-pro-type-member-init]
+   29 |     WowFlutterMenuItem (foleys::MagicGUIBuilder& builder, const ValueTree& node, const String& type) : foleys::GuiItem (builder, node)
+      |     ^
+   30 |     {
+   31 |         const auto* proc = dynamic_cast<ChowtapeModelAudioProcessor*> (builder.getMagicState().getProcessor());
+   32 |         jassert (proc); // this should never be nullptr!
+   33 | 
+   34 |         menu = std::make_unique<WowFlutterMenu> (*proc, type);
+   35 |         addAndMakeVisible (menu.get());
+   36 |     }
+   37 | 
+   38 |     void update() override {}
+   39 | 
+   40 |     Component* getWrappedComponent() override { return menu.get(); }
+   41 | 
+   42 | private:
+   43 |     std::unique_ptr<WowFlutterMenu> menu;
+      |                                         
+      |                                         {}
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: Plugin\Source\GUI\IOSOnly\DragToScrollListener.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\IOSOnly\DragToScrollListener.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\IOSOnly\DragToScrollListener.cpp:3:1: warning: constructor does not initialize these fields: offsetX, offsetY, originalViewPos [cppcoreguidelines-pro-type-member-init]
+    3 | DragToScrollListener::DragToScrollListener (Viewport& v) : viewport (v)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\IOSOnly\DragToScrollListener.h:7:7: warning: class 'DragToScrollListener' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DragToScrollListener : private MouseListener,
+      |       ^
+Found compiler error(s).
+--- File: Plugin\Source\GUI\IOSOnly\ScrollView.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\IOSOnly\ScrollView.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\IOSOnly\DragToScrollListener.h:7:7: warning: class 'DragToScrollListener' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DragToScrollListener : private MouseListener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\IOSOnly\ScrollView.cpp:3:1: warning: constructor does not initialize these fields: viewport, baseView, dragToScrollListener [cppcoreguidelines-pro-type-member-init]
+    3 | ScrollView::ScrollView (foleys::MagicGUIBuilder& builder, ValueTree node)
+      | ^
+Found compiler error(s).
+--- File: Plugin\Source\GUI\IOSOnly\TipJar.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\IOSOnly\TipJar.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\IOSOnly\TipJar.h:5:7: warning: class 'TipJar' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    5 | class TipJar : public ComboBox,
+      |       ^
+Found compiler error(s).
+--- File: Plugin\Source\GUI\OnOff\OnOffManager.cpp ---
+75 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\OnOff\OnOffManager.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\OnOff\OnOffManager.cpp:44:1: warning: constructor does not initialize these fields: proc, triggerMap [cppcoreguidelines-pro-type-member-init]
+   44 | OnOffManager::OnOffManager (AudioProcessorValueTreeState& vts, const AudioProcessor* proc) : vts (vts),
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\OnOff\OnOffManager.h:7:7: warning: class 'OnOffManager' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class OnOffManager : private AudioProcessorValueTreeState::Listener,
+      |       ^
+Suppressed 73 warnings (73 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: Plugin\Source\GUI\OnOff\PowerButton.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\OnOff\PowerButton.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\OnOff\PowerButton.cpp:41:1: warning: constructor does not initialize these fields: attachment [cppcoreguidelines-pro-type-member-init]
+   41 | PowerButtonItem::PowerButtonItem (foleys::MagicGUIBuilder& builder, const juce::ValueTree& node) : foleys::GuiItem (builder, node)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\OnOff\PowerButton.h:11:10: warning: enum 'ColourIDs' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   11 |     enum ColourIDs
+      |          ^
+Found compiler error(s).
+--- File: Plugin\Source\GUI\Visualizers\LightMeter.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\LightMeter.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\LightMeter.h:10:5: warning: constructor does not initialize these fields: rms [cppcoreguidelines-pro-type-member-init]
+   10 |     LightMeter() { rms = 0.0f; }
+      |     ^
+Found compiler error(s).
+--- File: Plugin\Source\GUI\Visualizers\MixGroupViz.cpp ---
+6 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\MixGroupViz.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\../../MixGroups/MixGroupsController.h:13:7: warning: class 'MixGroupsController' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   13 | class MixGroupsController : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\../../MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to padding; only needs 1 bytes but is using 8 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\../../MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'Listener'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\../../MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 1 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((aligned(1)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\../../MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((aligned(1)))" to align struct 'Listener' to 1 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\../../MixGroups\MixGroupsSharedData.h:26:12: warning: class 'Listener' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   26 |     struct Listener
+      |            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\MixGroupViz.cpp:3:1: warning: constructor does not initialize these fields: circleColour, mixGroupParam [cppcoreguidelines-pro-type-member-init]
+    3 | MixGroupViz::MixGroupViz (AudioProcessorParameter* mixGroupParam) : mixGroupParam (mixGroupParam)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\MixGroupViz.h:7:7: warning: class 'MixGroupViz' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class MixGroupViz : public Component,
+      |       ^
+Found compiler error(s).
+--- File: Plugin\Source\GUI\Visualizers\TapeScope.cpp ---
+3 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\TapeScope.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\TapeScope.h:6:7: warning: constructor does not initialize these fields: inputSource, outputSource [cppcoreguidelines-pro-type-member-init]
+    6 | class TapeScope : public foleys::MagicOscilloscope
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\TapeScope.h:6:7: warning: class 'TapeScope' defines a default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\GUI\Visualizers\TapeScope.h:12:10: warning: enum 'AudioType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   12 |     enum AudioType
+      |          ^
+Found compiler error(s).
+--- File: Plugin\Source\Headless\Benchmarks.cpp ---
+27 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\Benchmarks.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\GUI/OnOff/OnOffManager.h:7:7: warning: class 'OnOffManager' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class OnOffManager : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\GUI/Visualizers/TapeScope.h:6:7: warning: constructor does not initialize these fields: inputSource, outputSource [cppcoreguidelines-pro-type-member-init]
+    6 | class TapeScope : public foleys::MagicOscilloscope
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\GUI/Visualizers/TapeScope.h:6:7: warning: class 'TapeScope' defines a default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\GUI/Visualizers/TapeScope.h:12:10: warning: enum 'AudioType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   12 |     enum AudioType
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\MixGroups/MixGroupsController.h:13:7: warning: class 'MixGroupsController' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   13 | class MixGroupsController : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to padding; only needs 1 bytes but is using 8 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'Listener'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 1 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((aligned(1)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((aligned(1)))" to align struct 'Listener' to 1 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\MixGroups\MixGroupsSharedData.h:26:12: warning: class 'Listener' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   26 |     struct Listener
+      |            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Chew\../BypassProcessor.h:7:7: warning: constructor does not initialize these fields: fadeBuffer [cppcoreguidelines-pro-type-member-init]
+    7 | class BypassProcessor
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Chew\../Degrade/DegradeFilter.h:7:7: warning: class 'DegradeFilter' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DegradeFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Chew\Dropout.h:9:5: warning: constructor does not initialize these fields: mixSmooth, powerSmooth [cppcoreguidelines-pro-type-member-init]
+    9 |     Dropout() {}
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Degrade\DegradeNoise.h:7:7: warning: constructor does not initialize these fields: random [cppcoreguidelines-pro-type-member-init]
+    7 | class DegradeNoise
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Degrade\DegradeNoise.h:7:7: warning: class 'DegradeNoise' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\DCBlocker.h:7:7: warning: class 'DCBlocker' defines a move constructor and a move assignment operator but does not define a destructor, a copy constructor or a copy assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DCBlocker
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\HysteresisOps.h:12:8: warning: constructor does not initialize these fields: Q, M_diff, L_prime, kap1, f1Denom, f1, f2, f3, nearZero, oneOverQ, oneOverQSq, oneOverQCubed, cothSq, oneOverF3, oneOverF1Denom [cppcoreguidelines-pro-type-member-init]
+   12 | struct HysteresisState
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\HysteresisProcessing.h:7:6: warning: enum 'SolverType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+    7 | enum SolverType
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\HysteresisProcessing.h:22:7: warning: class 'HysteresisProcessing' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   22 | class HysteresisProcessing
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\HysteresisSTN.h:15:7: warning: class 'HysteresisSTN' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   15 | class HysteresisSTN
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\HysteresisSTN.h:32:5: warning: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors\Hysteresis\HysteresisSTN.h:32:5)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   32 |     enum
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\STNModel.h:11:7: warning: class 'STNModel' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   11 | class STNModel
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Loss_Effects/LossFilter.h:7:7: warning: class 'LossFilter' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class LossFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Loss_Effects\AzimuthProc.h:6:7: warning: constructor does not initialize these fields: delays, delaySampSmooth [cppcoreguidelines-pro-type-member-init]
+    6 | class AzimuthProc
+      |       ^
+    7 | {
+    8 | public:
+    9 |     AzimuthProc() = default;
+   10 | 
+   11 |     void prepare (double sampleRate, int samplesPerBlock);
+   12 |     void setAzimuthAngle (float angleDeg, float tapeSpeedIps);
+   13 |     void processBlock (AudioBuffer<float>& buffer);
+   14 | 
+   15 | private:
+   16 |     using ADelayLine = dsp::DelayLine<float, dsp::DelayLineInterpolationTypes::Lagrange3rd>;
+   17 |     std::unique_ptr<ADelayLine> delays[2];
+      |                                          
+      |                                          {}
+   18 |     SmoothedValue<float, ValueSmoothingTypes::Linear> delaySampSmooth[2];
+      |                                                                         
+      |                                                                         {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Timing_Effects\FlutterProcess.h:6:7: warning: constructor does not initialize these fields: phase1, phase2, phase3, depthSlew, flutterBuffer, flutterPtrs [cppcoreguidelines-pro-type-member-init]
+    6 | class FlutterProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Timing_Effects\OHProcess.h:11:7: warning: constructor does not initialize these fields: y, noiseGen, noiseBuffer, lpf [cppcoreguidelines-pro-type-member-init]
+   11 | class OHProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Timing_Effects\WowProcess.h:7:7: warning: constructor does not initialize these fields: phase, depthSlew, wowBuffer, driftRand [cppcoreguidelines-pro-type-member-init]
+    7 | class WowProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Timing_Effects\WowProcess.h:7:7: warning: class 'WowProcess' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: Plugin\Source\Headless\Main.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\Main.cpp.
+Found compiler error(s).
+--- File: Plugin\Source\Headless\ScreenshotHelper.cpp ---
+27 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\ScreenshotHelper.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\GUI/OnOff/OnOffManager.h:7:7: warning: class 'OnOffManager' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class OnOffManager : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\GUI/Visualizers/TapeScope.h:6:7: warning: constructor does not initialize these fields: inputSource, outputSource [cppcoreguidelines-pro-type-member-init]
+    6 | class TapeScope : public foleys::MagicOscilloscope
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\GUI/Visualizers/TapeScope.h:6:7: warning: class 'TapeScope' defines a default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\GUI/Visualizers/TapeScope.h:12:10: warning: enum 'AudioType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   12 |     enum AudioType
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\MixGroups/MixGroupsController.h:13:7: warning: class 'MixGroupsController' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   13 | class MixGroupsController : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to padding; only needs 1 bytes but is using 8 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'Listener'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 1 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((aligned(1)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((aligned(1)))" to align struct 'Listener' to 1 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\MixGroups\MixGroupsSharedData.h:26:12: warning: class 'Listener' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   26 |     struct Listener
+      |            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Chew\../BypassProcessor.h:7:7: warning: constructor does not initialize these fields: fadeBuffer [cppcoreguidelines-pro-type-member-init]
+    7 | class BypassProcessor
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Chew\../Degrade/DegradeFilter.h:7:7: warning: class 'DegradeFilter' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DegradeFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Chew\Dropout.h:9:5: warning: constructor does not initialize these fields: mixSmooth, powerSmooth [cppcoreguidelines-pro-type-member-init]
+    9 |     Dropout() {}
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Degrade\DegradeNoise.h:7:7: warning: constructor does not initialize these fields: random [cppcoreguidelines-pro-type-member-init]
+    7 | class DegradeNoise
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Degrade\DegradeNoise.h:7:7: warning: class 'DegradeNoise' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\DCBlocker.h:7:7: warning: class 'DCBlocker' defines a move constructor and a move assignment operator but does not define a destructor, a copy constructor or a copy assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DCBlocker
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\HysteresisOps.h:12:8: warning: constructor does not initialize these fields: Q, M_diff, L_prime, kap1, f1Denom, f1, f2, f3, nearZero, oneOverQ, oneOverQSq, oneOverQCubed, cothSq, oneOverF3, oneOverF1Denom [cppcoreguidelines-pro-type-member-init]
+   12 | struct HysteresisState
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\HysteresisProcessing.h:7:6: warning: enum 'SolverType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+    7 | enum SolverType
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\HysteresisProcessing.h:22:7: warning: class 'HysteresisProcessing' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   22 | class HysteresisProcessing
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\HysteresisSTN.h:15:7: warning: class 'HysteresisSTN' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   15 | class HysteresisSTN
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\HysteresisSTN.h:32:5: warning: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors\Hysteresis\HysteresisSTN.h:32:5)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   32 |     enum
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Hysteresis\STNModel.h:11:7: warning: class 'STNModel' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   11 | class STNModel
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Loss_Effects/LossFilter.h:7:7: warning: class 'LossFilter' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class LossFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Loss_Effects\AzimuthProc.h:6:7: warning: constructor does not initialize these fields: delays, delaySampSmooth [cppcoreguidelines-pro-type-member-init]
+    6 | class AzimuthProc
+      |       ^
+    7 | {
+    8 | public:
+    9 |     AzimuthProc() = default;
+   10 | 
+   11 |     void prepare (double sampleRate, int samplesPerBlock);
+   12 |     void setAzimuthAngle (float angleDeg, float tapeSpeedIps);
+   13 |     void processBlock (AudioBuffer<float>& buffer);
+   14 | 
+   15 | private:
+   16 |     using ADelayLine = dsp::DelayLine<float, dsp::DelayLineInterpolationTypes::Lagrange3rd>;
+   17 |     std::unique_ptr<ADelayLine> delays[2];
+      |                                          
+      |                                          {}
+   18 |     SmoothedValue<float, ValueSmoothingTypes::Linear> delaySampSmooth[2];
+      |                                                                         
+      |                                                                         {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Timing_Effects\FlutterProcess.h:6:7: warning: constructor does not initialize these fields: phase1, phase2, phase3, depthSlew, flutterBuffer, flutterPtrs [cppcoreguidelines-pro-type-member-init]
+    6 | class FlutterProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Timing_Effects\OHProcess.h:11:7: warning: constructor does not initialize these fields: y, noiseGen, noiseBuffer, lpf [cppcoreguidelines-pro-type-member-init]
+   11 | class OHProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Timing_Effects\WowProcess.h:7:7: warning: constructor does not initialize these fields: phase, depthSlew, wowBuffer, driftRand [cppcoreguidelines-pro-type-member-init]
+    7 | class WowProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\..\Processors/Timing_Effects\WowProcess.h:7:7: warning: class 'WowProcess' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: Plugin\Source\Headless\UnitTests\HysteresisOpsTest.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\UnitTests\HysteresisOpsTest.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\UnitTests\HysteresisOpsTest.cpp:83:1: warning: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects]
+   83 | static HysteresisOpsTest hysteresisOpsTest;
+      | ^
+Found compiler error(s).
+--- File: Plugin\Source\Headless\UnitTests\MixGroupsTest.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\UnitTests\MixGroupsTest.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\UnitTests\MixGroupsTest.cpp:115:1: warning: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects]
+  115 | static MixGroupsTest mixGroupsTest;
+      | ^
+Found compiler error(s).
+--- File: Plugin\Source\Headless\UnitTests\MultiChannelTest.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\UnitTests\MultiChannelTest.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\UnitTests\MultiChannelTest.cpp:84:1: warning: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects]
+   84 | MultiChannelTest multiChannelTest;
+      | ^
+Found compiler error(s).
+--- File: Plugin\Source\Headless\UnitTests\PresetLevelTest.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\UnitTests\PresetLevelTest.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\UnitTests\PresetLevelTest.cpp:58:1: warning: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects]
+   58 | static PresetLevelTest presetLevelTest;
+      | ^
+Found compiler error(s).
+--- File: Plugin\Source\Headless\UnitTests\SpeedTest.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\UnitTests\SpeedTest.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\UnitTests\SpeedTest.cpp:51:1: warning: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects]
+   51 | static SpeedTest speedTest;
+      | ^
+Found compiler error(s).
+--- File: Plugin\Source\Headless\UnitTests\STNTest.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\UnitTests\STNTest.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\UnitTests\STNTest.cpp:119:1: warning: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects]
+  119 | static STNTest stnTest;
+      | ^
+Found compiler error(s).
+--- File: Plugin\Source\Headless\UnitTests\UnitTests.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Headless\UnitTests\UnitTests.cpp.
+Found compiler error(s).
+--- File: Plugin\Source\MixGroups\MixGroupsController.cpp ---
+5 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsController.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsController.cpp:5:1: warning: constructor does not initialize these fields: paramList, uuid, sharedData [cppcoreguidelines-pro-type-member-init]
+    5 | MixGroupsController::MixGroupsController (AudioProcessorValueTreeState& vts,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsController.h:13:7: warning: class 'MixGroupsController' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   13 | class MixGroupsController : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to padding; only needs 1 bytes but is using 8 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'Listener'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 1 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((aligned(1)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((aligned(1)))" to align struct 'Listener' to 1 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: warning: class 'Listener' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   26 |     struct Listener
+      |            ^
+Found compiler error(s).
+--- File: Plugin\Source\MixGroups\MixGroupsSharedData.cpp ---
+5 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsController.h:13:7: warning: class 'MixGroupsController' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   13 | class MixGroupsController : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.cpp:4:1: warning: constructor does not initialize these fields: pluginsInGroup, listeners [cppcoreguidelines-pro-type-member-init]
+    4 | MixGroupsSharedData::MixGroupsSharedData()
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to padding; only needs 1 bytes but is using 8 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'Listener'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 1 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((aligned(1)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((aligned(1)))" to align struct 'Listener' to 1 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\MixGroups\MixGroupsSharedData.h:26:12: warning: class 'Listener' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   26 |     struct Listener
+      |            ^
+Found compiler error(s).
+--- File: Plugin\Source\Presets\PresetManager.cpp ---
+4 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Presets\PresetManager.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Presets\../MixGroups/MixGroupsController.h:13:7: warning: class 'MixGroupsController' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   13 | class MixGroupsController : private AudioProcessorValueTreeState::Listener,
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Presets\../MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to padding; only needs 1 bytes but is using 8 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Presets\../MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'Listener'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Presets\../MixGroups\MixGroupsSharedData.h:26:12: warning: accessing fields in struct 'Listener' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 1 bytes [altera-struct-pack-align]
+   26 |     struct Listener
+      |            ^
+   27 |     {
+   28 |         virtual ~Listener() {}
+   29 |         virtual void mixGroupParamChanged (const String& /*paramID*/, int /*mixGroup*/, float /*value*/, String /*uuid*/) {}
+   30 |     };
+      |      
+      |       __attribute__((aligned(1)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Presets\../MixGroups\MixGroupsSharedData.h:26:12: note: use "__attribute__((aligned(1)))" to align struct 'Listener' to 1 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Presets\../MixGroups\MixGroupsSharedData.h:26:12: warning: class 'Listener' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   26 |     struct Listener
+      |            ^
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Chew\ChewProcessor.cpp ---
+4 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Chew\ChewProcessor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Chew\../BypassProcessor.h:7:7: warning: constructor does not initialize these fields: fadeBuffer [cppcoreguidelines-pro-type-member-init]
+    7 | class BypassProcessor
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Chew\../Degrade/DegradeFilter.h:7:7: warning: class 'DegradeFilter' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DegradeFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Chew\ChewProcessor.cpp:3:1: warning: constructor does not initialize these fields: filt, random [cppcoreguidelines-pro-type-member-init]
+    3 | ChewProcessor::ChewProcessor (AudioProcessorValueTreeState& vts)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Chew\Dropout.h:9:5: warning: constructor does not initialize these fields: mixSmooth, powerSmooth [cppcoreguidelines-pro-type-member-init]
+    9 |     Dropout() {}
+      |     ^
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Compression\CompressionProcessor.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Compression\CompressionProcessor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Compression\../BypassProcessor.h:7:7: warning: constructor does not initialize these fields: fadeBuffer [cppcoreguidelines-pro-type-member-init]
+    7 | class BypassProcessor
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Compression\CompressionProcessor.cpp:3:1: warning: constructor does not initialize these fields: dbPlusSmooth [cppcoreguidelines-pro-type-member-init]
+    3 | CompressionProcessor::CompressionProcessor (AudioProcessorValueTreeState& vts)
+      | ^
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Degrade\DegradeProcessor.cpp ---
+5 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Degrade\DegradeProcessor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Degrade\../BypassProcessor.h:7:7: warning: constructor does not initialize these fields: fadeBuffer [cppcoreguidelines-pro-type-member-init]
+    7 | class BypassProcessor
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Degrade\DegradeFilter.h:7:7: warning: class 'DegradeFilter' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DegradeFilter
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Degrade\DegradeNoise.h:7:7: warning: constructor does not initialize these fields: random [cppcoreguidelines-pro-type-member-init]
+    7 | class DegradeNoise
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Degrade\DegradeNoise.h:7:7: warning: class 'DegradeNoise' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Degrade\DegradeProcessor.cpp:3:1: warning: constructor does not initialize these fields: filterProc, noiseBuffer, noiseProc, levelBuffer, levelDetector, random [cppcoreguidelines-pro-type-member-init]
+    3 | DegradeProcessor::DegradeProcessor (AudioProcessorValueTreeState& vts)
+      | ^
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Hysteresis\HysteresisProcessing.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisProcessing.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisOps.h:12:8: warning: constructor does not initialize these fields: Q, M_diff, L_prime, kap1, f1Denom, f1, f2, f3, nearZero, oneOverQ, oneOverQSq, oneOverQCubed, cothSq, oneOverF3, oneOverF1Denom [cppcoreguidelines-pro-type-member-init]
+   12 | struct HysteresisState
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisProcessing.h:7:6: warning: enum 'SolverType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+    7 | enum SolverType
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisProcessing.h:22:7: warning: class 'HysteresisProcessing' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   22 | class HysteresisProcessing
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisSTN.h:15:7: warning: class 'HysteresisSTN' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   15 | class HysteresisSTN
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisSTN.h:32:5: warning: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisSTN.h:32:5)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   32 |     enum
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\STNModel.h:11:7: warning: class 'STNModel' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   11 | class STNModel
+      |       ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Hysteresis\HysteresisProcessor.cpp ---
+11 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisProcessor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\../BypassProcessor.h:7:7: warning: constructor does not initialize these fields: fadeBuffer [cppcoreguidelines-pro-type-member-init]
+    7 | class BypassProcessor
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\DCBlocker.h:7:7: warning: class 'DCBlocker' defines a move constructor and a move assignment operator but does not define a destructor, a copy constructor or a copy assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DCBlocker
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisOps.h:12:8: warning: constructor does not initialize these fields: Q, M_diff, L_prime, kap1, f1Denom, f1, f2, f3, nearZero, oneOverQ, oneOverQSq, oneOverQCubed, cothSq, oneOverF3, oneOverF1Denom [cppcoreguidelines-pro-type-member-init]
+   12 | struct HysteresisState
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisProcessing.h:7:6: warning: enum 'SolverType' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+    7 | enum SolverType
+      |      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisProcessing.h:22:7: warning: class 'HysteresisProcessing' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   22 | class HysteresisProcessing
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisProcessor.cpp:5:1: warning: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisProcessor.cpp:5:1)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint16_t' (2 bytes) as the base type to reduce its size [performance-enum-size]
+    5 | enum
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisProcessor.cpp:45:1: warning: constructor does not initialize these fields: drive, width, sat, makeup, osManager, hProcs, dcBlocker, biasAngle, doubleBuffer, interleavedBlock, zeroBlock, interleavedBlockData, zeroData, channelPointers [cppcoreguidelines-pro-type-member-init]
+   45 | HysteresisProcessor::HysteresisProcessor (AudioProcessorValueTreeState& vts) : osManager (vts)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisSTN.h:15:7: warning: class 'HysteresisSTN' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   15 | class HysteresisSTN
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisSTN.h:32:5: warning: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisSTN.h:32:5)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   32 |     enum
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\STNModel.h:11:7: warning: class 'STNModel' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   11 | class STNModel
+      |       ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Hysteresis\HysteresisSTN.cpp ---
+199 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisSTN.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisSTN.h:15:7: warning: class 'HysteresisSTN' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   15 | class HysteresisSTN
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisSTN.h:32:5: warning: enum '(unnamed enum at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\HysteresisSTN.h:32:5)' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   32 |     enum
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\STNModel.h:11:7: warning: class 'STNModel' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   11 | class STNModel
+      |       ^
+Suppressed 196 warnings (196 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Hysteresis\STNModel.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\STNModel.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\STNModel.h:11:7: warning: class 'STNModel' defines a move constructor but does not define a destructor, a copy constructor, a copy assignment operator or a move assignment operator [cppcoreguidelines-special-member-functions]
+   11 | class STNModel
+      |       ^
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Hysteresis\ToneControl.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Hysteresis\ToneControl.cpp.
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Input_Filters\InputFilters.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Input_Filters\InputFilters.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Input_Filters\../BypassProcessor.h:7:7: warning: constructor does not initialize these fields: fadeBuffer [cppcoreguidelines-pro-type-member-init]
+    7 | class BypassProcessor
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Input_Filters\InputFilters.cpp:9:1: warning: constructor does not initialize these fields: lowCutBuffer, highCutBuffer, makeupBuffer [cppcoreguidelines-pro-type-member-init]
+    9 | InputFilters::InputFilters (AudioProcessorValueTreeState& vts)
+      | ^
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Loss_Effects\AzimuthProc.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Loss_Effects\AzimuthProc.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Loss_Effects\AzimuthProc.h:6:7: warning: constructor does not initialize these fields: delays, delaySampSmooth [cppcoreguidelines-pro-type-member-init]
+    6 | class AzimuthProc
+      |       ^
+    7 | {
+    8 | public:
+    9 |     AzimuthProc() = default;
+   10 | 
+   11 |     void prepare (double sampleRate, int samplesPerBlock);
+   12 |     void setAzimuthAngle (float angleDeg, float tapeSpeedIps);
+   13 |     void processBlock (AudioBuffer<float>& buffer);
+   14 | 
+   15 | private:
+   16 |     using ADelayLine = dsp::DelayLine<float, dsp::DelayLineInterpolationTypes::Lagrange3rd>;
+   17 |     std::unique_ptr<ADelayLine> delays[2];
+      |                                          
+      |                                          {}
+   18 |     SmoothedValue<float, ValueSmoothingTypes::Linear> delaySampSmooth[2];
+      |                                                                         
+      |                                                                         {}
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Loss_Effects\LossFilter.cpp ---
+4 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Loss_Effects\LossFilter.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Loss_Effects\../BypassProcessor.h:7:7: warning: constructor does not initialize these fields: fadeBuffer [cppcoreguidelines-pro-type-member-init]
+    7 | class BypassProcessor
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Loss_Effects\AzimuthProc.h:6:7: warning: constructor does not initialize these fields: delays, delaySampSmooth [cppcoreguidelines-pro-type-member-init]
+    6 | class AzimuthProc
+      |       ^
+    7 | {
+    8 | public:
+    9 |     AzimuthProc() = default;
+   10 | 
+   11 |     void prepare (double sampleRate, int samplesPerBlock);
+   12 |     void setAzimuthAngle (float angleDeg, float tapeSpeedIps);
+   13 |     void processBlock (AudioBuffer<float>& buffer);
+   14 | 
+   15 | private:
+   16 |     using ADelayLine = dsp::DelayLine<float, dsp::DelayLineInterpolationTypes::Lagrange3rd>;
+   17 |     std::unique_ptr<ADelayLine> delays[2];
+      |                                          
+      |                                          {}
+   18 |     SmoothedValue<float, ValueSmoothingTypes::Linear> delaySampSmooth[2];
+      |                                                                         
+      |                                                                         {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Loss_Effects\LossFilter.cpp:3:1: warning: constructor does not initialize these fields: bumpFilter, fadeBuffer, currentCoefs, Hcoefs [cppcoreguidelines-pro-type-member-init]
+    3 | LossFilter::LossFilter (AudioProcessorValueTreeState& vts, int order) : order (order)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Loss_Effects\LossFilter.h:7:7: warning: class 'LossFilter' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class LossFilter
+      |       ^
+Found compiler error(s).
+--- File: Plugin\Source\Processors\MidSide\MidSideProcessor.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\MidSide\MidSideProcessor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\MidSide\MidSideProcessor.cpp:8:1: warning: constructor does not initialize these fields: fadeSmooth, inBalanceGain, outBalanceGain [cppcoreguidelines-pro-type-member-init]
+    8 | MidSideProcessor::MidSideProcessor (AudioProcessorValueTreeState& vts)
+      | ^
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Timing_Effects\FlutterProcess.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\FlutterProcess.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\FlutterProcess.h:6:7: warning: constructor does not initialize these fields: phase1, phase2, phase3, depthSlew, flutterBuffer, flutterPtrs [cppcoreguidelines-pro-type-member-init]
+    6 | class FlutterProcess
+      |       ^
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Timing_Effects\WowFlutterProcessor.cpp ---
+8 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\WowFlutterProcessor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\../../GUI/Visualizers/LightMeter.h:10:5: warning: constructor does not initialize these fields: rms [cppcoreguidelines-pro-type-member-init]
+   10 |     LightMeter() { rms = 0.0f; }
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\../BypassProcessor.h:7:7: warning: constructor does not initialize these fields: fadeBuffer [cppcoreguidelines-pro-type-member-init]
+    7 | class BypassProcessor
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\../Hysteresis/DCBlocker.h:7:7: warning: class 'DCBlocker' defines a move constructor and a move assignment operator but does not define a destructor, a copy constructor or a copy assignment operator [cppcoreguidelines-special-member-functions]
+    7 | class DCBlocker
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\FlutterProcess.h:6:7: warning: constructor does not initialize these fields: phase1, phase2, phase3, depthSlew, flutterBuffer, flutterPtrs [cppcoreguidelines-pro-type-member-init]
+    6 | class FlutterProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\OHProcess.h:11:7: warning: constructor does not initialize these fields: y, noiseGen, noiseBuffer, lpf [cppcoreguidelines-pro-type-member-init]
+   11 | class OHProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\WowFlutterProcessor.cpp:4:1: warning: constructor does not initialize these fields: dcBlocker [cppcoreguidelines-pro-type-member-init]
+    4 | WowFlutterProcessor::WowFlutterProcessor (AudioProcessorValueTreeState& vts)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\WowProcess.h:7:7: warning: constructor does not initialize these fields: phase, depthSlew, wowBuffer, driftRand [cppcoreguidelines-pro-type-member-init]
+    7 | class WowProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\WowProcess.h:7:7: warning: class 'WowProcess' defines a destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+Found compiler error(s).
+--- File: Plugin\Source\Processors\Timing_Effects\WowProcess.cpp ---
+3 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\WowProcess.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\OHProcess.h:11:7: warning: constructor does not initialize these fields: y, noiseGen, noiseBuffer, lpf [cppcoreguidelines-pro-type-member-init]
+   11 | class OHProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\WowProcess.h:7:7: warning: constructor does not initialize these fields: phase, depthSlew, wowBuffer, driftRand [cppcoreguidelines-pro-type-member-init]
+    7 | class WowProcess
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\AnalogTapeModel\Plugin\Source\Processors\Timing_Effects\WowProcess.h:7:7: warning: class 'WowProcess' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+Found compiler error(s).

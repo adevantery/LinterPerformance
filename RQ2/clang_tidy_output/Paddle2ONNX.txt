@@ -1,0 +1,1062 @@
+=== clang-tidy run for Paddle2ONNX ===
+
+--- File: paddle2onnx\converter.cc ---
+742 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\converter.cc.
+Suppressed 742 warnings (742 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\cpp2py_export.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\cpp2py_export.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\onnx_reader.cc ---
+805 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\onnx_reader.cc.
+Suppressed 805 warnings (805 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\paddle_reader.cc ---
+805 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\paddle_reader.cc.
+Suppressed 805 warnings (805 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\exporter.cc ---
+540 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\exporter.cc.
+Suppressed 540 warnings (540 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\loop.cc ---
+
+
+--- File: paddle2onnx\mapper\onnx_helper.cc ---
+724 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:108:47: error: repeated branch body in conditional chain [bugprone-branch-clone,-warnings-as-errors]
+  108 |   if (paddle_dtype == P2ODataType::UNDEFINED) {
+      |                                               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:110:4: note: end of the original
+  110 |   } else if (paddle_dtype == P2ODataType::BOOL) {
+      |    ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:110:49: note: clone 1 starts here
+  110 |   } else if (paddle_dtype == P2ODataType::BOOL) {
+      |                                                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:112:49: note: clone 2 starts here
+  112 |   } else if (paddle_dtype == P2ODataType::INT8) {
+      |                                                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:114:50: note: clone 3 starts here
+  114 |   } else if (paddle_dtype == P2ODataType::INT16) {
+      |                                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:116:50: note: clone 4 starts here
+  116 |   } else if (paddle_dtype == P2ODataType::INT32) {
+      |                                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:118:50: note: clone 5 starts here
+  118 |   } else if (paddle_dtype == P2ODataType::INT64) {
+      |                                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:120:49: note: clone 6 starts here
+  120 |   } else if (paddle_dtype == P2ODataType::FP16) {
+      |                                                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:122:49: note: clone 7 starts here
+  122 |   } else if (paddle_dtype == P2ODataType::FP32) {
+      |                                                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:124:49: note: clone 8 starts here
+  124 |   } else if (paddle_dtype == P2ODataType::FP64) {
+      |                                                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:126:50: note: clone 9 starts here
+  126 |   } else if (paddle_dtype == P2ODataType::UINT8) {
+      |                                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:128:49: note: clone 10 starts here
+  128 |   } else if (paddle_dtype == P2ODataType::BF16) {
+      |                                                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:130:54: note: clone 11 starts here
+  130 |   } else if (paddle_dtype == P2ODataType::COMPLEX64) {
+      |                                                      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:132:55: note: clone 12 starts here
+  132 |   } else if (paddle_dtype == P2ODataType::COMPLEX128) {
+      |                                                       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:134:57: note: clone 13 starts here
+  134 |   } else if (paddle_dtype == P2ODataType::FLOAT8E4M3FN) {
+      |                                                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\onnx_helper.cc:136:55: note: clone 14 starts here
+  136 |   } else if (paddle_dtype == P2ODataType::FLOAT8E5M2) {
+      |                                                       ^
+Suppressed 723 warnings (723 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: paddle2onnx\mapper\select_input.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\select_input.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\while.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\while.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\activation\activation.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\activation\activation.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\activation\cosh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\activation\cosh.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\activation\hardtanh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\activation\hardtanh.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\activation\hard_shrink.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\activation\hard_shrink.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\activation\hard_sigmoid.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\activation\hard_sigmoid.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\activation\hard_swish.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\activation\hard_swish.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\activation\relu6.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\activation\relu6.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\activation\sigmoid.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\activation\sigmoid.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\activation\sign.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\activation\sign.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\activation\sinh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\activation\sinh.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\activation\swish.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\activation\swish.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\debug\print.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\debug\print.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\detection\multiclass_nms.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\detection\multiclass_nms.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\detection\roi_align.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\detection\roi_align.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\detection\yolo_box.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\detection\yolo_box.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\affine_channel.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\affine_channel.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\batch_norm.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\batch_norm.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\conv2d.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\conv2d.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\conv2d_transpose.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\conv2d_transpose.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\conv3d.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\conv3d.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\conv3d_transpose.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\conv3d_transpose.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\data_norm.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\data_norm.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\deform_conv2d.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\deform_conv2d.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\dropout.cc ---
+550 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\dropout.cc.
+Suppressed 550 warnings (550 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\group_norm.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\group_norm.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\instance_norm.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\instance_norm.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\interpolate.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\interpolate.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\layer_norm.cc ---
+579 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\layer_norm.cc.
+Suppressed 579 warnings (579 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\norm.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\norm.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\pad.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\pad.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\pad3d.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\pad3d.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\pool2d.cc ---
+577 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\pool2d.cc.
+Suppressed 577 warnings (577 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\pool3d.cc ---
+577 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\pool3d.cc.
+Suppressed 577 warnings (577 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\rnn.cc ---
+60 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\rnn.cc.
+Suppressed 60 warnings (60 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\shape.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\shape.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\softmax_with_cross_entropy.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\softmax_with_cross_entropy.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\nn\unfold.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\nn\unfold.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\quantize\base_quantize_processor.cc ---
+552 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\quantize\base_quantize_processor.cc.
+Suppressed 552 warnings (552 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\quantize\dequantize_linear.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\quantize\dequantize_linear.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\quantize\ort_quantize_processor.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\quantize\ort_quantize_processor.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\quantize\other_quantize_processor.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\quantize\other_quantize_processor.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\quantize\quantize_linear.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\quantize\quantize_linear.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\quantize\rknn_quantize_processor.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\quantize\rknn_quantize_processor.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\quantize\tensorrt_quantize_processor.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\quantize\tensorrt_quantize_processor.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\abs.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\abs.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\add_n.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\add_n.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\argmax.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\argmax.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\argmin.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\argmin.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\argsort.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\argsort.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\array_to_tensor.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\array_to_tensor.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\assign.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\assign.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\assign_out.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\assign_out.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\assign_value.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\assign_value.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\atan2.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\atan2.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\bitwise.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\bitwise.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\bmm.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\bmm.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\builtin_combine.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\builtin_combine.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\builtin_slice.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\builtin_slice.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\builtin_split.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\builtin_split.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\cast.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\cast.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\clip.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\clip.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\concat.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\concat.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\cumsum.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\cumsum.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\dist.cc ---
+550 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\dist.cc.
+Suppressed 550 warnings (550 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\dot.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\dot.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\einsum.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\einsum.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\elementwise.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\elementwise.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\elementwise_add.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\elementwise_add.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\elementwise_mul.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\elementwise_mul.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\empty.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\empty.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\equal.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\equal.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\expand.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\expand.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\expand_as.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\expand_as.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\expand_v2.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\expand_v2.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\eye.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\eye.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\fft_r2c.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\fft_r2c.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\fill_constant.cc ---
+733 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\fill_constant.cc.
+Suppressed 733 warnings (733 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\fill_constant_batch_size_like.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\fill_constant_batch_size_like.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\fill_like.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\fill_like.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\flatten.cc ---
+550 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\flatten.cc.
+Suppressed 550 warnings (550 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\flatten2.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\flatten2.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\flip.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\flip.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\full.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\full.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\full_int_array.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\full_int_array.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\full_like.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\full_like.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\full_with_tensor.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\full_with_tensor.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\gather.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\gather.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\gather_nd.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\gather_nd.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\gaussian_random.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\gaussian_random.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\greater_equal.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\greater_equal.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\greater_than.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\greater_than.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\grid_sampler.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\grid_sampler.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\index_sample.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\index_sample.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\index_select.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\index_select.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\isfinite.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\isfinite.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\isinf.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\isinf.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\isnan.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\isnan.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\less_equal.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\less_equal.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\less_than.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\less_than.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\linspace.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\linspace.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\logical_not.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\logical_not.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\logical_op.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\logical_op.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\lookup_table.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\lookup_table.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\masked_select.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\masked_select.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\matmul.cc ---
+60 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\matmul.cc.
+Suppressed 60 warnings (60 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\matmul_v2.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\matmul_v2.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\mean.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\mean.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\meshgrid.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\meshgrid.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\mul.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\mul.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\multinomial.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\multinomial.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\mv.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\mv.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\nonzero.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\nonzero.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\not_equal.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\not_equal.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\one_hot_v2.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\one_hot_v2.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\partial_ops.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\partial_ops.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\pir_select_input.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\pir_select_input.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\pixel_shuffle.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\pixel_shuffle.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\pow.cc ---
+561 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\pow.cc.
+Suppressed 561 warnings (561 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\put_along_axis.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\put_along_axis.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\p_norm.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\p_norm.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\range.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\range.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\reduce_logsumexp.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\reduce_logsumexp.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\reduce_max.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\reduce_max.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\reduce_mean.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\reduce_mean.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\reduce_min.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\reduce_min.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\reduce_prod.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\reduce_prod.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\reduce_sum.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\reduce_sum.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\repeat_interleave.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\repeat_interleave.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\reshape2.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\reshape2.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\roll.cc ---
+428 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\roll.cc.
+Suppressed 428 warnings (428 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\scale.cc ---
+550 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\scale.cc.
+Suppressed 550 warnings (550 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\scatter.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\scatter.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\scatter_nd_add.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\scatter_nd_add.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\set_value.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\set_value.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\share_data.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\share_data.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\slice.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\slice.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\split.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\split.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\squeeze2.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\squeeze2.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\stack.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\stack.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\take_along_axis.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\take_along_axis.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\temporal_shift.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\temporal_shift.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\tensor_array.cc ---
+729 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\tensor_array.cc.
+Suppressed 729 warnings (729 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\tile.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\tile.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\top_k.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\top_k.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\top_k_v2.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\top_k_v2.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\transpose2.cc ---
+575 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\transpose2.cc.
+Suppressed 575 warnings (575 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\tril_triu.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\tril_triu.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\unbind.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\unbind.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\uniform.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\uniform.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\unique.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\unique.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\unsqueeze2.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\unsqueeze2.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\unstack.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\unstack.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\mapper\tensor\where.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\mapper\tensor\where.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\optimizer\convert_fp32_to_fp16.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\optimizer\convert_fp32_to_fp16.cc.
+Found compiler error(s).
+
+--- File: paddle2onnx\optimizer\paddle2onnx_optimizer.cc ---
+723 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\optimizer\paddle2onnx_optimizer.cc.
+Suppressed 723 warnings (723 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\parser\parser.cc ---
+743 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\parser.cc.
+Suppressed 743 warnings (743 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: paddle2onnx\parser\pir_parser.cc ---
+622 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:40:39: error: repeated branch body in conditional chain [bugprone-branch-clone,-warnings-as-errors]
+   40 |   if (dtype.isa<pir::BFloat16Type>()) {
+      |                                       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:42:4: note: end of the original
+   42 |   } else if (dtype.isa<pir::Float16Type>()) {
+      |    ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:42:45: note: clone 1 starts here
+   42 |   } else if (dtype.isa<pir::Float16Type>()) {
+      |                                             ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:44:45: note: clone 2 starts here
+   44 |   } else if (dtype.isa<pir::Float32Type>()) {
+      |                                             ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:46:45: note: clone 3 starts here
+   46 |   } else if (dtype.isa<pir::Float64Type>()) {
+      |                                             ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:48:43: note: clone 4 starts here
+   48 |   } else if (dtype.isa<pir::UInt8Type>()) {
+      |                                           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:50:42: note: clone 5 starts here
+   50 |   } else if (dtype.isa<pir::Int8Type>()) {
+      |                                          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:52:43: note: clone 6 starts here
+   52 |   } else if (dtype.isa<pir::Int16Type>()) {
+      |                                           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:54:43: note: clone 7 starts here
+   54 |   } else if (dtype.isa<pir::Int32Type>()) {
+      |                                           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:56:43: note: clone 8 starts here
+   56 |   } else if (dtype.isa<pir::Int64Type>()) {
+      |                                           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:58:43: note: clone 9 starts here
+   58 |   } else if (dtype.isa<pir::IndexType>()) {
+      |                                           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:60:42: note: clone 10 starts here
+   60 |   } else if (dtype.isa<pir::BoolType>()) {
+      |                                          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:62:47: note: clone 11 starts here
+   62 |   } else if (dtype.isa<pir::Complex64Type>()) {
+      |                                               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:64:48: note: clone 12 starts here
+   64 |   } else if (dtype.isa<pir::Complex128Type>()) {
+      |                                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:66:50: note: clone 13 starts here
+   66 |   } else if (dtype.isa<pir::Float8E4M3FNType>()) {
+      |                                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:68:48: note: clone 14 starts here
+   68 |   } else if (dtype.isa<pir::Float8E5M2Type>()) {
+      |                                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\pir_parser.cc:70:10: note: clone 15 starts here
+   70 |   } else {
+      |          ^
+Suppressed 621 warnings (621 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: paddle2onnx\parser\tensor_utils.cc ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\tensor_utils.cc.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\tensor_utils.cc:39:80: error: repeated branch body in conditional chain [bugprone-branch-clone,-warnings-as-errors]
+   39 |   } else if (paddle_dtype == paddle2onnx::framework::proto::VarType_Type_INT8) {
+      |                                                                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\tensor_utils.cc:41:4: note: end of the original
+   41 |   } else if (paddle_dtype ==
+      |    ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\tensor_utils.cc:42:65: note: clone 1 starts here
+   42 |              paddle2onnx::framework::proto::VarType_Type_INT16) {
+      |                                                                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\tensor_utils.cc:45:65: note: clone 2 starts here
+   45 |              paddle2onnx::framework::proto::VarType_Type_INT32) {
+      |                                                                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\tensor_utils.cc:48:65: note: clone 3 starts here
+   48 |              paddle2onnx::framework::proto::VarType_Type_INT64) {
+      |                                                                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\tensor_utils.cc:52:80: note: clone 4 starts here
+   52 |   } else if (paddle_dtype == paddle2onnx::framework::proto::VarType_Type_FP16) {
+      |                                                                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\tensor_utils.cc:57:65: note: clone 5 starts here
+   57 |              paddle2onnx::framework::proto::VarType_Type_UINT8) {
+      |                                                                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\tensor_utils.cc:59:80: note: clone 6 starts here
+   59 |   } else if (paddle_dtype == paddle2onnx::framework::proto::VarType_Type_BF16) {
+      |                                                                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\Paddle2ONNX\paddle2onnx\parser\tensor_utils.cc:67:10: note: clone 7 starts here
+   67 |   } else {
+      |          ^
+1 warning treated as error

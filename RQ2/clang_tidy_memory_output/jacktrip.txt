@@ -1,0 +1,938 @@
+=== clang-tidy MEMORY CHECKS for jacktrip ===
+Using config: memory_clang_tidy\jacktrip__.clang-tidy.yaml
+
+
+--- File: documentation\documentation.cpp ---
+
+--- File: externals\oscpp\test\oscpp_autocheck.cpp ---
+100 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\externals\oscpp\test\oscpp_autocheck.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\externals\oscpp\test\oscpp_autocheck.cpp:12:7: warning: class 'Value' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   12 | class Value
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\externals\oscpp\test\oscpp_autocheck.cpp:64:10: warning: enum 'Type' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+   64 |     enum Type
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\externals\oscpp\test\oscpp_autocheck.cpp:116:10: warning: enum 'Type' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint8_t' (1 byte) as the base type to reduce its size [performance-enum-size]
+  116 |     enum Type
+      |          ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\externals\oscpp\test\oscpp_autocheck.cpp:160:5: warning: constructor does not initialize these fields: m_packets [cppcoreguidelines-pro-type-member-init]
+  160 |     Bundle(uint64_t time, List<Packet> packets)
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\externals\oscpp\test\oscpp_autocheck.cpp:208:5: warning: constructor does not initialize these fields: m_args [cppcoreguidelines-pro-type-member-init]
+  208 |     Message(std::string address, List<Argument> args)
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\externals\oscpp\test\oscpp_autocheck.cpp:352:7: warning: class 'Blob' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+  352 | class Blob : public Argument
+      |       ^
+Suppressed 94 warnings (94 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: faust-src\faust2header.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\faust-src\faust2header.cpp.
+Found compiler error(s).
+--- File: faust-src\minimal.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\faust-src\minimal.cpp.
+Found compiler error(s).
+--- File: src\Analyzer.cpp ---
+173 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Analyzer.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Analyzer.cpp:46:1: warning: constructor does not initialize these fields: Q_OBJECT, fs, mTimer, mPushBuffer, mPullBuffer, mCurrentSpectra, mCurrentNorms,  [cppcoreguidelines-pro-type-member-init]
+   46 | Analyzer::Analyzer(int numchans, bool verboseFlag)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Analyzer.cpp:57:5: warning: 'mSpectra' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+   47 |     : mNumChannels(numchans), mCircularBufferPtr(nullptr)
+      |                                                          
+      |                                                          , mSpectra(new float*[mNumSpectra])
+   48 | {
+   49 |     setVerbose(verboseFlag);
+   50 | 
+   51 |     // size full spectra
+   52 |     mCurrentNorms.resize(mFftSize);
+   53 |     mCurrentSpectra.resize(mFftSize);
+   54 | 
+   55 |     // allocate buffers for holding on to past spectra
+   56 |     int nPositiveFreqs    = 0.5 * mFftSize + 1;
+   57 |     mSpectra              = new float*[mNumSpectra];
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Analyzer.cpp:58:5: warning: 'mSpectraDifferentials' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+   47 |     : mNumChannels(numchans), mCircularBufferPtr(nullptr)
+      |                                                          
+      |                                                          , mSpectraDifferentials(new float*[mNumSpectra])
+   48 | {
+   49 |     setVerbose(verboseFlag);
+   50 | 
+   51 |     // size full spectra
+   52 |     mCurrentNorms.resize(mFftSize);
+   53 |     mCurrentSpectra.resize(mFftSize);
+   54 | 
+   55 |     // allocate buffers for holding on to past spectra
+   56 |     int nPositiveFreqs    = 0.5 * mFftSize + 1;
+   57 |     mSpectra              = new float*[mNumSpectra];
+   58 |     mSpectraDifferentials = new float*[mNumSpectra];
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Suppressed 170 warnings (170 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\AudioBridgeProcessor.cpp ---
+101 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioBridgeProcessor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioBridgeProcessor.cpp:71:1: warning: constructor does not initialize these fields: mSocketPtr [cppcoreguidelines-pro-type-member-init]
+   71 | AudioBridgeProcessor::AudioBridgeProcessor() {}
+      | ^
+Suppressed 100 warnings (100 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\AudioInterface.cpp ---
+236 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioInterface.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioInterface.cpp:58:1: warning: constructor does not initialize these fields: mInputChans, mOutputChans, mDeviceID, mSizeInBytesPerChannel, mProcessPluginsFromNetwork, mProcessPluginsToNetwork, mProcessPluginsToMonitor, mAudioSockets, mInProcessBuffer, mOutProcessBuffer, mHighLatencyFlag [cppcoreguidelines-pro-type-member-init]
+   58 | AudioInterface::AudioInterface(QVarLengthArray<int> InputChans,
+      | ^
+Suppressed 235 warnings (235 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\AudioSocket.cpp ---
+189 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioSocket.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioSocket.cpp:51:1: warning: constructor does not initialize these fields: Q_OBJECT, mSendBuffer [cppcoreguidelines-pro-type-member-init]
+   51 | ToAudioSocketPlugin::ToAudioSocketPlugin(AudioSocketQueueT& sendQueue,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioSocket.cpp:132:1: warning: constructor does not initialize these fields: Q_OBJECT, mRecvBuffer [cppcoreguidelines-pro-type-member-init]
+  132 | FromAudioSocketPlugin::FromAudioSocketPlugin(AudioSocketQueueT& sendQueue,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioSocket.cpp:142:5: warning: 'mExtraSamples' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+  138 |     , mPassthrough(passthrough)
+      |       mExtraSamples(new float*[AudioSocketNumChannels]), 
+  139 | {
+  140 |     mRecvBuffer.resize(AudioSocketMaxSamplesPerBlock * BytesForFullSample
+  141 |                        + BytesPerSample);
+  142 |     mExtraSamples = new float*[AudioSocketNumChannels];
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioSocket.cpp:296:1: warning: constructor does not initialize these fields: Q_OBJECT, mSocketPtr, mSendBuffer, mRecvBuffer, mPopBuffer [cppcoreguidelines-pro-type-member-init]
+  296 | AudioSocketWorker::AudioSocketWorker(AudioSocketQueueT& sendQueue,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioSocket.cpp:309:1: warning: constructor does not initialize these fields: Q_OBJECT, mSocketPtr, mSendBuffer, mRecvBuffer, mPopBuffer [cppcoreguidelines-pro-type-member-init]
+  309 | AudioSocketWorker::AudioSocketWorker(AudioSocketQueueT& sendQueue,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioSocket.cpp:593:1: warning: constructor does not initialize these fields: mToAudioSocketPluginPtr, mFromAudioSocketPluginPtr, mWorkerPtr [cppcoreguidelines-pro-type-member-init]
+  593 | AudioSocket::AudioSocket(bool retryConnection)
+      | ^
+Suppressed 183 warnings (183 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\AudioTester.cpp ---
+197 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\AudioTester.cpp.
+Suppressed 197 warnings (197 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\Auth.cpp ---
+160 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Auth.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Auth.cpp:47:1: warning: constructor does not initialize these fields: Q_OBJECT, , m_days, m_passwordTable, m_timesTable, m_authFileName, m_authFileWatcher [cppcoreguidelines-pro-type-member-init]
+   47 | Auth::Auth(const QString& fileName, bool monitorChanges, QObject* parent)
+      | ^
+Suppressed 159 warnings (159 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\Compressor.cpp ---
+297 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Compressor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Compressor.cpp:43:1: warning: constructor does not initialize these fields: fs, compressorP, compressorUIP [cppcoreguidelines-pro-type-member-init]
+   43 | Compressor::Compressor(int numchans,  // xtor
+      | ^
+Suppressed 296 warnings (296 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\DataProtocol.cpp ---
+232 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\DataProtocol.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\DataProtocol.cpp:52:1: warning: constructor does not initialize these fields: Q_OBJECT, , mHasPeerAddress, mMutex, mThreadHasStarted, mLocalPort, mPeerPort, mLocalIPv4Addr, mPeerIPv4Addr, mAudioPacketSize [cppcoreguidelines-pro-type-member-init]
+   52 | DataProtocol::DataProtocol(JackTrip* jacktrip, const runModeT runmode, int /*bind_port*/,
+      | ^
+Suppressed 231 warnings (231 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\JackAudioInterface.cpp ---
+239 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JackAudioInterface.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JackAudioInterface.cpp:64:1: warning: constructor does not initialize these fields: mNumFrames, mClient, mClientName, mAssignedClientName, mInPorts, mOutPorts, mBroadcastPorts, mInBuffer, mOutBuffer, mBroadcastBuffer [cppcoreguidelines-pro-type-member-init]
+   64 | JackAudioInterface::JackAudioInterface(
+      | ^
+Suppressed 238 warnings (238 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\JackTrip.cpp ---
+282 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JackTrip.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JackTrip.cpp:84:1: warning: constructor does not initialize these fields: Q_OBJECT, , , , mPeerAddress, mUsername, mPassword, mJackClientName, mRemoteClientName, mHubConnectionModeT, mProcessPluginsFromNetwork, mProcessPluginsToNetwork, mProcessPluginsToMonitor, mTimeoutTimer, mRetryTimer, mTcpClient, mUdpSockTemp, mTimerMutex, mIOStatStream, mAudioTesterP [cppcoreguidelines-pro-type-member-init]
+   84 | JackTrip::JackTrip(jacktripModeT JacktripMode, dataProtocolT DataProtocolType,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JackTrip.cpp:702:5: warning: uninitialized record type: 'pkt_stat' [cppcoreguidelines-pro-type-member-init]
+  702 |     DataProtocol::PktStat pkt_stat;
+      |     ^                             
+      |                                   {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JackTrip.cpp:707:5: warning: uninitialized record type: 'recv_io_stat' [cppcoreguidelines-pro-type-member-init]
+  707 |     RingBuffer::IOStat recv_io_stat;
+      |     ^                              
+      |                                    {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JackTrip.cpp:711:5: warning: uninitialized record type: 'send_io_stat' [cppcoreguidelines-pro-type-member-init]
+  711 |     RingBuffer::IOStat send_io_stat;
+      |     ^                              
+      |                                    {}
+Suppressed 278 warnings (278 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\JackTripWorker.cpp ---
+263 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JackTripWorker.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JackTripWorker.cpp:59:1: warning: constructor does not initialize these fields: Q_OBJECT, , , mUdpSockTemp, mTimeoutTimer, mElapsedTime, mJackTrip, mClientAddress, mServerPort, mClientPort, mClientName, mAssignedClientName, mMutex, mIOStatStream [cppcoreguidelines-pro-type-member-init]
+   59 | JackTripWorker::JackTripWorker(UdpHubListener* udphublistener, int BufferQueueLength,
+      | ^
+Suppressed 262 warnings (262 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\jacktrip_globals.cpp ---
+165 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\jacktrip_globals.cpp.
+Suppressed 165 warnings (165 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\JitterBuffer.cpp ---
+233 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JitterBuffer.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JitterBuffer.cpp:50:1: warning: constructor does not initialize these fields: mJackTrip [cppcoreguidelines-pro-type-member-init]
+   50 | JitterBuffer::JitterBuffer(int buf_samples, int qlen, int sample_rate, int strategy,
+      | ^
+Suppressed 232 warnings (232 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\JMess.cpp ---
+233 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JMess.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\JMess.cpp:50:1: warning: constructor does not initialize these fields: mClient, mStatus [cppcoreguidelines-pro-type-member-init]
+   50 | JMess::JMess()
+      | ^
+Suppressed 232 warnings (232 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\Limiter.cpp ---
+294 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Limiter.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Limiter.cpp:45:1: warning: constructor does not initialize these fields: fs, limiterP, limiterUIP [cppcoreguidelines-pro-type-member-init]
+   45 | Limiter::Limiter(int numchans, int numclients, bool verboseFlag)
+      | ^
+Suppressed 293 warnings (293 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\LoopBack.cpp ---
+162 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\LoopBack.cpp.
+Suppressed 162 warnings (162 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\main.cpp ---
+262 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\main.cpp.
+Suppressed 262 warnings (262 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\Meter.cpp ---
+288 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Meter.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Meter.cpp:49:1: warning: constructor does not initialize these fields: Q_OBJECT, fs, meterP, mTimer, ,  [cppcoreguidelines-pro-type-member-init]
+   49 | Meter::Meter(int numchans, bool verboseFlag)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Meter.cpp:53:5: warning: 'mValues' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+   50 |     : mNumChannels(std::min(numchans, kMaxNumChannels))
+      |                                                        
+      |                                                        , mValues(new float[kMaxNumChannels])
+   51 | {
+   52 |     setVerbose(verboseFlag);
+   53 |     mValues    = new float[kMaxNumChannels];
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Meter.cpp:54:5: warning: 'mOutValues' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+   50 |     : mNumChannels(std::min(numchans, kMaxNumChannels))
+      |                                                        
+      |                                                        , mOutValues(new float[kMaxNumChannels])
+   51 | {
+   52 |     setVerbose(verboseFlag);
+   53 |     mValues    = new float[kMaxNumChannels];
+   54 |     mOutValues = new float[kMaxNumChannels];
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Suppressed 285 warnings (285 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\Monitor.cpp ---
+285 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Monitor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Monitor.cpp:46:1: warning: constructor does not initialize these fields: Q_OBJECT, , monitorP, monitorUIP, fs [cppcoreguidelines-pro-type-member-init]
+   46 | Monitor::Monitor(int numchans, bool verboseFlag) : mNumChannels(numchans)
+      | ^
+Suppressed 284 warnings (284 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\OscServer.cpp ---
+160 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\OscServer.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\OscServer.cpp:44:1: warning: constructor does not initialize these fields: Q_OBJECT, , , mOscServerSocket, mPort [cppcoreguidelines-pro-type-member-init]
+   44 | OscServer::OscServer(quint16 port, QObject* parent) : QObject(parent), mPort(port) {}
+      | ^
+Suppressed 159 warnings (159 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\PacketHeader.cpp ---
+243 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\PacketHeader.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\PacketHeader.cpp:62:5: warning: uninitialized record type: 'now' [cppcoreguidelines-pro-type-member-init]
+   62 |     union {
+      |     ^
+   63 |         long long ns100; /*time since 1 Jan 1601 in 100ns units */
+   64 |         FILETIME ft;
+   65 |     } now;
+      |          
+      |          {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\PacketHeader.cpp:78:1: warning: constructor does not initialize these fields:  [cppcoreguidelines-pro-type-member-init]
+   78 | PacketHeader::PacketHeader(JackTrip* jacktrip)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\PacketHeader.cpp:86:5: warning: uninitialized record type: 'tv' [cppcoreguidelines-pro-type-member-init]
+   86 |     struct timeval tv;
+      |     ^                
+      |                      {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\PacketHeader.cpp:97:1: warning: constructor does not initialize these fields: mHeader [cppcoreguidelines-pro-type-member-init]
+   97 | DefaultHeader::DefaultHeader(JackTrip* jacktrip) : PacketHeader(jacktrip)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\PacketHeader.cpp:283:1: warning: constructor does not initialize these fields: mHeader [cppcoreguidelines-pro-type-member-init]
+  283 | JamLinkHeader::JamLinkHeader(JackTrip* jacktrip) : PacketHeader(jacktrip)
+      | ^
+Suppressed 238 warnings (238 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\Patcher.cpp ---
+232 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Patcher.cpp.
+Suppressed 232 warnings (232 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ProcessPlugin.cpp ---
+
+--- File: src\QtStaticPlugins.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\QtStaticPlugins.cpp.
+Found compiler error(s).
+--- File: src\Regulator.cpp ---
+276 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:114:1: warning: constructor does not initialize these fields: Ak, AkReset, f, b [cppcoreguidelines-pro-type-member-init]
+  114 | BurgAlgorithm::BurgAlgorithm(int size)  // mUpToNow = mPacketsInThePast * fpp
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:118:5: warning: 'size' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+  114 | BurgAlgorithm::BurgAlgorithm(int size)  // mUpToNow = mPacketsInThePast * fpp
+      |                                        : size(size)
+  115 | {
+  116 |     // GET SIZE FROM INPUT VECTORS
+  117 |     m = N      = size - 1;
+  118 |     this->size = size;
+      |     ^~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:197:1: warning: constructor does not initialize these fields: mTmpFloatBuf, prediction, predictedNowPacket, realNowPacket, outputNowPacket, futurePredictedPacket, realPast, zeroPast, predictedPast, coeffs, mPacketRing, mZeros [cppcoreguidelines-pro-type-member-init]
+  197 | Channel::Channel(int fpp, int upToNow, int packetsInThePast)  // operates at peer FPP
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:264:1: warning: constructor does not initialize these fields: mPacketsInThePast, mPeerFPP, mPcnt, mTmpFloatBuf, mChanData, mUpToNow, mBeyondNow, mFadeUp, mFadeDown, mPeerBytes, mPeerFPPdurMsec, mIncomingTimer, mIncomingTiming, mFPPratioNumerator, mFPPratioDenominator [cppcoreguidelines-pro-type-member-init]
+  264 | Regulator::Regulator(int rcvChannels, int bit_res, int localFPP, int qLen, int bqLen,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:815:1: warning: constructor does not initialize these fields: lastStdDev, data, mean, acc, min, max, ctr [cppcoreguidelines-pro-type-member-init]
+  815 | StdDev::StdDev(int id, QElapsedTimer* timer, int w) : mId(id), mTimer(timer), window(w)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:819:5: warning: 'longTermStdDev' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+  815 | StdDev::StdDev(int id, QElapsedTimer* timer, int w) : mId(id), mTimer(timer), window(w)
+      |                                                                               longTermStdDev(0.0), 
+  816 | {
+  817 |     window /= WindowDivisor;
+  818 |     reset();
+  819 |     longTermStdDev    = 0.0;
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:820:5: warning: 'longTermStdDevAcc' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+  815 | StdDev::StdDev(int id, QElapsedTimer* timer, int w) : mId(id), mTimer(timer), window(w)
+      |                                                                               longTermStdDevAcc(0.0), 
+  816 | {
+  817 |     window /= WindowDivisor;
+  818 |     reset();
+  819 |     longTermStdDev    = 0.0;
+  820 |     longTermStdDevAcc = 0.0;
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:821:5: warning: 'longTermCnt' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+  815 | StdDev::StdDev(int id, QElapsedTimer* timer, int w) : mId(id), mTimer(timer), window(w)
+      |                                                                               longTermCnt(0), 
+  816 | {
+  817 |     window /= WindowDivisor;
+  818 |     reset();
+  819 |     longTermStdDev    = 0.0;
+  820 |     longTermStdDevAcc = 0.0;
+  821 |     longTermCnt       = 0;
+      |     ^~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:822:5: warning: 'lastMean' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+  815 | StdDev::StdDev(int id, QElapsedTimer* timer, int w) : mId(id), mTimer(timer), window(w)
+      |                                                                               lastMean(0.0), 
+  816 | {
+  817 |     window /= WindowDivisor;
+  818 |     reset();
+  819 |     longTermStdDev    = 0.0;
+  820 |     longTermStdDevAcc = 0.0;
+  821 |     longTermCnt       = 0;
+  822 |     lastMean          = 0.0;
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:823:5: warning: 'lastMin' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+  815 | StdDev::StdDev(int id, QElapsedTimer* timer, int w) : mId(id), mTimer(timer), window(w)
+      |                                                                               lastMin(0.0), 
+  816 | {
+  817 |     window /= WindowDivisor;
+  818 |     reset();
+  819 |     longTermStdDev    = 0.0;
+  820 |     longTermStdDevAcc = 0.0;
+  821 |     longTermCnt       = 0;
+  822 |     lastMean          = 0.0;
+  823 |     lastMin           = 0.0;
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:824:5: warning: 'lastMax' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+  815 | StdDev::StdDev(int id, QElapsedTimer* timer, int w) : mId(id), mTimer(timer), window(w)
+      |                                                                               lastMax(0.0), 
+  816 | {
+  817 |     window /= WindowDivisor;
+  818 |     reset();
+  819 |     longTermStdDev    = 0.0;
+  820 |     longTermStdDevAcc = 0.0;
+  821 |     longTermCnt       = 0;
+  822 |     lastMean          = 0.0;
+  823 |     lastMin           = 0.0;
+  824 |     lastMax           = 0.0;
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:825:5: warning: 'longTermMax' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+  815 | StdDev::StdDev(int id, QElapsedTimer* timer, int w) : mId(id), mTimer(timer), window(w)
+      |                                                                               longTermMax(0.0), 
+  816 | {
+  817 |     window /= WindowDivisor;
+  818 |     reset();
+  819 |     longTermStdDev    = 0.0;
+  820 |     longTermStdDevAcc = 0.0;
+  821 |     longTermCnt       = 0;
+  822 |     lastMean          = 0.0;
+  823 |     lastMin           = 0.0;
+  824 |     lastMax           = 0.0;
+  825 |     longTermMax       = 0.0;
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:826:5: warning: 'longTermMaxAcc' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+  815 | StdDev::StdDev(int id, QElapsedTimer* timer, int w) : mId(id), mTimer(timer), window(w)
+      |                                                                               longTermMaxAcc(0.0), 
+  816 | {
+  817 |     window /= WindowDivisor;
+  818 |     reset();
+  819 |     longTermStdDev    = 0.0;
+  820 |     longTermStdDevAcc = 0.0;
+  821 |     longTermCnt       = 0;
+  822 |     lastMean          = 0.0;
+  823 |     lastMin           = 0.0;
+  824 |     lastMax           = 0.0;
+  825 |     longTermMax       = 0.0;
+  826 |     longTermMaxAcc    = 0.0;
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:827:5: warning: 'lastTime' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+  815 | StdDev::StdDev(int id, QElapsedTimer* timer, int w) : mId(id), mTimer(timer), window(w)
+      |                                                                               lastTime(0.0), 
+  816 | {
+  817 |     window /= WindowDivisor;
+  818 |     reset();
+  819 |     longTermStdDev    = 0.0;
+  820 |     longTermStdDevAcc = 0.0;
+  821 |     longTermCnt       = 0;
+  822 |     lastMean          = 0.0;
+  823 |     lastMin           = 0.0;
+  824 |     lastMax           = 0.0;
+  825 |     longTermMax       = 0.0;
+  826 |     longTermMaxAcc    = 0.0;
+  827 |     lastTime          = 0.0;
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:828:5: warning: 'plcOverruns' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+  815 | StdDev::StdDev(int id, QElapsedTimer* timer, int w) : mId(id), mTimer(timer), window(w)
+      |                                                                               plcOverruns(0), 
+  816 | {
+  817 |     window /= WindowDivisor;
+  818 |     reset();
+  819 |     longTermStdDev    = 0.0;
+  820 |     longTermStdDevAcc = 0.0;
+  821 |     longTermCnt       = 0;
+  822 |     lastMean          = 0.0;
+  823 |     lastMin           = 0.0;
+  824 |     lastMax           = 0.0;
+  825 |     longTermMax       = 0.0;
+  826 |     longTermMaxAcc    = 0.0;
+  827 |     lastTime          = 0.0;
+  828 |     plcOverruns       = 0;
+      |     ^~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Regulator.cpp:829:5: warning: 'plcUnderruns' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+  815 | StdDev::StdDev(int id, QElapsedTimer* timer, int w) : mId(id), mTimer(timer), window(w)
+      |                                                                               plcUnderruns(0), 
+  816 | {
+  817 |     window /= WindowDivisor;
+  818 |     reset();
+  819 |     longTermStdDev    = 0.0;
+  820 |     longTermStdDevAcc = 0.0;
+  821 |     longTermCnt       = 0;
+  822 |     lastMean          = 0.0;
+  823 |     lastMin           = 0.0;
+  824 |     lastMax           = 0.0;
+  825 |     longTermMax       = 0.0;
+  826 |     longTermMaxAcc    = 0.0;
+  827 |     lastTime          = 0.0;
+  828 |     plcOverruns       = 0;
+  829 |     plcUnderruns      = 0;
+      |     ^~~~~~~~~~~~~~~~~~~~~~
+Suppressed 260 warnings (260 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\Reverb.cpp ---
+297 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Reverb.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Reverb.cpp:47:1: warning: constructor does not initialize these fields: fs [cppcoreguidelines-pro-type-member-init]
+   47 | Reverb::Reverb(int numInChans, int numOutChans, float reverbLevel, bool verboseFlag)
+      | ^
+Suppressed 296 warnings (296 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\RingBuffer.cpp ---
+232 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\RingBuffer.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\RingBuffer.cpp:52:1: warning: constructor does not initialize these fields: mMutex, mBufferIsNotFull, mBufferIsNotEmpty, mReadsNew, mUnderrunsNew [cppcoreguidelines-pro-type-member-init]
+   52 | RingBuffer::RingBuffer(int SlotSize, int NumSlots)
+      | ^
+Suppressed 231 warnings (231 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\RtAudioInterface.cpp ---
+235 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\RtAudioInterface.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\RtAudioInterface.cpp:128:1: warning: constructor does not initialize these fields: mInBuffer, mOutBuffer, mDevices, mRtAudioInput, mRtAudioOutput, mDuplexMode, mStereoToMonoMixerPtr, mInSrcPtr, mOutSrcPtr, mOutTmpPtr, mInSampleRate, mOutSampleRate [cppcoreguidelines-pro-type-member-init]
+  128 | RtAudioInterface::RtAudioInterface(QVarLengthArray<int> InputChans,
+      | ^
+Suppressed 234 warnings (234 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\SampleRateConverter.cpp ---
+46 warnings generated.
+Suppressed 46 warnings (46 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+--- File: src\Settings.cpp ---
+269 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Settings.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Settings.cpp:83:6: warning: enum 'JTLongOptIDS' uses a larger base type ('int', size: 4 bytes) than necessary for its value set, consider using 'std::uint16_t' (2 bytes) as the base type to reduce its size [performance-enum-size]
+   83 | enum JTLongOptIDS {
+      |      ^
+Suppressed 268 warnings (268 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\SocketClient.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\SocketClient.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\SocketClient.cpp:41:1: warning: constructor does not initialize these fields: m_socket [cppcoreguidelines-pro-type-member-init]
+   41 | SocketClient::SocketClient(QObject* parent)
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\SocketServer.cpp ---
+175 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\SocketServer.cpp.
+Suppressed 175 warnings (175 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\SslServer.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\SslServer.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\SslServer.cpp:41:1: warning: constructor does not initialize these fields: m_certificate, m_privateKey [cppcoreguidelines-pro-type-member-init]
+   41 | SslServer::SslServer(QObject* parent) : QTcpServer(parent) {}
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\StereoToMono.cpp ---
+286 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\StereoToMono.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\StereoToMono.cpp:46:1: warning: constructor does not initialize these fields: Q_OBJECT, fs [cppcoreguidelines-pro-type-member-init]
+   46 | StereoToMono::StereoToMono(bool verboseFlag)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\StereoToMono.cpp:49:5: warning: 'stereoToMonoP' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+   46 | StereoToMono::StereoToMono(bool verboseFlag)
+      |                                             
+      |                                              : stereoToMonoP(new stereotomonodsp)
+   47 | {
+   48 |     setVerbose(verboseFlag);
+   49 |     stereoToMonoP = new stereotomonodsp;
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Suppressed 284 warnings (284 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\Tone.cpp ---
+285 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Tone.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Tone.cpp:47:1: warning: constructor does not initialize these fields: Q_OBJECT, , toneP, toneUIP, fs [cppcoreguidelines-pro-type-member-init]
+   47 | Tone::Tone(int numchans, bool verboseFlag) : mNumChannels(numchans)
+      | ^
+Suppressed 284 warnings (284 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\UdpDataProtocol.cpp ---
+257 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\UdpDataProtocol.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\UdpDataProtocol.cpp:82:1: warning: constructor does not initialize these fields: Q_OBJECT, , , mPeerAddress, mPeerAddr, mPeerAddr6, mBuffer, mChans, mSmplSize, mLastOutOfOrderCount, mInitialState, mStatCount, mRndEngine [cppcoreguidelines-pro-type-member-init]
+   82 | UdpDataProtocol::UdpDataProtocol(JackTrip* jacktrip, const runModeT runmode,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\UdpDataProtocol.cpp:100:5: warning: 'mIPv6' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+   90 |     , mSocket(INVALID_SOCKET)
+      |       mIPv6(false), 
+   91 | #else
+   92 |     , mSocket(-1)
+   93 | #endif
+   94 |     , mAudioPacket(NULL)
+   95 |     , mFullPacket(NULL)
+   96 |     , mUdpRedundancyFactor(udp_redundancy_factor)
+   97 |     , mControlPacketSize(63)
+   98 |     , mStopSignalSent(false)
+   99 | {
+  100 |     mIPv6 = false;
+      |     ^~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\UdpDataProtocol.cpp:255:5: warning: uninitialized record type: 'local_addr' [cppcoreguidelines-pro-type-member-init]
+  255 |     struct sockaddr_in local_addr;
+      |     ^                            
+      |                                  {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\UdpDataProtocol.cpp:256:5: warning: uninitialized record type: 'local_addr6' [cppcoreguidelines-pro-type-member-init]
+  256 |     struct sockaddr_in6 local_addr6;
+      |     ^                              
+      |                                    {}
+Suppressed 253 warnings (253 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\UdpHubListener.cpp ---
+244 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\UdpHubListener.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\UdpHubListener.cpp:65:1: warning: constructor does not initialize these fields: Q_OBJECT, , , mJTWorkers, mOscServer, mCertFile, mKeyFile, mCredsFile, mAuth, mStopCheckTimer, mMutex, mAudioBitResolution, mHubPatchDescriptions, mStereoUpmix, mIOStatStream, mHubPatch [cppcoreguidelines-pro-type-member-init]
+   65 | UdpHubListener::UdpHubListener(int server_port, int server_udp_port, QObject* parent)
+      | ^
+Suppressed 243 warnings (243 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\UserInterface.cpp ---
+275 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\UserInterface.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\UserInterface.cpp:118:1: warning: constructor does not initialize these fields: m_cliSettings, m_vs_ui, m_classic_ui [cppcoreguidelines-pro-type-member-init]
+  118 | UserInterface::UserInterface(QSharedPointer<Settings>& settings) : m_cliSettings(settings)
+      | ^
+Suppressed 274 warnings (274 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\Volume.cpp ---
+286 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Volume.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\Volume.cpp:46:1: warning: constructor does not initialize these fields: Q_OBJECT, , volumeP, volumeUIP, fs [cppcoreguidelines-pro-type-member-init]
+   46 | Volume::Volume(int numchans, bool verboseFlag) : mNumChannels(numchans)
+      | ^
+Suppressed 285 warnings (285 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\auv2\JackTripAU.cpp ---
+96 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\auv2\JackTripAU.cpp.
+Suppressed 96 warnings (96 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\dblsqd\feed.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\dblsqd\feed.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\dblsqd\feed.cpp:27:1: warning: constructor does not initialize these fields: , url, releases, nam, feedReply, downloadReply, downloadFile, redirects,  [cppcoreguidelines-pro-type-member-init]
+   27 | Feed::Feed(QString baseUrl, QString channel, QString os, QString arch, QString type)
+      | ^
+Found compiler error(s).
+--- File: src\dblsqd\release.cpp ---
+3 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\dblsqd\release.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\dblsqd\release.cpp:15:1: warning: constructor does not initialize these fields: version, date, changelog, downloadUrl, downloadSHA1, downloadSHA256, downloadDSA [cppcoreguidelines-pro-type-member-init]
+   15 | Release::Release(QJsonObject releaseInfo)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\dblsqd\release.cpp:24:5: warning: 'downloadSize' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+   15 | Release::Release(QJsonObject releaseInfo)
+      |                                          
+      |                                           : downloadSize(downloadInfo.value("size").toDouble())
+   16 | {
+   17 |     this->version   = releaseInfo.value("version").toString();
+   18 |     this->changelog = releaseInfo.value("changelog").toString();
+   19 | 
+   20 |     QJsonObject downloadInfo = releaseInfo.value("download").toObject();
+   21 |     this->date =
+   22 |         QDateTime::fromString(downloadInfo.value("date").toString(), Qt::ISODate);
+   23 |     this->downloadUrl    = QUrl(downloadInfo.value("url").toString());
+   24 |     this->downloadSize   = downloadInfo.value("size").toDouble();
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\dblsqd\release.cpp:36:1: warning: constructor does not initialize these fields: version, date, changelog, downloadUrl, downloadSHA1, downloadSHA256, downloadDSA [cppcoreguidelines-pro-type-member-init]
+   36 | Release::Release(QString version, QDateTime date)
+      | ^
+Found compiler error(s).
+--- File: src\dblsqd\semver.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\dblsqd\semver.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\dblsqd\semver.cpp:15:1: warning: constructor does not initialize these fields: original, prerelease, build [cppcoreguidelines-pro-type-member-init]
+   15 | SemVer::SemVer(QString version) : original(version), valid(false)
+      | ^
+Found compiler error(s).
+--- File: src\dblsqd\update_dialog.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\dblsqd\update_dialog.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\gui\about.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\about.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\about.cpp:46:1: warning: constructor does not initialize these fields: m_ui, aboutText [cppcoreguidelines-pro-type-member-init]
+   46 | About::About(QWidget* parent) : QDialog(parent), m_ui(new Ui::About)
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\gui\messageDialog.cpp ---
+160 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\messageDialog.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\messageDialog.cpp:36:1: warning: constructor does not initialize these fields: , , m_ui, m_outStreams, m_outBufs, m_windowFunction, m_timeStampFormat [cppcoreguidelines-pro-type-member-init]
+   36 | MessageDialog::MessageDialog(QWidget* parent, const QString& windowFunction,
+      | ^
+Suppressed 159 warnings (159 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\gui\qjacktrip.cpp ---
+272 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\qjacktrip.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\qjacktrip.cpp:60:1: warning: constructor does not initialize these fields: , , m_ui, m_udpHub, m_jackTrip, m_netManager, m_statsDialog, m_debugDialog, m_inputLayout, m_outputLayout, m_assignedClientName, m_suppressCommandlineWarning, m_inputMeters, m_inputLabels, m_outputMeters, m_outputLabels, m_requestMutex, m_IPv6Address, m_IPv4Address, m_lastPath, m_autoQueueIndicator [cppcoreguidelines-pro-type-member-init]
+   60 | QJackTrip::QJackTrip(UserInterface& interface, QWidget* parent)
+      | ^
+Suppressed 271 warnings (271 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\gui\textbuf.cpp ---
+159 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\textbuf.cpp.
+Suppressed 159 warnings (159 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\gui\vuMeter.cpp ---
+3 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\vuMeter.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\gui\vuMeter.cpp:30:1: warning: constructor does not initialize these fields: m_level, m_greenOn, m_greenOff, m_yellowOn, m_yellowOff, m_redOn, m_redOff, m_threshhold1, m_threshhold2 [cppcoreguidelines-pro-type-member-init]
+   30 | VuMeter::VuMeter(QWidget* parent) : QWidget(parent), m_level(0)
+      | ^
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\virtualstudio.cpp ---
+292 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\virtualstudio.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\virtualstudio.cpp:109:1: warning: constructor does not initialize these fields: , , , m_networkAccessManagerPtr, m_socketServerPtr, m_view, m_deepLinkPtr, m_auth, m_api, m_devicePtr, m_studioSocketPtr, m_audioConfigPtr, m_servers, m_serverModel, m_webChannelServer, m_webChannel, m_subscribedServers, m_regions, m_userMetadata, m_networkStats, m_startTimer, m_heartbeatTimer, m_networkOutageTimer, m_refreshMutex, m_studioToJoin, m_updateChannel, m_refreshToken, m_userId [cppcoreguidelines-pro-type-member-init]
+  109 | VirtualStudio::VirtualStudio(UserInterface& parent)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\virtualstudio.cpp:1089:21: warning: unused local variable 'input' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable]
+ 1089 |         std::string input     = "";
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\virtualstudio.cpp:1090:21: warning: unused local variable 'output' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable]
+ 1090 |         std::string output    = "";
+      |                     ^
+Suppressed 289 warnings (289 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\vsApi.cpp ---
+159 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsApi.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsApi.cpp:41:1: warning: constructor does not initialize these fields: m_accessToken, m_apiHost, m_networkAccessManager [cppcoreguidelines-pro-type-member-init]
+   41 | VsApi::VsApi(QNetworkAccessManager* networkAccessManager)
+      | ^
+Suppressed 158 warnings (158 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\vsAudio.cpp ---
+252 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsAudio.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsAudio.cpp:87:1: warning: constructor does not initialize these fields: , , , m_inputDevice, m_outputDevice, m_inputMeterLevels, m_outputMeterLevels, m_inputComboModel, m_outputComboModel, m_inputChannelsComboModel, m_outputChannelsComboModel, m_inputMixModeComboModel, m_permissionsPtr, m_audioWorkerPtr, m_audioSockets, m_audioSocketMutex, m_inputClipTimer, m_outputClipTimer [cppcoreguidelines-pro-type-member-init]
+   87 | VsAudio::VsAudio(QObject* parent)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsAudio.cpp:999:1: warning: constructor does not initialize these fields: , , m_audioInterfacePtr, m_inputDeviceChannels, m_outputDeviceChannels, m_inputDeviceList, m_outputDeviceList [cppcoreguidelines-pro-type-member-init]
+  999 | VsAudioWorker::VsAudioWorker(VsAudio* ptr) : m_parentPtr(ptr) {}
+      | ^
+Suppressed 250 warnings (250 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\vsAuth.cpp ---
+163 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsAuth.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsAuth.cpp:41:1: warning: constructor does not initialize these fields: , , , m_clientId, m_authorizationServerHost, m_verificationUrl, m_userId, m_accessToken, m_refreshToken, m_networkAccessManager, m_deviceCodeFlow, m_refreshTimer [cppcoreguidelines-pro-type-member-init]
+   41 | VsAuth::VsAuth(QNetworkAccessManager* networkAccessManager, VsApi* api)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsAuth.cpp:51:5: warning: 'm_api' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer]
+   41 | VsAuth::VsAuth(QNetworkAccessManager* networkAccessManager, VsApi* api)
+      |                                                                        
+      |                                                                         : m_api(api)
+   42 |     : m_clientId(AUTH_CLIENT_ID), m_authorizationServerHost(AUTH_SERVER_HOST)
+   43 | {
+   44 |     qint64 refreshIntervalInMs =
+   45 |         1000 * 60 * 60 * 3;  // automatic access token refresh every 3 hours
+   46 |     m_refreshTimer.reset(new QTimer());
+   47 |     m_refreshTimer->setInterval(refreshIntervalInMs);
+   48 |     m_refreshTimer->setSingleShot(false);
+   49 | 
+   50 |     m_networkAccessManager = networkAccessManager;
+   51 |     m_api                  = api;
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Suppressed 161 warnings (161 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\vsDeeplink.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsDeeplink.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsDeeplink.cpp:49:1: warning: constructor does not initialize these fields: ,  [cppcoreguidelines-pro-type-member-init]
+   49 | VsDeeplink::VsDeeplink()
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\vsDevice.cpp ---
+253 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsDevice.cpp.
+Suppressed 253 warnings (253 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\vsDeviceCodeFlow.cpp ---
+160 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsDeviceCodeFlow.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsDeviceCodeFlow.cpp:41:1: warning: constructor does not initialize these fields: , m_clientId, m_audience, m_authorizationServerHost, m_deviceCode, m_userCode, m_verificationUri, m_verificationUriComplete, m_tokenPollingTimer, m_deviceFlowExpirationTimer, m_refreshToken, m_accessToken, m_idToken, m_netManager [cppcoreguidelines-pro-type-member-init]
+   41 | VsDeviceCodeFlow::VsDeviceCodeFlow(QNetworkAccessManager* networkAccessManager)
+      | ^
+Suppressed 159 warnings (159 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\vsPermissions.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsPermissions.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\vsPing.cpp ---
+160 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsPing.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsPing.cpp:49:1: warning: constructor does not initialize these fields: Q_OBJECT, mSent, mReceived, mTimer, ,  [cppcoreguidelines-pro-type-member-init]
+   49 | VsPing::VsPing(uint32_t pingNum, uint32_t timeout_msec) : mPingNumber(pingNum)
+      | ^
+Suppressed 159 warnings (159 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\vsPinger.cpp ---
+169 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsPinger.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsPinger.cpp:49:1: warning: constructor does not initialize these fields: Q_OBJECT, mSocket, mURL, mToken, mTimer, mPings, mLastPacketSent, mLastPacketReceived,  [cppcoreguidelines-pro-type-member-init]
+   49 | VsPinger::VsPinger(QString scheme, QString host, QString path)
+      | ^
+Suppressed 168 warnings (168 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\vsQuickView.cpp ---
+159 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsQuickView.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsQuickView.cpp:42:1: warning: constructor does not initialize these fields: ,  [cppcoreguidelines-pro-type-member-init]
+   42 | VsQuickView::VsQuickView(QWindow* parent) : QQuickView(parent)
+      | ^
+Suppressed 158 warnings (158 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\vsServerInfo.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsServerInfo.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsServerInfo.cpp:39:1: warning: constructor does not initialize these fields: , m_name, m_host, m_port, m_enabled, m_owner, m_admin, m_isManaged, m_isPublic, m_region, m_period, m_sampleRate, m_queueBuffer, m_bannerURL, m_id, m_sessionId, m_streamId, m_status, m_cloudId, m_inviteKey [cppcoreguidelines-pro-type-member-init]
+   39 | VsServerInfo::VsServerInfo(QObject* parent) : QObject(parent) {}
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\vsWebSocket.cpp ---
+160 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsWebSocket.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\vsWebSocket.cpp:43:1: warning: constructor does not initialize these fields: , , m_webSocket, m_url, m_token, m_apiPrefix, m_apiSecret [cppcoreguidelines-pro-type-member-init]
+   43 | VsWebSocket::VsWebSocket(const QUrl& url, QString token, QString apiPrefix,
+      | ^
+Suppressed 159 warnings (159 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vs\WebSocketTransport.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\WebSocketTransport.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vs\WebSocketTransport.cpp:55:1: warning: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects]
+   55 | WebSocketTransport::WebSocketTransport(QWebSocket* socket)
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vst3\JackTripVSTController.cpp ---
+3 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vst3\JackTripVSTController.cpp.
+Suppressed 3 warnings (3 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vst3\JackTripVSTEntry.cpp ---
+96 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vst3\JackTripVSTEntry.cpp.
+Suppressed 96 warnings (96 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vst3\JackTripVSTProcessor.cpp ---
+95 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vst3\JackTripVSTProcessor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\src\vst3\JackTripVSTProcessor.cpp:47:1: warning: constructor does not initialize these fields: PLUGIN_API, mDataExchangePtr, mCurrentExchangeBlock [cppcoreguidelines-pro-type-member-init]
+   47 | JackTripVSTProcessor::JackTripVSTProcessor()
+      | ^
+Suppressed 94 warnings (94 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: tests\audio_socket_test.cpp ---
+166 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\tests\audio_socket_test.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\tests\audio_socket_test.cpp:52:7: warning: class 'MyThread' defines a non-default destructor but does not define a copy constructor, a copy assignment operator, a move constructor or a move assignment operator [cppcoreguidelines-special-member-functions]
+   52 | class MyThread : public QThread
+      |       ^
+Suppressed 165 warnings (165 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: tests\jacktrip_tests.cpp ---
+158 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\tests\jacktrip_tests.cpp.
+Suppressed 158 warnings (158 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: win\uninstall_old_jacktrip.cpp ---
+227 warnings generated.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\win\uninstall_old_jacktrip.cpp:9:8: warning: accessing fields in struct 'JackTripProduct' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 128 bytes [altera-struct-pack-align]
+    9 | struct JackTripProduct {
+      |        ^
+   10 |     std::string productCode;
+   11 |     std::string displayName;
+   12 |     std::string publisher;
+   13 | };
+      |  
+      |   __attribute__((aligned(128)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\win\uninstall_old_jacktrip.cpp:9:8: note: use "__attribute__((aligned(128)))" to align struct 'JackTripProduct' to 128 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\win\uninstall_old_jacktrip.cpp:104:17: warning: use emplace_back instead of push_back [modernize-use-emplace]
+  104 |         subKeys.push_back(std::string(keyName));
+      |                 ^~~~~~~~~~~~~~~~~~~~~~       ~
+      |                 emplace_back(
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\win\uninstall_old_jacktrip.cpp:137:11: warning: Value stored to 'build' during its initialization is never read [clang-analyzer-deadcode.DeadStores]
+  137 |     DWORD build = (versionDword & 0x0000FF00) >> 8;
+      |           ^~~~~   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\jacktrip\win\uninstall_old_jacktrip.cpp:137:11: note: Value stored to 'build' during its initialization is never read
+  137 |     DWORD build = (versionDword & 0x0000FF00) >> 8;
+      |           ^~~~~   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Suppressed 224 warnings (224 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.

@@ -1,0 +1,1000 @@
+=== clang-tidy run for ccache ===
+
+--- File: src\ccache\argprocessing.cpp ---
+38201 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\argprocessing.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\argprocessing.cpp:114:22: error: forwarding reference parameter 'arg' is never forwarded inside the function body [cppcoreguidelines-missing-std-forward,-warnings-as-errors]
+  114 |   add_common_arg(T&& arg)
+      |                      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\argprocessing.cpp:122:29: error: forwarding reference parameter 'arg' is never forwarded inside the function body [cppcoreguidelines-missing-std-forward,-warnings-as-errors]
+  122 |   add_compiler_only_arg(T&& arg)
+      |                             ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\argprocessing.cpp:130:37: error: forwarding reference parameter 'arg' is never forwarded inside the function body [cppcoreguidelines-missing-std-forward,-warnings-as-errors]
+  130 |   add_compiler_only_arg_no_hash(T&& arg)
+      |                                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\argprocessing.cpp:137:30: error: forwarding reference parameter 'args' is never forwarded inside the function body [cppcoreguidelines-missing-std-forward,-warnings-as-errors]
+  137 |   add_extra_args_to_hash(T&& args)
+      |                              ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\argprocessing.cpp:144:22: error: forwarding reference parameter 'arg' is never forwarded inside the function body [cppcoreguidelines-missing-std-forward,-warnings-as-errors]
+  144 |   add_native_arg(T&& arg)
+      |                      ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\argprocessing.cpp:730:17: error: unused local variable 'map' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  730 |     std::string map = arg.substr(arg.find('=') + 1);
+      |                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\argprocessing.cpp:737:17: error: unused local variable 'map' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  737 |     std::string map = arg.substr(arg.find('=') + 1);
+      |                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\argprocessing.cpp:1555:17: error: unused local variable 'p_language' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 1555 |     std::string p_language = p_language_for_language(args_info.actual_language);
+      |                 ^
+Suppressed 38193 warnings (38193 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+8 warnings treated as errors
+
+--- File: src\ccache\ccache.cpp ---
+39597 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:365:29: error: pointer parameter 'depend_mode_hash' can be pointer to const [readability-non-const-parameter,-warnings-as-errors]
+  365 |                       Hash* depend_mode_hash)
+      |                             ^
+      |                       const 
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:622:23: error: unused local variable 'rel_inc_path' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  622 |           std::string rel_inc_path =
+      |                       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:1067:64: error: rvalue reference parameter 'stdout_data' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved,-warnings-as-errors]
+ 1067 | rewrite_stdout_from_compiler(const Context& ctx, util::Bytes&& stdout_data)
+      |                                                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:1726:27: error: unused local variable 'profile_prefix_path' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 1726 |         const std::string profile_prefix_path =
+      |                           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:2046:11: error: statement should be inside braces [readability-braces-around-statements,-warnings-as-errors]
+ 2046 |     } else if (std::tie(option, value) = get_option_and_value("-MF", args, i);
+      |           ^ 
+      |            {
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:2251:21: error: unused local variable 'base_name' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 2251 |   const std::string base_name =
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:2253:15: error: unused local variable 'hashified_cwd' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 2253 |   std::string hashified_cwd = util::pstr(ctx.apparent_cwd);
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:2508:5: error: empty catch statements hide issues; to handle exceptions appropriately, consider re-throwing, handling, or avoiding catch altogether [bugprone-empty-catch,-warnings-as-errors]
+ 2508 |   } catch (core::ResultRetriever::WriteError& e) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:2532:21: error: unused local variable 'compiler' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 2532 |   const std::string compiler =
+      |                     ^
+Suppressed 39588 warnings (39588 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+9 warnings treated as errors
+
+--- File: src\ccache\compopt.cpp ---
+5163 warnings and 16 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\compopt.cpp.
+Suppressed 5163 warnings (5163 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\config.cpp ---
+50132 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp:258:17: error: unused local variable 'lower_value' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  258 |     std::string lower_value = util::to_lowercase(value);
+      |                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp:722:7: error: empty catch statements hide issues; to handle exceptions appropriately, consider re-throwing, handling, or avoiding catch altogether [bugprone-empty-catch,-warnings-as-errors]
+  722 |     } catch (const core::Error& e) {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp:747:17: error: unused local variable 'setting' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  747 |     std::string setting = *env;
+      |                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp:748:23: error: unused local variable 'prefix' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  748 |     const std::string prefix = "CCACHE_";
+      |                       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp:758:17: error: unused local variable 'value' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  758 |     std::string value = setting.substr(equal_pos + 1);
+      |                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp:773:7: error: empty catch statements hide issues; to handle exceptions appropriately, consider re-throwing, handling, or avoiding catch altogether [bugprone-empty-catch,-warnings-as-errors]
+  773 |     } catch (const core::Error& e) {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp:1038:15: error: unused local variable 'value' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 1038 |   std::string value = util::value_or_throw<core::Error>(
+      |               ^
+Suppressed 50125 warnings (50125 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+7 warnings treated as errors
+
+--- File: src\ccache\context.cpp ---
+38024 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\context.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\context.cpp:42:10: error: use '= default' to define a trivial default constructor [modernize-use-equals-default,-warnings-as-errors]
+   42 | Context::Context()
+      |          ^
+   43 |   : actual_cwd(fs::current_path().value_or("")),
+   44 |     apparent_cwd(util::apparent_cwd(actual_cwd)),
+   45 |     storage(config),
+   46 | #ifdef INODE_CACHE_SUPPORTED
+   47 |     inode_cache(config),
+   48 | #endif
+   49 |     time_of_invocation(util::now())
+   50 | {
+      | ~
+      | = default;
+   51 | }
+      | ~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\context.cpp:54:34: error: rvalue reference parameter 'compiler_and_args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved,-warnings-as-errors]
+   54 | Context::initialize(util::Args&& compiler_and_args,
+      |                                  ^
+Suppressed 38022 warnings (38022 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+
+--- File: src\ccache\depfile.cpp ---
+33422 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\depfile.cpp.
+Suppressed 33422 warnings (33422 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\execute.cpp ---
+30018 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\execute.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\execute.cpp:83:20: error: rvalue reference parameter 'fd_out' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved,-warnings-as-errors]
+   83 |         util::Fd&& fd_out,
+      |                    ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\execute.cpp:84:20: error: rvalue reference parameter 'fd_err' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved,-warnings-as-errors]
+   84 |         util::Fd&& fd_err)
+      |                    ^
+Suppressed 30016 warnings (30016 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+
+--- File: src\ccache\hash.cpp ---
+28879 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\hash.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\hash.cpp:41:7: error: use '= default' to define a trivial default constructor [modernize-use-equals-default,-warnings-as-errors]
+   41 | Hash::Hash()
+      |       ^
+Suppressed 28878 warnings (28878 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\ccache\hashutil.cpp ---
+28450 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\hashutil.cpp.
+Suppressed 28450 warnings (28450 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\inodecache.cpp ---
+38099 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\inodecache.cpp.
+Suppressed 38099 warnings (38099 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\language.cpp ---
+28449 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\language.cpp.
+Suppressed 28449 warnings (28449 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\main.cpp ---
+
+
+--- File: src\ccache\progressbar.cpp ---
+32657 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\progressbar.cpp.
+Suppressed 32657 warnings (32657 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\signalhandler.cpp ---
+27428 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\signalhandler.cpp.
+Suppressed 27429 warnings (27428 in non-user code, 1 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\test_lockfile.cpp ---
+33590 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\test_lockfile.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\test_lockfile.cpp:43:21: error: unused local variable 'path' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   43 |   const std::string path(argv[1]);
+      |                     ^
+Suppressed 33589 warnings (33589 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\ccache\core\atomicfile.cpp ---
+8763 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\atomicfile.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\atomicfile.cpp:38:3: error: 'm_stream' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer,-warnings-as-errors]
+   33 | AtomicFile::AtomicFile(const fs::path& path, Mode mode)
+      |                                                        
+      |                                                         : m_stream(fdopen(tmp_file.fd.release(), mode == Mode::binary ? "w+b" : "w+"))
+   34 |   : m_path(path)
+   35 | {
+   36 |   auto tmp_file =
+   37 |     util::value_or_throw<core::Error>(util::TemporaryFile::create(path));
+   38 |   m_stream = fdopen(tmp_file.fd.release(), mode == Mode::binary ? "w+b" : "w+");
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Suppressed 8762 warnings (8762 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\ccache\core\cacheentry.cpp ---
+30889 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\cacheentry.cpp.
+Suppressed 30889 warnings (30889 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\core\common.cpp ---
+29242 warnings and 9 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\common.cpp.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\xstring:3353:19: note: 'std::string' declared here
+ 3353 | _EXPORT_STD using string  = basic_string<char, char_traits<char>, allocator<char>>;
+      |                   ^
+Suppressed 29242 warnings (29242 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\core\filerecompressor.cpp ---
+11231 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\filerecompressor.cpp.
+Suppressed 11231 warnings (11231 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\core\mainoptions.cpp ---
+40926 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\mainoptions.cpp.
+Suppressed 40926 warnings (40926 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\core\manifest.cpp ---
+35788 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\manifest.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\manifest.cpp:234:12: error: redundant boolean literal in conditional return statement [readability-simplify-boolean-expr,-warnings-as-errors]
+  232 |   if (std::find(m_results.begin(), m_results.end(), entry) == m_results.end()) {
+      |   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |   return std::find(m_results.begin(), m_results.end(), entry) == m_results.end();
+  233 |     m_results.push_back(std::move(entry));
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  234 |     return true;
+      |     ~~~~~~~^~~~~
+  235 |   } else {
+      |   ~~~~~~~~
+  236 |     return false;
+      |     ~~~~~~~~~~~~~
+  237 |   }
+      |   ~
+Suppressed 35787 warnings (35787 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\ccache\core\msvcshowincludesoutput.cpp ---
+26608 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\msvcshowincludesoutput.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\msvcshowincludesoutput.cpp:52:50: error: rvalue reference parameter 'stdout_data' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved,-warnings-as-errors]
+   52 | strip_includes(const Context& ctx, util::Bytes&& stdout_data)
+      |                                                  ^
+Suppressed 26607 warnings (26607 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\ccache\core\result.cpp ---
+33528 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\result.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\result.cpp:168:15: error: unused local variable 'hashified_obj' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  168 |   std::string hashified_obj = (ctx.apparent_cwd / output_obj).generic_string();
+      |               ^
+Suppressed 33527 warnings (33527 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\ccache\core\resultextractor.cpp ---
+32563 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\resultextractor.cpp.
+Suppressed 32563 warnings (32563 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\core\resultinspector.cpp ---
+8104 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\resultinspector.cpp.
+Suppressed 8104 warnings (8104 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\core\resultretriever.cpp ---
+5474 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\resultretriever.cpp.
+Suppressed 5474 warnings (5474 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\core\statistics.cpp ---
+37741 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\statistics.cpp.
+Suppressed 37741 warnings (37741 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\core\statisticscounters.cpp ---
+30023 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\statisticscounters.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\statisticscounters.cpp:27:21: error: use '= default' to define a trivial default constructor [modernize-use-equals-default,-warnings-as-errors]
+   27 | StatisticsCounters::StatisticsCounters()
+      |                     ^
+   28 |   : m_counters(static_cast<size_t>(Statistic::END))
+   29 | {
+      | ~
+      | = default;
+   30 | }
+      | ~
+Suppressed 30022 warnings (30022 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\ccache\core\statslog.cpp ---
+41546 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\statslog.cpp.
+Suppressed 41546 warnings (41546 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\core\types.cpp ---
+29248 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\types.cpp.
+Suppressed 29248 warnings (29248 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\storage\storage.cpp ---
+37478 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\storage.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\storage.cpp:137:5: error: empty catch statements hide issues; to handle exceptions appropriately, consider re-throwing, handling, or avoiding catch altogether [bugprone-empty-catch,-warnings-as-errors]
+  137 |   } catch (const std::exception& e) {
+      |     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\storage.cpp:182:19: error: unused local variable 'scheme' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  182 |       std::string scheme;
+      |                   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\storage.hpp:52:3: error: class 'Storage' can be made trivially destructible by defaulting the destructor on its first declaration [performance-trivially-destructible,-warnings-as-errors]
+   52 |   ~Storage();
+      |   ^         
+      |              = default
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\storage.cpp:266:10: note: destructor definition is here
+  266 | Storage::~Storage() = default;
+      |          ^
+Suppressed 37475 warnings (37475 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+3 warnings treated as errors
+
+--- File: src\ccache\storage\local\localstorage.cpp ---
+37472 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:357:25: error: unused local variable 'result_path' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  357 |       const std::string result_path =
+      |                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:435:15: error: unused local variable 'filename' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  435 |   std::string filename = path.filename().string();
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:1405:15: error: unused local variable 'max_size_str' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 1405 |   std::string max_size_str =
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:1411:15: error: unused local variable 'max_files_str' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 1411 |   std::string max_files_str =
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:1413:15: error: unused local variable 'info_str' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 1413 |   std::string info_str = FMT("size {}, files {}{}{}",
+      |               ^
+Suppressed 37467 warnings (37467 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+5 warnings treated as errors
+
+--- File: src\ccache\storage\local\statsfile.cpp ---
+27484 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\statsfile.cpp.
+Suppressed 27484 warnings (27484 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\storage\local\util.cpp ---
+29051 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\util.cpp.
+Suppressed 29051 warnings (29051 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\storage\remote\filestorage.cpp ---
+28587 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\remote\filestorage.cpp.
+Suppressed 28587 warnings (28587 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\storage\remote\httpstorage.cpp ---
+28587 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\remote\httpstorage.cpp.
+Suppressed 28587 warnings (28587 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\storage\remote\redisstorage.cpp ---
+31362 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\remote\redisstorage.cpp.
+Suppressed 31362 warnings (31362 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\storage\remote\remotestorage.cpp ---
+33317 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\remote\remotestorage.cpp.
+Suppressed 33317 warnings (33317 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\args.cpp ---
+31775 warnings and 7 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\args.cpp.
+Suppressed 31775 warnings (31775 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\assertions.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\assertions.cpp.
+Found compiler error(s).
+
+--- File: src\ccache\util\bytes.cpp ---
+29560 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\bytes.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\bytes.cpp:107:8: error: method 'at' can be made const [readability-make-member-function-const,-warnings-as-errors]
+  107 | Bytes::at(size_t pos)
+      |        ^             
+      |                       const
+Suppressed 29559 warnings (29559 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\ccache\util\clang.cpp ---
+42387 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\clang.cpp.
+Suppressed 42387 warnings (42387 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\configreader.cpp ---
+34204 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\configreader.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\configreader.cpp:32:15: error: unused local variable 'stripped' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   32 |   std::string stripped = util::strip_whitespace(line);
+      |               ^
+Suppressed 34203 warnings (34203 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\ccache\util\cpu.cpp ---
+69938 warnings generated.
+Suppressed 69938 warnings (69938 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+--- File: src\ccache\util\direntry.cpp ---
+5960 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\direntry.cpp.
+Suppressed 5960 warnings (5960 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\environment.cpp ---
+30017 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\environment.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\environment.cpp:66:21: error: unused local variable 'name' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   66 |         std::string name(left, right - left);
+      |                     ^
+Suppressed 30016 warnings (30016 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\ccache\util\error.cpp ---
+29251 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\error.cpp.
+Suppressed 29251 warnings (29251 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\exec.cpp ---
+28456 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\exec.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\exec.cpp:85:15: error: unused local variable 'commandline' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   85 |   std::string commandline = format_argv_as_win32_command_string(argv.data());
+      |               ^
+Suppressed 28455 warnings (28455 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\ccache\util\file.cpp ---
+85521 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\file.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\file.cpp:647:5: error: empty catch statements hide issues; to handle exceptions appropriately, consider re-throwing, handling, or avoiding catch altogether [bugprone-empty-catch,-warnings-as-errors]
+  647 |   } catch (const std::filesystem::filesystem_error& e) {
+      |     ^
+Suppressed 85520 warnings (85520 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: src\ccache\util\filelock.cpp ---
+48774 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\filelock.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\filelock.cpp:69:19: error: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr,-warnings-as-errors]
+   69 |   HANDLE handle = reinterpret_cast<HANDLE>(_get_osfhandle(m_fd));
+      |                   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\filelock.cpp:100:19: error: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr,-warnings-as-errors]
+  100 |   HANDLE handle = reinterpret_cast<HANDLE>(_get_osfhandle(m_fd));
+      |                   ^
+Suppressed 48772 warnings (48772 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+
+--- File: src\ccache\util\filesystem.cpp ---
+30271 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\filesystem.cpp.
+Suppressed 30271 warnings (30271 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\lockfile.cpp ---
+49982 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\lockfile.cpp.
+Suppressed 49982 warnings (49982 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\logging.cpp ---
+36205 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\logging.cpp.
+Suppressed 36206 warnings (36205 in non-user code, 1 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\longlivedlockfilemanager.cpp ---
+37023 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\longlivedlockfilemanager.cpp.
+Suppressed 37023 warnings (37023 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\memorymap.cpp ---
+28458 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\memorymap.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\memorymap.cpp:39:3: error: 'm_ptr' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer,-warnings-as-errors]
+   37 | MemoryMap::MemoryMap(MemoryMap&& other) noexcept
+      |                                                 
+      |                                                  : m_ptr(std::exchange(other.m_ptr, nullptr))
+   38 | {
+   39 |   m_ptr = std::exchange(other.m_ptr, nullptr);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\memorymap.cpp:43:3: error: 'm_file_mapping_handle' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer,-warnings-as-errors]
+   37 | MemoryMap::MemoryMap(MemoryMap&& other) noexcept
+      |                                                 
+      |                                                 , m_file_mapping_handle(std::exchange(other.m_file_mapping_handle, nullptr))
+   38 | {
+   39 |   m_ptr = std::exchange(other.m_ptr, nullptr);
+   40 | #ifndef _WIN32
+   41 |   m_size = std::exchange(other.m_size, 0);
+   42 | #else
+   43 |   m_file_mapping_handle = std::exchange(other.m_file_mapping_handle, nullptr);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\memorymap.cpp:120:17: error: unused local variable 'error' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  120 |     std::string error = FMT("Can't map file: {}", GetLastError());
+      |                 ^
+Suppressed 28455 warnings (28455 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+3 warnings treated as errors
+
+--- File: src\ccache\util\path.cpp ---
+30016 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\path.cpp.
+Suppressed 30016 warnings (30016 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\process.cpp ---
+5915 warnings and 4 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\process.cpp.
+Suppressed 5915 warnings (5915 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\string.cpp ---
+34868 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\string.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\string.cpp:316:21: error: unused local variable 'stripped_value' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  316 |   const std::string stripped_value = strip_whitespace(value);
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\string.cpp:401:21: error: unused local variable 'stripped_value' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  401 |   const std::string stripped_value = strip_whitespace(value);
+      |                     ^
+Suppressed 34866 warnings (34866 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+
+--- File: src\ccache\util\temporaryfile.cpp ---
+28451 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\temporaryfile.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\temporaryfile.cpp:41:35: error: rvalue reference parameter 'fd_' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved,-warnings-as-errors]
+   41 | TemporaryFile::TemporaryFile(Fd&& fd_, const fs::path& path_)
+      |                                   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\temporaryfile.cpp:55:15: error: unused local variable 'path_template' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   55 |   std::string path_template =
+      |               ^
+Suppressed 28449 warnings (28449 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+
+--- File: src\ccache\util\texttable.cpp ---
+34240 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\texttable.cpp.
+Suppressed 34240 warnings (34240 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\threadpool.cpp ---
+41570 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\threadpool.cpp.
+Suppressed 41570 warnings (41570 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\time.cpp ---
+17318 warnings and 14 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\time.cpp.
+Suppressed 17318 warnings (17318 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\tokenizer.cpp ---
+5438 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\tokenizer.cpp.
+Suppressed 5438 warnings (5438 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\umaskscope.cpp ---
+5309 warnings and 5 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\umaskscope.cpp.
+Suppressed 5309 warnings (5309 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\ccache\util\zstd.cpp ---
+29442 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\zstd.cpp.
+Suppressed 29442 warnings (29442 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: src\third_party\blake3\blake3\blake3.c ---
+
+
+--- File: src\third_party\blake3\blake3\blake3_avx2.c ---
+
+
+--- File: src\third_party\blake3\blake3\blake3_avx512.c ---
+
+
+--- File: src\third_party\blake3\blake3\blake3_dispatch.c ---
+
+
+--- File: src\third_party\blake3\blake3\blake3_neon.c ---
+20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_neon.c.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_neon.c:26:10: note: did you mean '_rorx_u32'?
+C:\Program Files\LLVM\lib\clang\20\include\intrin.h:154:14: note: '_rorx_u32' declared here
+  154 | unsigned int _rorx_u32(unsigned int, const unsigned int);
+      |              ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+Found compiler error(s).
+
+--- File: src\third_party\blake3\blake3\blake3_portable.c ---
+
+
+--- File: src\third_party\blake3\blake3\blake3_sse2.c ---
+
+
+--- File: src\third_party\blake3\blake3\blake3_sse41.c ---
+
+
+--- File: src\third_party\cxxurl\cxxurl\url.cpp ---
+
+
+--- File: src\third_party\fmt\fmt\format.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\fmt\fmt\format.cc.
+Found compiler error(s).
+
+--- File: src\third_party\win32-compat\win32\getopt.c ---
+12 warnings generated.
+Suppressed 12 warnings (12 with check filters).
+
+--- File: src\third_party\win32-compat\win32\mktemp.c ---
+
+
+--- File: unittest\main.cpp ---
+40 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\main.cpp.
+Suppressed 40 warnings (40 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\testutil.cpp ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\testutil.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_argprocessing.cpp ---
+36 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_argprocessing.cpp.
+Suppressed 36 warnings (36 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_bsdmkstemp.cpp ---
+91 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_bsdmkstemp.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_bsdmkstemp.cpp:82:3: error: method 'release' can be made static [readability-convert-member-functions-to-static,-warnings-as-errors]
+   81 |   HANDLE
+      |   static 
+   82 |   release()
+      |   ^
+Suppressed 90 warnings (90 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+
+--- File: unittest\test_ccache.cpp ---
+45 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_ccache.cpp.
+Suppressed 45 warnings (45 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_compopt.cpp ---
+90 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_compopt.cpp.
+Suppressed 90 warnings (90 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_compression_types.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_compression_types.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_config.cpp ---
+45 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_config.cpp.
+Suppressed 45 warnings (45 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_core_atomicfile.cpp ---
+45 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_core_atomicfile.cpp.
+Suppressed 45 warnings (45 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_core_common.cpp ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_core_common.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_core_msvcshowincludesoutput.cpp ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_core_msvcshowincludesoutput.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_core_statistics.cpp ---
+95 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_core_statistics.cpp.
+Suppressed 95 warnings (95 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_core_statisticscounters.cpp ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_core_statisticscounters.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_core_statslog.cpp ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_core_statslog.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_depfile.cpp ---
+45 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_depfile.cpp.
+Suppressed 45 warnings (45 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_hash.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_hash.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_hashutil.cpp ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_hashutil.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_inodecache.cpp ---
+32 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_inodecache.cpp.
+Suppressed 32 warnings (32 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_storage_local_statsfile.cpp ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_storage_local_statsfile.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_storage_local_util.cpp ---
+45 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_storage_local_util.cpp.
+Suppressed 45 warnings (45 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_util_args.cpp ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_args.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_util_bitset.cpp ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_bitset.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_util_bytes.cpp ---
+41 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_bytes.cpp.
+Suppressed 41 warnings (41 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_util_clang.cpp ---
+40 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_clang.cpp.
+Suppressed 40 warnings (40 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_util_configreader.cpp ---
+90 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_configreader.cpp.
+Suppressed 90 warnings (90 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_util_conversion.cpp ---
+95 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_conversion.cpp.
+Suppressed 95 warnings (95 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_util_direntry.cpp ---
+87 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_direntry.cpp.
+Suppressed 87 warnings (87 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_util_environment.cpp ---
+41 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_environment.cpp.
+Suppressed 41 warnings (41 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_util_exec.cpp ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_exec.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_util_expected.cpp ---
+90 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_expected.cpp.
+Suppressed 90 warnings (90 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_util_file.cpp ---
+45 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_file.cpp.
+Suppressed 45 warnings (45 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_util_lockfile.cpp ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_lockfile.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_util_path.cpp ---
+90 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_path.cpp.
+Suppressed 90 warnings (90 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_util_string.cpp ---
+97 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_string.cpp.
+Suppressed 97 warnings (97 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_util_texttable.cpp ---
+90 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_texttable.cpp.
+Suppressed 90 warnings (90 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_util_tokenizer.cpp ---
+95 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_tokenizer.cpp.
+Suppressed 95 warnings (95 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: unittest\test_util_xxh3_128.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_xxh3_128.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_util_xxh3_64.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_xxh3_64.cpp.
+Found compiler error(s).
+
+--- File: unittest\test_util_zstd.cpp ---
+40 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_zstd.cpp.
+Suppressed 40 warnings (40 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).

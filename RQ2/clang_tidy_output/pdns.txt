@@ -1,0 +1,3427 @@
+=== clang-tidy run for pdns ===
+
+--- File: ext\arc4random\arc4random.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\arc4random\arc4random.c.
+Found compiler error(s).
+
+--- File: ext\arc4random\arc4random_uniform.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\arc4random\arc4random_uniform.c.
+Found compiler error(s).
+
+--- File: ext\arc4random\bsd-getentropy.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\arc4random\bsd-getentropy.c.
+Found compiler error(s).
+
+--- File: ext\arc4random\explicit_bzero.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\arc4random\explicit_bzero.c.
+Found compiler error(s).
+
+--- File: ext\ipcrypt\ipcrypt.c ---
+
+
+--- File: ext\ipcrypt2\ipcrypt2.c ---
+39 warnings generated.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:766:9: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  766 |         memcpy(ip16, &addr6, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:766:9: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  766 |         memcpy(ip16, &addr6, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:771:9: warning: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  771 |         memset(ip16, 0, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:771:9: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+  771 |         memset(ip16, 0, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:774:9: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  774 |         memcpy(ip16 + 12, &addr4, 4);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:774:9: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  774 |         memcpy(ip16 + 12, &addr4, 4);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:806:9: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  806 |         memcpy(&addr4, ip16 + 12, 4);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:806:9: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  806 |         memcpy(&addr4, ip16 + 12, 4);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:813:9: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  813 |         memcpy(&addr6, ip16, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:813:9: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  813 |         memcpy(&addr6, ip16, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:834:9: warning: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  834 |         memset(ip16, 0, 10);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:834:9: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+  834 |         memset(ip16, 0, 10);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:837:9: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  837 |         memcpy(ip16 + 12, &s->sin_addr, 4);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:837:9: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  837 |         memcpy(ip16 + 12, &s->sin_addr, 4);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:841:9: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  841 |         memcpy(ip16, &s->sin6_addr, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:841:9: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  841 |         memcpy(ip16, &s->sin6_addr, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:862:5: warning: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  862 |     memset(sa, 0, sizeof *sa);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:862:5: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+  862 |     memset(sa, 0, sizeof *sa);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:866:9: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  866 |         memcpy(&s->sin_addr, ip16 + 12, 4);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:866:9: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  866 |         memcpy(&s->sin_addr, ip16 + 12, 4);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:874:9: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  874 |         memcpy(&s->sin6_addr, ip16, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:874:9: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  874 |         memcpy(&s->sin6_addr, ip16, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:893:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  893 |     memcpy(ipcrypt->opaque, &st, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:893:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  893 |     memcpy(ipcrypt->opaque, &st, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:937:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  937 |     memcpy(ipcrypt->opaque, &st, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:937:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  937 |     memcpy(ipcrypt->opaque, &st, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:962:5: warning: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  962 |     memset(padded_prefix, 0, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:962:5: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+  962 |     memset(padded_prefix, 0, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1026:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1026 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1026:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1026 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1033:5: warning: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1033 |     memset(encrypted_ip, 0, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1033:5: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+ 1033 |     memset(encrypted_ip, 0, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1042:9: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1042 |         memcpy(padded_prefix_1, padded_prefix_0, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1042:9: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1042 |         memcpy(padded_prefix_1, padded_prefix_0, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1109:9: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1109 |         memcpy(padded_prefix_0, padded_prefix_1, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1109:9: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1109 |         memcpy(padded_prefix_0, padded_prefix_1, 16);
+      |         ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1111:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1111 |     memcpy(ip16, encrypted_ip, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1111:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1111 |     memcpy(ip16, encrypted_ip, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1135:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1135 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1135:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1135 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1142:5: warning: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1142 |     memset(original_ip, 0, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1142:5: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+ 1142 |     memset(original_ip, 0, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1182:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1182 |     memcpy(ip16, original_ip, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1182:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1182 |     memcpy(ip16, original_ip, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1215:5: warning: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1215 |     memset(ip_str, 0, IPCRYPT_MAX_IP_STR_BYTES);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1215:5: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+ 1215 |     memset(ip_str, 0, IPCRYPT_MAX_IP_STR_BYTES);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1255:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1255 |     memcpy(ipcrypt->opaque, &st, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1255:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1255 |     memcpy(ipcrypt->opaque, &st, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1277:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1277 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1277:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1277 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1289:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1289 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1289:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1289 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1321:5: warning: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1321 |     memset(ip_str, 0, IPCRYPT_MAX_IP_STR_BYTES);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1321:5: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+ 1321 |     memset(ip_str, 0, IPCRYPT_MAX_IP_STR_BYTES);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1341:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1341 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1341:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1341 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1343:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1343 |     memcpy(ndip, random, IPCRYPT_TWEAKBYTES);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1343:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1343 |     memcpy(ndip, random, IPCRYPT_TWEAKBYTES);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1345:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1345 |     memcpy(ndip + IPCRYPT_TWEAKBYTES, ip16, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1345:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1345 |     memcpy(ndip + IPCRYPT_TWEAKBYTES, ip16, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1361:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1361 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1361:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1361 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1363:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1363 |     memcpy(ip16, ndip + IPCRYPT_TWEAKBYTES, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1363:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1363 |     memcpy(ip16, ndip + IPCRYPT_TWEAKBYTES, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1402:5: warning: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1402 |     memset(ip_str, 0, IPCRYPT_MAX_IP_STR_BYTES);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1402:5: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+ 1402 |     memset(ip_str, 0, IPCRYPT_MAX_IP_STR_BYTES);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1425:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1425 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1425:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1425 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1427:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1427 |     memcpy(ndip, random, IPCRYPT_NDX_TWEAKBYTES);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1427:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1427 |     memcpy(ndip, random, IPCRYPT_NDX_TWEAKBYTES);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1429:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1429 |     memcpy(ndip + IPCRYPT_NDX_TWEAKBYTES, ip16, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1429:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1429 |     memcpy(ndip + IPCRYPT_NDX_TWEAKBYTES, ip16, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1445:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1445 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1445:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1445 |     memcpy(&st, ipcrypt->opaque, sizeof st);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1447:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1447 |     memcpy(ip16, ndip + IPCRYPT_NDX_TWEAKBYTES, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1447:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1447 |     memcpy(ip16, ndip + IPCRYPT_NDX_TWEAKBYTES, 16);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1487:5: warning: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+ 1487 |     memset(ip_str, 0, IPCRYPT_MAX_IP_STR_BYTES);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\ipcrypt2\ipcrypt2.c:1487:5: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+ 1487 |     memset(ip_str, 0, IPCRYPT_MAX_IP_STR_BYTES);
+      |     ^~~~~~
+
+--- File: ext\json11\json11.cpp ---
+
+
+--- File: ext\lmdb-safe\lmdb-safe.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\lmdb-safe\lmdb-safe.cc.
+Found compiler error(s).
+
+--- File: ext\lmdb-safe\lmdb-typed.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\lmdb-safe\lmdb-typed.cc.
+Found compiler error(s).
+
+--- File: ext\probds\murmur3.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\probds\murmur3.cc.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\probds\murmur3.h:22:23: note: previous definition is here
+   22 | typedef unsigned long uint32_t;
+      |                       ^
+Found compiler error(s).
+
+--- File: ext\yahttp\yahttp\reqresp.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\yahttp\yahttp\reqresp.cpp.
+Found compiler error(s).
+
+--- File: ext\yahttp\yahttp\router.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\ext\yahttp\yahttp\router.cpp.
+Found compiler error(s).
+
+--- File: meson\atomics\atomic_add_fetch.cc ---
+
+
+--- File: meson\cxx-fs\cxx-fs.cc ---
+4 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\meson\cxx-fs\cxx-fs.cc.
+Found compiler error(s).
+
+--- File: meson\libcrypto\bn_new.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\meson\libcrypto\bn_new.cc.
+Found compiler error(s).
+
+--- File: meson\pkcs11\p11_kit_module_for_name.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\meson\pkcs11\p11_kit_module_for_name.cc.
+Found compiler error(s).
+
+--- File: meson\pthread-setname\pthread_setname_np_1arg.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\meson\pthread-setname\pthread_setname_np_1arg.cc.
+Found compiler error(s).
+
+--- File: meson\pthread-setname\pthread_setname_np_2args.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\meson\pthread-setname\pthread_setname_np_2args.cc.
+Found compiler error(s).
+
+--- File: meson\pthread-setname\pthread_setname_np_3args.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\meson\pthread-setname\pthread_setname_np_3args.cc.
+Found compiler error(s).
+
+--- File: meson\pthread-setname\pthread_set_name_np_2args.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\meson\pthread-setname\pthread_set_name_np_2args.cc.
+Found compiler error(s).
+
+--- File: meson\pthread-setname\pthread_set_name_np_void_2args.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\meson\pthread-setname\pthread_set_name_np_void_2args.cc.
+Found compiler error(s).
+
+--- File: meson\sanitizers\address-sanitizer-fiber-switching\sanitizer_finish_switch_fiber_1ptr.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\meson\sanitizers\address-sanitizer-fiber-switching\sanitizer_finish_switch_fiber_1ptr.cc.
+C:\Program Files\LLVM\lib\clang\20\include\sanitizer/common_interface_defs.h:479:22: note: candidate function not viable: requires 3 arguments, but 1 was provided
+  479 | void SANITIZER_CDECL __sanitizer_finish_switch_fiber(void *fake_stack_save,
+      |                      ^                               ~~~~~~~~~~~~~~~~~~~~~~
+  480 |                                                      const void **bottom_old,
+      |                                                      ~~~~~~~~~~~~~~~~~~~~~~~~
+  481 |                                                      size_t *size_old);
+      |                                                      ~~~~~~~~~~~~~~~~
+Found compiler error(s).
+
+--- File: meson\sanitizers\address-sanitizer-fiber-switching\sanitizer_finish_switch_fiber_3ptrs.cc ---
+
+
+--- File: meson\strerror\strerror_r.c ---
+3 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\meson\strerror\strerror_r.c.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\meson\strerror\strerror_r.c:5:15: note: did you mean 'strerror_s'?
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\string.h:46:30: note: 'strerror_s' declared here
+   46 |     _ACRTIMP errno_t __cdecl strerror_s(
+      |                              ^
+Found compiler error(s).
+
+--- File: meson\timet-sign\timet_sign.cc ---
+
+
+--- File: modules\bindbackend\bindbackend2.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\bindbackend\bindbackend2.cc.
+Found compiler error(s).
+
+--- File: modules\bindbackend\binddnssec.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\bindbackend\binddnssec.cc.
+Found compiler error(s).
+
+--- File: modules\geoipbackend\geoipbackend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\geoipbackend\geoipbackend.cc.
+Found compiler error(s).
+
+--- File: modules\geoipbackend\geoipinterface-dat.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\geoipbackend\geoipinterface-dat.cc.
+Found compiler error(s).
+
+--- File: modules\geoipbackend\geoipinterface-mmdb.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\geoipbackend\geoipinterface-mmdb.cc.
+Found compiler error(s).
+
+--- File: modules\geoipbackend\geoipinterface.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\geoipbackend\geoipinterface.cc.
+Found compiler error(s).
+
+--- File: modules\gmysqlbackend\gmysqlbackend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\gmysqlbackend\gmysqlbackend.cc.
+Found compiler error(s).
+
+--- File: modules\gmysqlbackend\smysql.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\gmysqlbackend\smysql.cc.
+Found compiler error(s).
+
+--- File: modules\godbcbackend\godbcbackend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\godbcbackend\godbcbackend.cc.
+Found compiler error(s).
+
+--- File: modules\godbcbackend\sodbc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\godbcbackend\sodbc.cc.
+Found compiler error(s).
+
+--- File: modules\gpgsqlbackend\gpgsqlbackend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\gpgsqlbackend\gpgsqlbackend.cc.
+Found compiler error(s).
+
+--- File: modules\gpgsqlbackend\spgsql.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\gpgsqlbackend\spgsql.cc.
+Found compiler error(s).
+
+--- File: modules\gsqlite3backend\gsqlite3backend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\gsqlite3backend\gsqlite3backend.cc.
+Found compiler error(s).
+
+--- File: modules\ldapbackend\ldapauthenticator.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\ldapbackend\ldapauthenticator.cc.
+Found compiler error(s).
+
+--- File: modules\ldapbackend\ldapbackend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\ldapbackend\ldapbackend.cc.
+Found compiler error(s).
+
+--- File: modules\ldapbackend\ldaputils.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\ldapbackend\ldaputils.cc.
+Found compiler error(s).
+
+--- File: modules\ldapbackend\native.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\ldapbackend\native.cc.
+Found compiler error(s).
+
+--- File: modules\ldapbackend\powerldap.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\ldapbackend\powerldap.cc.
+Found compiler error(s).
+
+--- File: modules\ldapbackend\primary.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\ldapbackend\primary.cc.
+Found compiler error(s).
+
+--- File: modules\lmdbbackend\lmdbbackend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\lmdbbackend\lmdbbackend.cc.
+Found compiler error(s).
+
+--- File: modules\lua2backend\lua2api2.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\lua2backend\lua2api2.cc.
+Found compiler error(s).
+
+--- File: modules\lua2backend\lua2backend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\lua2backend\lua2backend.cc.
+Found compiler error(s).
+
+--- File: modules\pipebackend\coprocess.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\pipebackend\coprocess.cc.
+Found compiler error(s).
+
+--- File: modules\pipebackend\pipebackend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\pipebackend\pipebackend.cc.
+Found compiler error(s).
+
+--- File: modules\remotebackend\httpconnector.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\remotebackend\httpconnector.cc.
+Found compiler error(s).
+
+--- File: modules\remotebackend\pipeconnector.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\remotebackend\pipeconnector.cc.
+Found compiler error(s).
+
+--- File: modules\remotebackend\remotebackend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\remotebackend\remotebackend.cc.
+Found compiler error(s).
+
+--- File: modules\remotebackend\test-remotebackend-http.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\remotebackend\test-remotebackend-http.cc.
+Found compiler error(s).
+
+--- File: modules\remotebackend\test-remotebackend-json.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\remotebackend\test-remotebackend-json.cc.
+Found compiler error(s).
+
+--- File: modules\remotebackend\test-remotebackend-pipe.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\remotebackend\test-remotebackend-pipe.cc.
+Found compiler error(s).
+
+--- File: modules\remotebackend\test-remotebackend-post.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\remotebackend\test-remotebackend-post.cc.
+Found compiler error(s).
+
+--- File: modules\remotebackend\test-remotebackend-unix.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\remotebackend\test-remotebackend-unix.cc.
+Found compiler error(s).
+
+--- File: modules\remotebackend\test-remotebackend-zeromq.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\remotebackend\test-remotebackend-zeromq.cc.
+Found compiler error(s).
+
+--- File: modules\remotebackend\test-remotebackend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\remotebackend\test-remotebackend.cc.
+Found compiler error(s).
+
+--- File: modules\remotebackend\unixconnector.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\remotebackend\unixconnector.cc.
+Found compiler error(s).
+
+--- File: modules\remotebackend\zmqconnector.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\remotebackend\zmqconnector.cc.
+Found compiler error(s).
+
+--- File: modules\tinydnsbackend\tinydnsbackend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\modules\tinydnsbackend\tinydnsbackend.cc.
+Found compiler error(s).
+
+--- File: pdns\arguments.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\arguments.cc.
+Found compiler error(s).
+
+--- File: pdns\auth-caches.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\auth-caches.cc.
+Found compiler error(s).
+
+--- File: pdns\auth-carbon.cc ---
+4 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\auth-carbon.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+Found compiler error(s).
+
+--- File: pdns\auth-catalogzone.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\auth-catalogzone.cc.
+Found compiler error(s).
+
+--- File: pdns\auth-main.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\auth-main.cc.
+Found compiler error(s).
+
+--- File: pdns\auth-packetcache.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\auth-packetcache.cc.
+Found compiler error(s).
+
+--- File: pdns\auth-primarycommunicator.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\auth-primarycommunicator.cc.
+Found compiler error(s).
+
+--- File: pdns\auth-querycache.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\auth-querycache.cc.
+Found compiler error(s).
+
+--- File: pdns\auth-secondarycommunicator.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\auth-secondarycommunicator.cc.
+Found compiler error(s).
+
+--- File: pdns\auth-zonecache.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\auth-zonecache.cc.
+Found compiler error(s).
+
+--- File: pdns\axfr-retriever.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\axfr-retriever.cc.
+Found compiler error(s).
+
+--- File: pdns\base32.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\base32.cc.
+Found compiler error(s).
+
+--- File: pdns\base64.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\base64.cc.
+Found compiler error(s).
+
+--- File: pdns\calidns.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\calidns.cc.
+Found compiler error(s).
+
+--- File: pdns\capabilities.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\capabilities.cc.
+Found compiler error(s).
+
+--- File: pdns\cdb.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\cdb.cc.
+Found compiler error(s).
+
+--- File: pdns\channel.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\channel.cc.
+Found compiler error(s).
+
+--- File: pdns\check-zone.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\check-zone.cc.
+Found compiler error(s).
+
+--- File: pdns\comfun.cc ---
+4 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\comfun.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+Found compiler error(s).
+
+--- File: pdns\communicator.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\communicator.cc.
+Found compiler error(s).
+
+--- File: pdns\coverage.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\coverage.cc.
+Found compiler error(s).
+
+--- File: pdns\credentials.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\credentials.cc.
+Found compiler error(s).
+
+--- File: pdns\dbdnsseckeeper.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dbdnsseckeeper.cc.
+Found compiler error(s).
+
+--- File: pdns\devpollmplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\devpollmplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\dns.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dns.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsbackend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsbackend.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsbulktest.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsbulktest.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdemog.cc ---
+4 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdemog.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+Found compiler error(s).
+
+--- File: pdns\dnsgram.cc ---
+4 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsgram.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+Found compiler error(s).
+
+--- File: pdns\dnsname.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsname.cc.
+Found compiler error(s).
+
+--- File: pdns\dnspacket.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnspacket.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsparser.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsparser.cc.
+Found compiler error(s).
+
+--- File: pdns\dnspcap.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnspcap.cc.
+Found compiler error(s).
+
+--- File: pdns\dnspcap2calidns.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnspcap2calidns.cc.
+Found compiler error(s).
+
+--- File: pdns\dnspcap2protobuf.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnspcap2protobuf.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsproxy.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsproxy.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsrecords.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsrecords.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsreplay.cc ---
+4 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsreplay.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+Found compiler error(s).
+
+--- File: pdns\dnsscan.cc ---
+4 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsscan.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\shared_mutex:209:7: note: 'shared_lock' declared here
+  209 | class shared_lock { // shareable lock
+      |       ^
+Found compiler error(s).
+
+--- File: pdns\dnsscope.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsscope.cc.
+Found compiler error(s).
+
+--- File: pdns\dnssecinfra.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnssecinfra.cc.
+Found compiler error(s).
+
+--- File: pdns\dnssecsigner.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnssecsigner.cc.
+Found compiler error(s).
+
+--- File: pdns\dnstap.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnstap.cc.
+Found compiler error(s).
+
+--- File: pdns\dnstcpbench.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnstcpbench.cc.
+Found compiler error(s).
+
+--- File: pdns\dnswasher.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnswasher.cc.
+Found compiler error(s).
+
+--- File: pdns\dnswriter.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnswriter.cc.
+Found compiler error(s).
+
+--- File: pdns\dumresp.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dumresp.cc.
+Found compiler error(s).
+
+--- File: pdns\dynhandler.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dynhandler.cc.
+Found compiler error(s).
+
+--- File: pdns\dynlistener.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dynlistener.cc.
+Found compiler error(s).
+
+--- File: pdns\dynloader.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dynloader.cc.
+Found compiler error(s).
+
+--- File: pdns\dynmessenger.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dynmessenger.cc.
+Found compiler error(s).
+
+--- File: pdns\ednscookies.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ednscookies.cc.
+Found compiler error(s).
+
+--- File: pdns\ednsextendederror.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ednsextendederror.cc.
+Found compiler error(s).
+
+--- File: pdns\ednsoptions.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ednsoptions.cc.
+Found compiler error(s).
+
+--- File: pdns\ednspadding.cc ---
+
+
+--- File: pdns\ednssubnet.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ednssubnet.cc.
+Found compiler error(s).
+
+--- File: pdns\epollmplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\epollmplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\fstrm_logger.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\fstrm_logger.cc.
+Found compiler error(s).
+
+--- File: pdns\fuzz_dnslabeltext_parseRFC1035CharString.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\fuzz_dnslabeltext_parseRFC1035CharString.cc.
+Found compiler error(s).
+
+--- File: pdns\fuzz_moadnsparser.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\fuzz_moadnsparser.cc.
+Found compiler error(s).
+
+--- File: pdns\fuzz_packetcache.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\fuzz_packetcache.cc.
+Found compiler error(s).
+
+--- File: pdns\fuzz_proxyprotocol.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\fuzz_proxyprotocol.cc.
+Found compiler error(s).
+
+--- File: pdns\fuzz_yahttp.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\fuzz_yahttp.cc.
+Found compiler error(s).
+
+--- File: pdns\fuzz_zoneparsertng.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\fuzz_zoneparsertng.cc.
+Found compiler error(s).
+
+--- File: pdns\gettime.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\gettime.cc.
+Found compiler error(s).
+
+--- File: pdns\gss_context.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\gss_context.cc.
+Found compiler error(s).
+
+--- File: pdns\inflighter.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\inflighter.cc.
+Found compiler error(s).
+
+--- File: pdns\ipcipher.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ipcipher.cc.
+Found compiler error(s).
+
+--- File: pdns\iputils.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\iputils.cc.
+Found compiler error(s).
+
+--- File: pdns\ixfr.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ixfr.cc.
+Found compiler error(s).
+
+--- File: pdns\ixfrdist-stats.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ixfrdist-stats.cc.
+Found compiler error(s).
+
+--- File: pdns\ixfrdist-web.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ixfrdist-web.cc.
+Found compiler error(s).
+
+--- File: pdns\ixfrdist.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ixfrdist.cc.
+Found compiler error(s).
+
+--- File: pdns\ixfrutils.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ixfrutils.cc.
+Found compiler error(s).
+
+--- File: pdns\ixplore.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ixplore.cc.
+Found compiler error(s).
+
+--- File: pdns\json.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\json.cc.
+Found compiler error(s).
+
+--- File: pdns\kqueuemplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\kqueuemplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\kvresp.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\kvresp.cc.
+Found compiler error(s).
+
+--- File: pdns\libssl.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\libssl.cc.
+Found compiler error(s).
+
+--- File: pdns\logger.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\logger.cc.
+Found compiler error(s).
+
+--- File: pdns\lua-auth4.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\lua-auth4.cc.
+Found compiler error(s).
+
+--- File: pdns\lua-base4.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\lua-base4.cc.
+Found compiler error(s).
+
+--- File: pdns\lua-record.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\lua-record.cc.
+Found compiler error(s).
+
+--- File: pdns\malloctrace.cc ---
+4 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\malloctrace.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\mutex:444:6: note: candidate function template not viable: requires at least 2 arguments, but 1 was provided
+  444 | void lock(_Lock0& _Lk0, _Lock1& _Lk1, _LockN&... _LkN) { // lock multiple locks, without deadlock
+      |      ^    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Found compiler error(s).
+
+--- File: pdns\minicurl.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\minicurl.cc.
+Found compiler error(s).
+
+--- File: pdns\misc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\misc.cc.
+Found compiler error(s).
+
+--- File: pdns\nameserver.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\nameserver.cc.
+Found compiler error(s).
+
+--- File: pdns\notify.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\notify.cc.
+Found compiler error(s).
+
+--- File: pdns\nproxy.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\nproxy.cc.
+Found compiler error(s).
+
+--- File: pdns\nsec3dig.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\nsec3dig.cc.
+Found compiler error(s).
+
+--- File: pdns\nsecrecords.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\nsecrecords.cc.
+Found compiler error(s).
+
+--- File: pdns\opensslsigners.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\opensslsigners.cc.
+Found compiler error(s).
+
+--- File: pdns\packethandler.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\packethandler.cc.
+Found compiler error(s).
+
+--- File: pdns\pdnsutil.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\pdnsutil.cc.
+Found compiler error(s).
+
+--- File: pdns\pkcs11signers.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\pkcs11signers.cc.
+Found compiler error(s).
+
+--- File: pdns\pollmplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\pollmplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\portsmplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\portsmplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\protozero-trace.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\protozero-trace.cc.
+Found compiler error(s).
+
+--- File: pdns\protozero.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\protozero.cc.
+Found compiler error(s).
+
+--- File: pdns\proxy-protocol.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\proxy-protocol.cc.
+Found compiler error(s).
+
+--- File: pdns\qtype.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\qtype.cc.
+Found compiler error(s).
+
+--- File: pdns\query-local-address.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\query-local-address.cc.
+Found compiler error(s).
+
+--- File: pdns\rcpgenerator.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\rcpgenerator.cc.
+Found compiler error(s).
+
+--- File: pdns\remote_logger.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\remote_logger.cc.
+Found compiler error(s).
+
+--- File: pdns\remote_logger_pool.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\remote_logger_pool.cc.
+Found compiler error(s).
+
+--- File: pdns\resolver.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\resolver.cc.
+Found compiler error(s).
+
+--- File: pdns\responsestats-auth.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\responsestats-auth.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\type_traits:1171:44: note: in instantiation of template class 'std::_Aligned<8, 64, double, false>' requested here
+ 1171 |     using type                  = typename _Aligned<_Len, _Align, _Next, _Fits>::type;
+      |                                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\type_traits:1178:44: note: in instantiation of template class 'std::_Aligned<8, 64, int, false>' requested here
+ 1178 |     using type                  = typename _Aligned<_Len, _Align, _Next, _Fits>::type;
+      |                                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\type_traits:1185:44: note: in instantiation of template class 'std::_Aligned<8, 64, short, false>' requested here
+ 1185 |     using type                  = typename _Aligned<_Len, _Align, _Next, _Fits>::type;
+      |                                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\type_traits:1193:44: note: in instantiation of template class 'std::_Aligned<8, 64, char, false>' requested here
+ 1193 |     using type                  = typename _Aligned<_Len, _Align, _Next, _Fits>::type;
+      |                                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\type_traits:1197:1: note: in instantiation of template class 'std::_Aligned_storage<8, 64>' requested here
+ 1197 | using _Aligned_storage_t = typename _Aligned_storage<_Len, _Align>::type;
+      | ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\type_traits:1205:1: note: in instantiation of template type alias '_Aligned_storage_t' requested here
+ 1205 | using aligned_storage_t _CXX23_DEPRECATE_ALIGNED_STORAGE = _Aligned_storage_t<_Len, _Align>;
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\stat_t.hh:88:19: note: in instantiation of template type alias 'aligned_storage_t' requested here
+   88 |     typename std::aligned_storage_t<sizeof(atomic_t), CPU_LEVEL1_DCACHE_LINESIZE> counter;
+      |                   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\histogram.hh:66:18: note: in instantiation of template class 'pdns::stat_t_trait<unsigned long long>' requested here
+   66 |   mutable stat_t d_count{0};
+      |                  ^
+Found compiler error(s).
+
+--- File: pdns\responsestats.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\responsestats.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\type_traits:1171:44: note: in instantiation of template class 'std::_Aligned<8, 64, double, false>' requested here
+ 1171 |     using type                  = typename _Aligned<_Len, _Align, _Next, _Fits>::type;
+      |                                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\type_traits:1178:44: note: in instantiation of template class 'std::_Aligned<8, 64, int, false>' requested here
+ 1178 |     using type                  = typename _Aligned<_Len, _Align, _Next, _Fits>::type;
+      |                                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\type_traits:1185:44: note: in instantiation of template class 'std::_Aligned<8, 64, short, false>' requested here
+ 1185 |     using type                  = typename _Aligned<_Len, _Align, _Next, _Fits>::type;
+      |                                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\type_traits:1193:44: note: in instantiation of template class 'std::_Aligned<8, 64, char, false>' requested here
+ 1193 |     using type                  = typename _Aligned<_Len, _Align, _Next, _Fits>::type;
+      |                                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\type_traits:1197:1: note: in instantiation of template class 'std::_Aligned_storage<8, 64>' requested here
+ 1197 | using _Aligned_storage_t = typename _Aligned_storage<_Len, _Align>::type;
+      | ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\type_traits:1205:1: note: in instantiation of template type alias '_Aligned_storage_t' requested here
+ 1205 | using aligned_storage_t _CXX23_DEPRECATE_ALIGNED_STORAGE = _Aligned_storage_t<_Len, _Align>;
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\stat_t.hh:88:19: note: in instantiation of template type alias 'aligned_storage_t' requested here
+   88 |     typename std::aligned_storage_t<sizeof(atomic_t), CPU_LEVEL1_DCACHE_LINESIZE> counter;
+      |                   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\histogram.hh:66:18: note: in instantiation of template class 'pdns::stat_t_trait<unsigned long long>' requested here
+   66 |   mutable stat_t d_count{0};
+      |                  ^
+Found compiler error(s).
+
+--- File: pdns\rfc2136handler.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\rfc2136handler.cc.
+Found compiler error(s).
+
+--- File: pdns\saxfr.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\saxfr.cc.
+Found compiler error(s).
+
+--- File: pdns\sdig.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\sdig.cc.
+Found compiler error(s).
+
+--- File: pdns\secpoll-auth.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\secpoll-auth.cc.
+Found compiler error(s).
+
+--- File: pdns\secpoll.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\secpoll.cc.
+Found compiler error(s).
+
+--- File: pdns\serialtweaker.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\serialtweaker.cc.
+Found compiler error(s).
+
+--- File: pdns\shuffle.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\shuffle.cc.
+Found compiler error(s).
+
+--- File: pdns\signingpipe.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\signingpipe.cc.
+Found compiler error(s).
+
+--- File: pdns\sillyrecords.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\sillyrecords.cc.
+Found compiler error(s).
+
+--- File: pdns\snmp-agent.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\snmp-agent.cc.
+Found compiler error(s).
+
+--- File: pdns\sodiumsigners.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\sodiumsigners.cc.
+Found compiler error(s).
+
+--- File: pdns\speedtest.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\speedtest.cc.
+Found compiler error(s).
+
+--- File: pdns\ssqlite3.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ssqlite3.cc.
+Found compiler error(s).
+
+--- File: pdns\standalone_fuzz_target_runner.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\standalone_fuzz_target_runner.cc.
+Found compiler error(s).
+
+--- File: pdns\statbag.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\statbag.cc.
+Found compiler error(s).
+
+--- File: pdns\statnode.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\statnode.cc.
+Found compiler error(s).
+
+--- File: pdns\stubquery.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\stubquery.cc.
+Found compiler error(s).
+
+--- File: pdns\stubresolver.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\stubresolver.cc.
+Found compiler error(s).
+
+--- File: pdns\svc-records.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\svc-records.cc.
+Found compiler error(s).
+
+--- File: pdns\tcpiohandler.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\tcpiohandler.cc.
+Found compiler error(s).
+
+--- File: pdns\tcpreceiver.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\tcpreceiver.cc.
+Found compiler error(s).
+
+--- File: pdns\test-arguments_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-arguments_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-auth-zonecache_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-auth-zonecache_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-base32_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-base32_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-base64_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-base64_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-bindparser_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-bindparser_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-channel.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-channel.cc.
+Found compiler error(s).
+
+--- File: pdns\test-communicator_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-communicator_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\test-credentials_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-credentials_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-digests_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-digests_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\test-distributor_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-distributor_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\test-dnsname_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-dnsname_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-dnsparser_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-dnsparser_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-dnsparser_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-dnsparser_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\test-dnsrecordcontent.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-dnsrecordcontent.cc.
+Found compiler error(s).
+
+--- File: pdns\test-dnsrecords_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-dnsrecords_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-dnswriter_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-dnswriter_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-dns_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-dns_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-dns_random_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-dns_random_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\test-ednscookie_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-ednscookie_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-ipcrypt_cc.cc ---
+
+
+--- File: pdns\test-iputils_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-iputils_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\test-ixfr_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-ixfr_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-lock_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-lock_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\test-luawrapper.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-luawrapper.cc.
+Found compiler error(s).
+
+--- File: pdns\test-lua_auth4_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-lua_auth4_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-misc_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-misc_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\test-mplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-mplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\test-nameserver_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-nameserver_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-packetcache_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-packetcache_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-packetcache_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-packetcache_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\test-protozero-trace.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-protozero-trace.cc.
+Found compiler error(s).
+
+--- File: pdns\test-proxy_protocol_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-proxy_protocol_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-rcpgenerator_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-rcpgenerator_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-sha_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-sha_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\test-sholder_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-sholder_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\test-signers.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-signers.cc.
+Found compiler error(s).
+
+--- File: pdns\test-statbag_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-statbag_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-svc_records_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-svc_records_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-trusted-notification-proxy_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-trusted-notification-proxy_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-tsig.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-tsig.cc.
+Found compiler error(s).
+
+--- File: pdns\test-ueberbackend_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-ueberbackend_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-webserver_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-webserver_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-zonemd_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-zonemd_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\test-zoneparser_tng_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\test-zoneparser_tng_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\testrunner.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\testrunner.cc.
+Found compiler error(s).
+
+--- File: pdns\threadname.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\threadname.cc.
+Found compiler error(s).
+
+--- File: pdns\tkey.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\tkey.cc.
+Found compiler error(s).
+
+--- File: pdns\trusted-notification-proxy.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\trusted-notification-proxy.cc.
+Found compiler error(s).
+
+--- File: pdns\tsig-tests.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\tsig-tests.cc.
+Found compiler error(s).
+
+--- File: pdns\tsigutils.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\tsigutils.cc.
+Found compiler error(s).
+
+--- File: pdns\tsigverifier.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\tsigverifier.cc.
+Found compiler error(s).
+
+--- File: pdns\ueberbackend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ueberbackend.cc.
+Found compiler error(s).
+
+--- File: pdns\unix_semaphore.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\unix_semaphore.cc.
+Found compiler error(s).
+
+--- File: pdns\unix_utility.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\unix_utility.cc.
+Found compiler error(s).
+
+--- File: pdns\uuid-utils.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\uuid-utils.cc.
+Found compiler error(s).
+
+--- File: pdns\validate.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\validate.cc.
+Found compiler error(s).
+
+--- File: pdns\version.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\version.cc.
+Found compiler error(s).
+
+--- File: pdns\webserver.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\webserver.cc.
+Found compiler error(s).
+
+--- File: pdns\ws-api.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ws-api.cc.
+Found compiler error(s).
+
+--- File: pdns\ws-auth.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\ws-auth.cc.
+Found compiler error(s).
+
+--- File: pdns\zone2json.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\zone2json.cc.
+Found compiler error(s).
+
+--- File: pdns\zone2ldap.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\zone2ldap.cc.
+Found compiler error(s).
+
+--- File: pdns\zone2sql.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\zone2sql.cc.
+Found compiler error(s).
+
+--- File: pdns\zonemd.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\zonemd.cc.
+Found compiler error(s).
+
+--- File: pdns\zoneparser-tng.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\zoneparser-tng.cc.
+Found compiler error(s).
+
+--- File: pdns\backends\gsql\gsqlbackend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\backends\gsql\gsqlbackend.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\bpf-filter.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\bpf-filter.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\capabilities.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\capabilities.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\cdb.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\cdb.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\channel.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\channel.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\coverage.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\coverage.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\credentials.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\credentials.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\delaypipe.cc ---
+16 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\delaypipe.cc.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\delaypipe.cc:85:15: note: previous definition is here
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\delaypipe.cc:91:20: note: previous definition is here
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\delaypipe.cc:97:20: note: previous definition is here
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\delaypipe.cc:111:15: note: previous definition is here
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\delaypipe.cc:118:20: note: previous definition is here
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\devpollmplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\devpollmplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dns.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dns.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnscrypt.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnscrypt.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-actions-factory.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-actions-factory.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-actions.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-actions.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-async.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-async.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-backend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-backend.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-cache.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-cache.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-carbon.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-carbon.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-concurrent-connections.cc ---
+12 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-concurrent-connections.cc.
+note: 'size_t' declared here
+note: 'size_t' declared here
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-configuration-yaml.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-configuration-yaml.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-configuration.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-configuration.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-console-completion.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-console-completion.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-console.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-console.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-crypto.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-crypto.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-discovery.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-discovery.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-dnscrypt.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-dnscrypt.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-dnsparser.cc ---
+20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-dnsparser.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-dnsquestion.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-dnsquestion.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-doh-common.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-doh-common.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-dynblocks.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-dynblocks.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-dynbpf.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-dynbpf.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-ecs.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-ecs.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-edns.cc ---
+20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-edns.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\xstring:3353:19: note: 'std::string' declared here
+ 3353 | _EXPORT_STD using string  = basic_string<char, char_traits<char>, allocator<char>>;
+      |                   ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\xstring:3353:19: note: 'std::string' declared here
+ 3353 | _EXPORT_STD using string  = basic_string<char, char_traits<char>, allocator<char>>;
+      |                   ^
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-frontend.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-frontend.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-healthchecks.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-healthchecks.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-idstate.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-idstate.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-internal-queries.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-internal-queries.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-ipcrypt2.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-ipcrypt2.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-kvs.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-kvs.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lbpolicies.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lbpolicies.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-actions.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-actions.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-bindings-dnscrypt.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-bindings-dnscrypt.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-bindings-dnsparser.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-bindings-dnsparser.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-bindings-dnsquestion.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-bindings-dnsquestion.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-bindings-kvs.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-bindings-kvs.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-bindings-network.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-bindings-network.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-bindings-packetcache.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-bindings-packetcache.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-bindings-protobuf.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-bindings-protobuf.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-bindings-rings.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-bindings-rings.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-bindings.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-bindings.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-configuration-items.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-configuration-items.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-ffi.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-ffi.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-hooks.cc ---
+1 warning and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-hooks.cc.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-inspection-ffi.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-inspection-ffi.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-inspection.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-inspection.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-network.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-network.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-rules.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-rules.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-vars.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-vars.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua-web.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua-web.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-lua.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-lua.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-mac-address.cc ---
+20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-mac-address.cc.
+note: 'size_t' declared here
+note: 'size_t' declared here
+note: 'size_t' declared here
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-metrics.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-metrics.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-nghttp2-in.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-nghttp2-in.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-nghttp2.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-nghttp2.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-opentelemetry.cc ---
+1 warning and 20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-opentelemetry.cc.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-opentelemetry.hh:65:7: note: 'Tracer' declared here
+   65 | class Tracer : public std::enable_shared_from_this<Tracer>
+      |       ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-protobuf.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-protobuf.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-protocols.cc ---
+
+
+--- File: pdns\dnsdistdist\dnsdist-proxy-protocol.cc ---
+19 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-proxy-protocol.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-query-count.cc ---
+2 warnings and 4 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-query-count.cc.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-random.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-random.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-resolver.cc ---
+2 warnings and 20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-resolver.cc.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-rings.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-rings.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-rule-chains.cc ---
+2 warnings and 17 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-rule-chains.cc.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-rules.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-rules.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-secpoll.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-secpoll.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-self-answers.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-self-answers.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-session-cache.cc ---
+3 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-session-cache.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-snmp.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-snmp.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-svc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-svc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-systemd.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-systemd.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-tcp-downstream.cc ---
+9 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-tcp-downstream.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-tcp.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-tcp.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-web.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-web.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-xsk.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-xsk.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsname.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsname.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsparser.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsparser.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnstap.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnstap.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnswriter.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnswriter.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\doh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\doh.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\doh3.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\doh3.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dolog.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dolog.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\doq-common.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\doq-common.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\doq.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\doq.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ednscookies.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ednscookies.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ednsextendederror.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ednsextendederror.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ednsoptions.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ednsoptions.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ednssubnet.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ednssubnet.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\epollmplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\epollmplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\fstrm_logger.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\fstrm_logger.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\fuzz_dnsdistcache.cc ---
+20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\fuzz_dnsdistcache.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\unordered_map:61:7: note: 'unordered_map' declared here
+   61 | class unordered_map : public _Hash<_Umap_traits<_Kty, _Ty, _Uhash_compare<_Kty, _Hasher, _Keyeq>, _Alloc, false>> {
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\unordered_map:61:7: note: template is declared here
+   59 | _EXPORT_STD template <class _Kty, class _Ty, class _Hasher = hash<_Kty>, class _Keyeq = equal_to<_Kty>,
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   60 |     class _Alloc = allocator<pair<const _Kty, _Ty>>>
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   61 | class unordered_map : public _Hash<_Umap_traits<_Kty, _Ty, _Uhash_compare<_Kty, _Hasher, _Keyeq>, _Alloc, false>> {
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\tuple:905:65: note: 'get' declared here
+  905 | _NODISCARD constexpr tuple_element_t<_Index, tuple<_Types...>>& get(tuple<_Types...>& _Tuple) noexcept {
+      |                                                                 ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\tuple:905:65: note: 'get' declared here
+  905 | _NODISCARD constexpr tuple_element_t<_Index, tuple<_Types...>>& get(tuple<_Types...>& _Tuple) noexcept {
+      |                                                                 ^
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\fuzz_xsk.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\fuzz_xsk.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\gettime.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\gettime.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ipcipher.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ipcipher.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\iputils.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\iputils.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\kqueuemplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\kqueuemplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\libssl.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\libssl.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\misc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\misc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\pollmplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\pollmplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\portsmplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\portsmplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\protozero-trace.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\protozero-trace.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\protozero.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\protozero.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\proxy-protocol.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\proxy-protocol.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\qtype.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\qtype.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\remote_logger.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\remote_logger.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\remote_logger_pool.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\remote_logger_pool.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\snmp-agent.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\snmp-agent.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\standalone_fuzz_target_runner.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\standalone_fuzz_target_runner.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\statnode.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\statnode.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\svc-records.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\svc-records.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\tcpiohandler.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\tcpiohandler.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-base64_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-base64_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-channel.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-channel.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-connectionmanagement_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-connectionmanagement_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-credentials_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-credentials_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-delaypipe_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-delaypipe_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnscrypt_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnscrypt_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdist-connections-cache.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdist-connections-cache.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdist-dnsparser.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdist-dnsparser.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdist-ipcrypt2_cc.cc ---
+
+
+--- File: pdns\dnsdistdist\test-dnsdist-lua-ffi.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdist-lua-ffi.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdist-opentelemetry_cc.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdist-opentelemetry_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistasync.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistasync.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistbackend_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistbackend_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistbackoff.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistbackoff.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistdynblocks_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistdynblocks_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistedns.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistedns.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistkvs_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistkvs_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistlbpolicies_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistlbpolicies_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistluanetwork.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistluanetwork.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistnghttp2-in_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistnghttp2-in_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistnghttp2_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistnghttp2_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistpacketcache_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistpacketcache_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistrings_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistrings_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistrules_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistrules_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistserverpool.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistserverpool.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdistsvc_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdistsvc_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdisttcp_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdisttcp_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsdist_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsdist_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dnsparser_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dnsparser_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-dns_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-dns_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-iputils_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-iputils_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-luawrapper.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-luawrapper.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-mplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-mplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-proxy_protocol_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-proxy_protocol_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\test-sholder_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\test-sholder_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\testrunner.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\testrunner.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\threadname.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\threadname.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\uuid-utils.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\uuid-utils.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\xsk.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\xsk.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\dnsdist-rust-lib\dnsdist-configuration-yaml-items-pre-in.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\dnsdist-rust-lib\dnsdist-configuration-yaml-items-pre-in.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ext\arc4random\arc4random.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ext\arc4random\arc4random.c.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ext\arc4random\arc4random_uniform.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ext\arc4random\arc4random_uniform.c.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ext\arc4random\bsd-getentropy.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ext\arc4random\bsd-getentropy.c.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ext\arc4random\explicit_bzero.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ext\arc4random\explicit_bzero.c.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ext\ipcrypt\ipcrypt.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ext\ipcrypt\ipcrypt.c.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ext\ipcrypt2\ipcrypt2.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ext\ipcrypt2\ipcrypt2.c.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ext\json11\json11.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ext\json11\json11.cpp.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ext\lmdb-safe\lmdb-safe.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ext\lmdb-safe\lmdb-safe.cc.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ext\yahttp\yahttp\reqresp.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ext\yahttp\yahttp\reqresp.cpp.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\ext\yahttp\yahttp\router.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\ext\yahttp\yahttp\router.cpp.
+Found compiler error(s).
+
+--- File: pdns\dnsdistdist\meson\libcrypto\bn_new.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\dnsdistdist\meson\libcrypto\bn_new.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\aggressive_nsec.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\aggressive_nsec.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\arguments.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\arguments.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\axfr-retriever.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\axfr-retriever.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\base32.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\base32.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\base64.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\base64.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\capabilities.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\capabilities.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\channel.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\channel.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\coverage.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\coverage.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\credentials.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\credentials.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\devpollmplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\devpollmplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\dns.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\dns.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\dnsname.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\dnsname.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\dnsparser.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\dnsparser.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\dnsrecords.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\dnsrecords.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\dnssecinfra.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\dnssecinfra.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\dnstap.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\dnstap.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\dnswriter.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\dnswriter.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ednscookies.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ednscookies.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ednsextendederror.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ednsextendederror.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ednsoptions.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ednsoptions.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ednspadding.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ednspadding.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ednssubnet.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ednssubnet.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\epollmplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\epollmplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\filterpo.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\filterpo.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\fstrm_logger.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\fstrm_logger.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\gettime.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\gettime.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\gss_context.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\gss_context.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\iputils.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\iputils.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ixfr.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ixfr.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\json.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\json.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\kqueuemplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\kqueuemplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\libssl.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\libssl.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\logger.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\logger.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\logging.cc ---
+20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\logging.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\lua-base4.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\lua-base4.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\lua-recursor4.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\lua-recursor4.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\lwres.cc ---
+3 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\lwres.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\malloctrace.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\malloctrace.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\minicurl.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\minicurl.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\misc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\misc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\mtasker_context.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\mtasker_context.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\negcache.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\negcache.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\nod.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\nod.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\nsecrecords.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\nsecrecords.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\opensslsigners.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\opensslsigners.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\pdns_recursor.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\pdns_recursor.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\pollmplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\pollmplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\portsmplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\portsmplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\protozero-trace.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\protozero-trace.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\protozero.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\protozero.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\proxy-protocol.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\proxy-protocol.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\pubsuffixloader.cc ---
+19 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\pubsuffixloader.cc.
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\ctype.h:66:56: note: 'tolower' declared here
+   66 | _Check_return_ _CRT_JIT_INTRINSIC _ACRTIMP int __cdecl tolower(_In_ int _C);
+      |                                                        ^
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\ctype.h:66:73: note: passing argument to parameter '_C' here
+   66 | _Check_return_ _CRT_JIT_INTRINSIC _ACRTIMP int __cdecl tolower(_In_ int _C);
+      |                                                                         ^
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h:216:40: note: '_dlog' declared here
+  216 | _Check_return_ _ACRTIMP double __cdecl _dlog(_In_ double _X, _In_ int _Baseflag);
+      |                                        ^
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h:216:40: note: '_dlog' declared here
+  216 | _Check_return_ _ACRTIMP double __cdecl _dlog(_In_ double _X, _In_ int _Baseflag);
+      |                                        ^
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_math.h:216:40: note: '_dlog' declared here
+  216 | _Check_return_ _ACRTIMP double __cdecl _dlog(_In_ double _X, _In_ int _Baseflag);
+      |                                        ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\iosfwd:187:7: note: template is declared here
+  187 | class basic_istringstream;
+      |       ^
+Found compiler error(s).
+
+--- File: pdns\recursordist\qtype.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\qtype.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\query-local-address.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\query-local-address.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rcpgenerator.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rcpgenerator.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-carbon.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-carbon.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-cookiestore.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-cookiestore.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-eventtrace.cc ---
+20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-eventtrace.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-lua-conf.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-lua-conf.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-main.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-main.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-nsspeeds.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-nsspeeds.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-protozero.cc ---
+20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-protozero.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\unordered_map:61:7: note: 'unordered_map' declared here
+   61 | class unordered_map : public _Hash<_Umap_traits<_Kty, _Ty, _Uhash_compare<_Kty, _Hasher, _Keyeq>, _Alloc, false>> {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\filterpo.hh:115:11: note: to match this '('
+  115 |     Policy(PolicyKind kind, PolicyType type, int32_t ttl = 0, std::shared_ptr<PolicyZoneData> data = nullptr, const std::vector<std::shared_ptr<const DNSRecordContent>>& custom = {}) :
+      |           ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\unordered_map:61:7: note: 'unordered_map' declared here
+   61 | class unordered_map : public _Hash<_Umap_traits<_Kty, _Ty, _Uhash_compare<_Kty, _Hasher, _Keyeq>, _Alloc, false>> {
+      |       ^
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-responsestats.cc ---
+14 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-responsestats.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-snmp.cc ---
+7 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-snmp.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-system-resolve.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-system-resolve.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-taskqueue.cc ---
+8 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-taskqueue.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-tcounters.cc ---
+20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-tcounters.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\unordered_map:61:7: note: 'unordered_map' declared here
+   61 | class unordered_map : public _Hash<_Umap_traits<_Kty, _Ty, _Uhash_compare<_Kty, _Hasher, _Keyeq>, _Alloc, false>> {
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\unordered_map:61:7: note: template is declared here
+   59 | _EXPORT_STD template <class _Kty, class _Ty, class _Hasher = hash<_Kty>, class _Keyeq = equal_to<_Kty>,
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   60 |     class _Alloc = allocator<pair<const _Kty, _Ty>>>
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   61 | class unordered_map : public _Hash<_Umap_traits<_Kty, _Ty, _Uhash_compare<_Kty, _Hasher, _Keyeq>, _Alloc, false>> {
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\filterpo.hh:115:11: note: to match this '('
+  115 |     Policy(PolicyKind kind, PolicyType type, int32_t ttl = 0, std::shared_ptr<PolicyZoneData> data = nullptr, const std::vector<std::shared_ptr<const DNSRecordContent>>& custom = {}) :
+      |           ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\unordered_map:61:7: note: 'unordered_map' declared here
+   61 | class unordered_map : public _Hash<_Umap_traits<_Kty, _Ty, _Uhash_compare<_Kty, _Hasher, _Keyeq>, _Alloc, false>> {
+      |       ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\unordered_map:61:7: note: template is declared here
+   59 | _EXPORT_STD template <class _Kty, class _Ty, class _Hasher = hash<_Kty>, class _Keyeq = equal_to<_Kty>,
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   60 |     class _Alloc = allocator<pair<const _Kty, _Ty>>>
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   61 | class unordered_map : public _Hash<_Umap_traits<_Kty, _Ty, _Uhash_compare<_Kty, _Hasher, _Keyeq>, _Alloc, false>> {
+      |       ^
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-tcp.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-tcp.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-tcpout.cc ---
+1 warning and 20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-tcpout.cc.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-tcpout.hh:37:17: note: forward declaration of 'timeval'
+   37 |   static struct timeval s_maxIdleTime;
+      |                 ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-xfr.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-xfr.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-xfrtracker.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-xfrtracker.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-zonetocache.cc ---
+4 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-zonetocache.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\recpacketcache.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\recpacketcache.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\recursor_cache.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\recursor_cache.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\reczones-helpers.cc ---
+4 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\reczones-helpers.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\reczones.cc ---
+3 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\reczones.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec_channel.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec_channel.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec_channel_rec.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec_channel_rec.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec_control.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec_control.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\remote_logger.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\remote_logger.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\resolver.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\resolver.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rpzloader.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rpzloader.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\secpoll-recursor.cc ---
+12 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\secpoll-recursor.cc.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\cstdint:25:25: note: 'uint8_t' declared here
+   25 | _EXPORT_STD using _CSTD uint8_t;
+      |                         ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:22:28: note: 'uint8_t' declared here
+   22 | typedef unsigned char      uint8_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:22:28: note: 'uint8_t' declared here
+   22 | typedef unsigned char      uint8_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\cstdint:25:25: note: 'uint8_t' declared here
+   25 | _EXPORT_STD using _CSTD uint8_t;
+      |                         ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:22:28: note: 'uint8_t' declared here
+   22 | typedef unsigned char      uint8_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:22:28: note: 'uint8_t' declared here
+   22 | typedef unsigned char      uint8_t;
+      |                            ^
+Found compiler error(s).
+
+--- File: pdns\recursordist\secpoll.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\secpoll.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\shuffle.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\shuffle.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\sillyrecords.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\sillyrecords.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\snmp-agent.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\snmp-agent.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\sodiumsigners.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\sodiumsigners.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\sortlist.cc ---
+20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\sortlist.cc.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\sortlist.hh:32:8: note: 'SortListOrderCmp' declared here
+   32 | struct SortListOrderCmp
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\sortlist.hh:32:8: note: 'SortListOrderCmp' declared here
+   32 | struct SortListOrderCmp
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\sortlist.hh:32:8: note: definition of 'SortListOrderCmp' is not complete until the closing '}'
+   32 | struct SortListOrderCmp
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\sortlist.hh:32:8: note: 'SortListOrderCmp' declared here
+   32 | struct SortListOrderCmp
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\sortlist.hh:32:8: note: 'SortListOrderCmp' declared here
+   32 | struct SortListOrderCmp
+      |        ^
+Found compiler error(s).
+
+--- File: pdns\recursordist\svc-records.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\svc-records.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\syncres.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\syncres.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\taskqueue.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\taskqueue.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\tcpiohandler.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\tcpiohandler.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-aggressive_nsec_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-aggressive_nsec_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-arguments_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-arguments_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-base32_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-base32_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-base64_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-base64_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-credentials_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-credentials_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-dnsname_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-dnsname_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-dnsparser_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-dnsparser_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-dnsrecordcontent.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-dnsrecordcontent.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-dnsrecords_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-dnsrecords_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-dns_random_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-dns_random_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-ednscookie_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-ednscookie_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-ednsoptions_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-ednsoptions_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-filterpo_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-filterpo_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-histogram_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-histogram_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-iputils_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-iputils_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-ixfr_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-ixfr_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-luawrapper.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-luawrapper.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-misc_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-misc_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-mplexer.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-mplexer.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-mtasker.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-mtasker.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-negcache_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-negcache_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-nod_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-nod_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-packetcache_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-packetcache_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-protozero-trace.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-protozero-trace.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-rcpgenerator_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-rcpgenerator_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-rec-system-resolve.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-rec-system-resolve.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-rec-taskqueue.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-rec-taskqueue.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-rec-tcounters_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-rec-tcounters_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-rec-zonetocache.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-rec-zonetocache.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-recpacketcache_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-recpacketcache_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-recursorcache_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-recursorcache_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-reczones-helpers.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-reczones-helpers.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-rpzloader_cc.cc ---
+2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-rpzloader_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-secpoll_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-secpoll_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-settings.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-settings.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-sholder_hh.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-sholder_hh.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-shuffle_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-shuffle_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-signers.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-signers.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-syncres_cc.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-syncres_cc.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-syncres_cc1.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-syncres_cc1.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-syncres_cc10.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-syncres_cc10.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-syncres_cc2.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-syncres_cc2.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-syncres_cc3.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-syncres_cc3.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-syncres_cc4.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-syncres_cc4.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-syncres_cc5.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-syncres_cc5.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-syncres_cc6.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-syncres_cc6.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-syncres_cc7.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-syncres_cc7.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-syncres_cc8.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-syncres_cc8.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-syncres_cc9.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-syncres_cc9.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\test-tsig.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\test-tsig.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\testrunner.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\testrunner.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\threadname.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\threadname.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\tsigverifier.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\tsigverifier.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\unix_utility.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\unix_utility.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\uuid-utils.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\uuid-utils.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\validate-recursor.cc ---
+13 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\validate-recursor.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\validate.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\validate.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\version.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\version.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\webserver.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\webserver.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ws-api.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ws-api.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ws-recursor.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ws-recursor.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\zonemd.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\zonemd.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\zoneparser-tng.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\zoneparser-tng.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ext\arc4random\arc4random.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ext\arc4random\arc4random.c.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ext\arc4random\arc4random_uniform.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ext\arc4random\arc4random_uniform.c.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ext\arc4random\bsd-getentropy.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ext\arc4random\bsd-getentropy.c.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ext\arc4random\explicit_bzero.c ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ext\arc4random\explicit_bzero.c.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ext\json11\json11.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ext\json11\json11.cpp.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ext\probds\murmur3.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ext\probds\murmur3.cc.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ext\yahttp\yahttp\reqresp.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ext\yahttp\yahttp\reqresp.cpp.
+Found compiler error(s).
+
+--- File: pdns\recursordist\ext\yahttp\yahttp\router.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\ext\yahttp\yahttp\router.cpp.
+Found compiler error(s).
+
+--- File: pdns\recursordist\rec-rust-lib\cxxsupport.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\pdns\pdns\recursordist\rec-rust-lib\cxxsupport.cc.
+Found compiler error(s).

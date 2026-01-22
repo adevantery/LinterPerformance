@@ -1,0 +1,1006 @@
+=== clang-tidy MEMORY CHECKS for Paddle2ONNX ===
+Using config: memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml
+
+
+--- File: paddle2onnx\converter.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\cpp2py_export.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\onnx_reader.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\paddle_reader.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\exporter.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\loop.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\onnx_helper.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\select_input.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\while.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\activation\activation.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\activation\cosh.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\activation\hardtanh.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\activation\hard_shrink.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\activation\hard_sigmoid.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\activation\hard_swish.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\activation\relu6.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\activation\sigmoid.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\activation\sign.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\activation\sinh.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\activation\swish.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\debug\print.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\detection\multiclass_nms.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\detection\roi_align.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\detection\yolo_box.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\affine_channel.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\batch_norm.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\conv2d.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\conv2d_transpose.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\conv3d.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\conv3d_transpose.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\data_norm.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\deform_conv2d.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\dropout.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\group_norm.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\instance_norm.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\interpolate.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\layer_norm.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\norm.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\pad.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\pad3d.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\pool2d.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\pool3d.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\rnn.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\shape.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\softmax_with_cross_entropy.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\nn\unfold.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\quantize\base_quantize_processor.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\quantize\dequantize_linear.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\quantize\ort_quantize_processor.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\quantize\other_quantize_processor.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\quantize\quantize_linear.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\quantize\rknn_quantize_processor.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\quantize\tensorrt_quantize_processor.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\abs.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\add_n.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\argmax.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\argmin.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\argsort.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\array_to_tensor.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\assign.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\assign_out.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\assign_value.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\atan2.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\bitwise.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\bmm.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\builtin_combine.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\builtin_slice.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\builtin_split.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\cast.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\clip.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\concat.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\cumsum.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\dist.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\dot.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\einsum.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\elementwise.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\elementwise_add.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\elementwise_mul.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\empty.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\equal.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\expand.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\expand_as.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\expand_v2.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\eye.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\fft_r2c.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\fill_constant.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\fill_constant_batch_size_like.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\fill_like.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\flatten.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\flatten2.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\flip.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\full.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\full_int_array.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\full_like.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\full_with_tensor.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\gather.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\gather_nd.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\gaussian_random.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\greater_equal.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\greater_than.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\grid_sampler.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\index_sample.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\index_select.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\isfinite.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\isinf.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\isnan.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\less_equal.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\less_than.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\linspace.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\logical_not.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\logical_op.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\lookup_table.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\masked_select.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\matmul.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\matmul_v2.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\mean.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\meshgrid.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\mul.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\multinomial.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\mv.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\nonzero.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\not_equal.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\one_hot_v2.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\partial_ops.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\pir_select_input.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\pixel_shuffle.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\pow.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\put_along_axis.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\p_norm.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\range.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\reduce_logsumexp.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\reduce_max.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\reduce_mean.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\reduce_min.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\reduce_prod.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\reduce_sum.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\repeat_interleave.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\reshape2.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\roll.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\scale.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\scatter.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\scatter_nd_add.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\set_value.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\share_data.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\slice.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\split.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\squeeze2.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\stack.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\take_along_axis.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\temporal_shift.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\tensor_array.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\tile.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\top_k.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\top_k_v2.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\transpose2.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\tril_triu.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\unbind.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\uniform.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\unique.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\unsqueeze2.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\unstack.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\mapper\tensor\where.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\optimizer\convert_fp32_to_fp16.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\optimizer\paddle2onnx_optimizer.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\parser\parser.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\parser\pir_parser.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument
+--- File: paddle2onnx\parser\tensor_utils.cc ---
+C:\Users\andev\Documents\UZH\Git\repository analysis\memory_clang_tidy\Paddle2ONNX__.clang-tidy.yaml:3:1: error: unknown key 'AnalyzeTemporaryDtors'
+AnalyzeTemporaryDtors: false
+^~~~~~~~~~~~~~~~~~~~~
+Error: invalid configuration specified.
+invalid argument

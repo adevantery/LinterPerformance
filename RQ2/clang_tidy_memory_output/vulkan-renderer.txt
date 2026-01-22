@@ -1,0 +1,305 @@
+=== clang-tidy MEMORY CHECKS for vulkan-renderer ===
+Using config: memory_clang_tidy\vulkan-renderer__.clang-tidy.yaml
+
+
+--- File: benchmarks\engine_benchmark_main.cpp ---
+243 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\benchmarks\engine_benchmark_main.cpp.
+Suppressed 243 warnings (243 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: benchmarks\world\cube_collision.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\benchmarks\world\cube_collision.cpp.
+Found compiler error(s).
+--- File: example-app\application.cpp ---
+139 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\application.cpp:271:1: warning: constructor does not initialize these fields: m_vertex_shader_files, m_fragment_shader_files, m_texture_files, m_gltf_model_files, m_shader_stages, m_window_title, m_textures, m_worlds, m_input [cppcoreguidelines-pro-type-member-init]
+  271 | ExampleApp::ExampleApp(int argc, char **argv) {
+      | ^
+Suppressed 138 warnings (138 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: example-app\main.cpp ---
+169 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\main.cpp.
+Suppressed 169 warnings (169 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: example-app\renderer.cpp ---
+138 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\example-app\renderer.cpp.
+Suppressed 138 warnings (138 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\imgui.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\imgui.cpp.
+Found compiler error(s).
+--- File: src\vulkan-renderer\render_graph.cpp ---
+142 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\render_graph.cpp.
+Suppressed 142 warnings (142 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\input\gamepad_data.cpp ---
+168 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\input\gamepad_data.cpp.
+Suppressed 168 warnings (168 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\input\input.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\input\input.cpp.
+Found compiler error(s).
+--- File: src\vulkan-renderer\input\keyboard_mouse_data.cpp ---
+168 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\input\keyboard_mouse_data.cpp.
+Suppressed 168 warnings (168 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\octree\collision.cpp ---
+13 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision.cpp.
+Suppressed 13 warnings (13 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\octree\collision_query.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\collision_query.cpp.
+Found compiler error(s).
+--- File: src\vulkan-renderer\octree\cube.cpp ---
+139 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\cube.cpp.
+Suppressed 139 warnings (139 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\octree\indentation.cpp ---
+61 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\indentation.cpp.
+Suppressed 61 warnings (61 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\octree\serialization\byte_stream.cpp ---
+251 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\serialization\byte_stream.cpp.
+Suppressed 251 warnings (251 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\octree\serialization\nxoc_parser.cpp ---
+139 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\octree\serialization\nxoc_parser.cpp.
+Suppressed 139 warnings (139 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\tools\camera.cpp ---
+58 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\camera.cpp.
+Suppressed 58 warnings (58 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\tools\device_info.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\device_info.cpp.
+Found compiler error(s).
+--- File: src\vulkan-renderer\tools\enumerate.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\enumerate.cpp.
+Found compiler error(s).
+--- File: src\vulkan-renderer\tools\exception.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\exception.cpp.
+Found compiler error(s).
+--- File: src\vulkan-renderer\tools\file.cpp ---
+487 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\file.cpp.
+Suppressed 487 warnings (487 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\tools\fps_limiter.cpp ---
+58 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\fps_limiter.cpp.
+Suppressed 58 warnings (58 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\tools\queue_selection.cpp ---
+84 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\queue_selection.cpp.
+Suppressed 84 warnings (84 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\tools\random.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\random.cpp.
+Found compiler error(s).
+--- File: src\vulkan-renderer\tools\representation.cpp ---
+313 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\representation.cpp.
+Suppressed 313 warnings (313 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\tools\time_step.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\time_step.cpp.
+Found compiler error(s).
+--- File: src\vulkan-renderer\tools\allocators\pool_allocator.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\tools\allocators\pool_allocator.cpp.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\cpu_texture.cpp ---
+13 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\cpu_texture.cpp.
+Suppressed 13 warnings (13 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\debug_callback.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\debug_callback.cpp.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\device.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\device.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\framebuffer.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\framebuffer.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\gpu_memory_buffer.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\gpu_memory_buffer.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\gpu_texture.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\gpu_texture.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\image.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\image.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\instance.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\instance.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\make_info.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\make_info.cpp.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\shader.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\shader.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\uniform_buffer.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\uniform_buffer.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\commands\command_buffer.cpp ---
+109 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\commands\command_buffer.cpp.
+Suppressed 109 warnings (109 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\commands\command_pool.cpp ---
+262 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\commands\command_pool.cpp.
+Suppressed 262 warnings (262 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\descriptors\descriptor.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\descriptors\descriptor.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\descriptors\descriptor_builder.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\descriptors\descriptor_builder.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\swapchains\swapchain.cpp ---
+58 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain.cpp.
+Suppressed 58 warnings (58 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp ---
+72 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\swapchains\swapchain_utils.cpp.
+Suppressed 72 warnings (72 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\synchronization\fence.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\synchronization\fence.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\synchronization\semaphore.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\synchronization\semaphore.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\windows\surface.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\windows\surface.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\vulkan-renderer\wrapper\windows\window.cpp ---
+74 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\src\vulkan-renderer\wrapper\windows\window.cpp.
+Suppressed 74 warnings (74 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: tests\unit_tests_main.cpp ---
+243 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\unit_tests_main.cpp.
+Suppressed 243 warnings (243 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: tests\allocators\pool_allocator_tests.cpp ---
+112 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\allocators\pool_allocator_tests.cpp.
+Suppressed 112 warnings (112 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: tests\gpu-selection\gpu_selection_tests.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\gpu-selection\gpu_selection_tests.cpp.
+Found compiler error(s).
+--- File: tests\queue-selection\queue_selection_tests.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\queue-selection\queue_selection_tests.cpp.
+Found compiler error(s).
+--- File: tests\swapchain\choose_settings_tests.cpp ---
+134 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\swapchain\choose_settings_tests.cpp.
+Suppressed 134 warnings (134 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: tests\world\cube_collision_tests.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\world\cube_collision_tests.cpp.
+Found compiler error(s).
+--- File: tests\world\cube_tests.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\vulkan-renderer\tests\world\cube_tests.cpp.
+Found compiler error(s).

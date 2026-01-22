@@ -1,0 +1,1570 @@
+=== clang-tidy MEMORY CHECKS for ccache ===
+Using config: memory_clang_tidy\ccache__src__ccache__.clang-tidy.yaml
+
+
+--- File: src\ccache\argprocessing.cpp ---
+97 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\argprocessing.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\argprocessing.cpp:730:17: error: unused local variable 'map' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  730 |     std::string map = arg.substr(arg.find('=') + 1);
+      |                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\argprocessing.cpp:737:17: error: unused local variable 'map' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  737 |     std::string map = arg.substr(arg.find('=') + 1);
+      |                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\argprocessing.cpp:1555:17: error: unused local variable 'p_language' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 1555 |     std::string p_language = p_language_for_language(args_info.actual_language);
+      |                 ^
+Suppressed 94 warnings (94 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+3 warnings treated as errors
+--- File: src\ccache\ccache.cpp ---
+109 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:139:1: error: constructor does not initialize these fields: m_counters, m_exit_code [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  135 |   core::StatisticsCounters m_counters;
+      |                                      
+      |                                      {}
+  136 |   std::optional<int> m_exit_code;
+      |                                 
+      |                                 {}
+  137 | };
+  138 | 
+  139 | inline Failure::Failure(const Statistic statistic)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:144:1: error: constructor does not initialize these fields: m_counters, m_exit_code [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  144 | inline Failure::Failure(const std::initializer_list<Statistic> statistics)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:622:23: error: unused local variable 'rel_inc_path' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  622 |           std::string rel_inc_path =
+      |                       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:748:8: error: constructor does not initialize these fields: fd, path [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  748 | struct GetTmpFdResult
+      |        ^
+  749 | {
+  750 |   util::Fd fd;
+      |              
+      |              {}
+  751 |   fs::path path;
+      |                
+      |                {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:771:8: error: constructor does not initialize these fields: exit_status, stdout_data, stderr_data [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  771 | struct DoExecuteResult
+      |        ^
+  772 | {
+  773 |   int exit_status;
+      |                  
+      |                  {}
+  774 |   util::Bytes stdout_data;
+      |                          
+      |                          {}
+  775 |   util::Bytes stderr_data;
+      |                          
+      |                          {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:1067:64: error: rvalue reference parameter 'stdout_data' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved,-warnings-as-errors]
+ 1067 | rewrite_stdout_from_compiler(const Context& ctx, util::Bytes&& stdout_data)
+      |                                                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:1726:27: error: unused local variable 'profile_prefix_path' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 1726 |         const std::string profile_prefix_path =
+      |                           ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:2251:21: error: unused local variable 'base_name' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 2251 |   const std::string base_name =
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:2253:15: error: unused local variable 'hashified_cwd' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 2253 |   std::string hashified_cwd = util::pstr(ctx.apparent_cwd);
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\ccache.cpp:2532:21: error: unused local variable 'compiler' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 2532 |   const std::string compiler =
+      |                     ^
+Suppressed 99 warnings (99 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+10 warnings treated as errors
+--- File: src\ccache\compopt.cpp ---
+2 warnings and 16 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\compopt.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\compopt.cpp:46:8: error: constructor does not initialize these fields: name, type [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   46 | struct CompOpt
+      |        ^
+   47 | {
+   48 |   std::string_view name;
+      |                        
+      |                        {}
+   49 |   int type;
+      |           
+      |           {}
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\config.cpp ---
+230 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp:126:8: error: constructor does not initialize these fields: item [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  126 | struct ConfigKeyTableEntry
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp:258:17: error: unused local variable 'lower_value' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  258 |     std::string lower_value = util::to_lowercase(value);
+      |                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp:747:17: error: unused local variable 'setting' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  747 |     std::string setting = *env;
+      |                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp:748:23: error: unused local variable 'prefix' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  748 |     const std::string prefix = "CCACHE_";
+      |                       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp:758:17: error: unused local variable 'value' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  758 |     std::string value = setting.substr(equal_pos + 1);
+      |                 ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\config.cpp:1038:15: error: unused local variable 'value' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 1038 |   std::string value = util::value_or_throw<core::Error>(
+      |               ^
+Suppressed 224 warnings (224 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+6 warnings treated as errors
+--- File: src\ccache\context.cpp ---
+93 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\context.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\context.cpp:42:1: error: constructor does not initialize these fields: args_info, config, actual_cwd, apparent_cwd, orig_args, included_files, i_tmpfile, cpp_stderr_data, ignore_header_paths, storage, manifest, time_of_invocation, hash_debug_files, original_umask, m_ignore_options, m_pending_tmp_files [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   42 | Context::Context()
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\context.cpp:54:34: error: rvalue reference parameter 'compiler_and_args' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved,-warnings-as-errors]
+   54 | Context::initialize(util::Args&& compiler_and_args,
+      |                                  ^
+Suppressed 91 warnings (91 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\ccache\depfile.cpp ---
+50 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\depfile.cpp.
+Suppressed 50 warnings (50 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\execute.cpp ---
+50 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\execute.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\execute.cpp:83:20: error: rvalue reference parameter 'fd_out' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved,-warnings-as-errors]
+   83 |         util::Fd&& fd_out,
+      |                    ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\execute.cpp:84:20: error: rvalue reference parameter 'fd_err' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved,-warnings-as-errors]
+   84 |         util::Fd&& fd_err)
+      |                    ^
+Suppressed 48 warnings (48 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\ccache\hash.cpp ---
+44 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\hash.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\hash.cpp:41:1: error: constructor does not initialize these fields: m_hasher [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   41 | Hash::Hash()
+      | ^
+Suppressed 43 warnings (43 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\hashutil.cpp ---
+42 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\hashutil.cpp.
+Suppressed 42 warnings (42 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\inodecache.cpp ---
+111 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\inodecache.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\inodecache.cpp:237:20: error: constructor does not initialize these fields: key_digest, file_digest, return_value [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  237 | struct InodeCache::Entry
+      |                    ^
+  238 | {
+  239 |   Hash::Digest key_digest;  // Hashed key
+      |                          
+      |                          {}
+  240 |   Hash::Digest file_digest; // Cached file hash
+      |                           
+      |                           {}
+  241 |   int return_value;         // Cached return value
+      |                   
+      |                   {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\inodecache.cpp:244:20: error: constructor does not initialize these fields: owner_pid [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  244 | struct InodeCache::Bucket
+      |                    ^
+  245 | {
+  246 |   std::atomic<pid_t> owner_pid;
+      |                               
+      |                               {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\inodecache.cpp:250:20: error: constructor does not initialize these fields: version [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  250 | struct InodeCache::SharedRegion
+      |                    ^
+  251 | {
+  252 |   uint32_t version;
+      |                   
+      |                   {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\inodecache.cpp:510:1: error: constructor does not initialize these fields: m_fd, m_self_pid, m_last_fs_space_check, m_map [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  510 | InodeCache::InodeCache(const Config& config, std::chrono::nanoseconds min_age)
+      | ^
+Suppressed 107 warnings (107 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+4 warnings treated as errors
+--- File: src\ccache\language.cpp ---
+43 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\language.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\language.cpp:29:7: error: accessing fields in struct '(unnamed struct at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\language.cpp:29:7)' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+   29 | const struct
+      |       ^
+   30 | {
+   31 |   const char* extension;
+   32 |   const char* language;
+   33 | } k_ext_lang_table[] = {
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\language.cpp:29:7: note: use "__attribute__((aligned(16)))" to align struct '(unnamed struct at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\language.cpp:29:7)' to 16 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\language.cpp:78:7: error: accessing fields in struct '(unnamed struct at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\language.cpp:78:7)' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+   78 | const struct
+      |       ^
+   79 | {
+   80 |   const char* language;
+   81 |   const char* p_language;
+   82 | } k_lang_p_lang_table[] = {
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\language.cpp:78:7: note: use "__attribute__((aligned(16)))" to align struct '(unnamed struct at C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\language.cpp:78:7)' to 16 bytes
+Suppressed 41 warnings (41 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\ccache\main.cpp ---
+
+--- File: src\ccache\progressbar.cpp ---
+44 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\progressbar.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\progressbar.cpp:60:1: error: constructor does not initialize these fields: m_stdout_is_a_terminal [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   60 | ProgressBar::ProgressBar(const std::string& header)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\progressbar.cpp:60:26: error: pass by value and use std::move [modernize-pass-by-value,-warnings-as-errors]
+   39 | ProgressBar::ProgressBar(const std::string& header)
+      |                          ^~~~~~~~~~~~~~~~~~
+      |                          std::string 
+   40 |   : m_header(header),
+      |                    
+      |              std::move( )
+Suppressed 42 warnings (42 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\ccache\signalhandler.cpp ---
+36 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\signalhandler.cpp.
+Suppressed 36 warnings (36 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\test_lockfile.cpp ---
+89 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\test_lockfile.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\test_lockfile.cpp:43:21: error: unused local variable 'path' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   43 |   const std::string path(argv[1]);
+      |                     ^
+Suppressed 88 warnings (88 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\core\atomicfile.cpp ---
+5 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\atomicfile.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\atomicfile.cpp:33:1: error: constructor does not initialize these fields: m_path, m_tmp_path [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   33 | AtomicFile::AtomicFile(const fs::path& path, Mode mode)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\atomicfile.cpp:38:3: error: 'm_stream' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer,-warnings-as-errors]
+   33 | AtomicFile::AtomicFile(const fs::path& path, Mode mode)
+      |                                                        
+      |                                                         : m_stream(fdopen(tmp_file.fd.release(), mode == Mode::binary ? "w+b" : "w+"))
+   34 |   : m_path(path)
+   35 | {
+   36 |   auto tmp_file =
+   37 |     util::value_or_throw<core::Error>(util::TemporaryFile::create(path));
+   38 |   m_stream = fdopen(tmp_file.fd.release(), mode == Mode::binary ? "w+b" : "w+");
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Suppressed 3 warnings (3 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\ccache\core\cacheentry.cpp ---
+62 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\cacheentry.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\cacheentry.cpp:86:1: error: constructor does not initialize these fields: entry_type, compression_type, self_contained, creation_time [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   86 | CacheEntry::Header::Header(const Config& config,
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\cacheentry.cpp:110:1: error: constructor does not initialize these fields: magic, entry_format_version, entry_type, compression_type, compression_level, self_contained, creation_time, entry_size [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  110 | CacheEntry::Header::Header(nonstd::span<const uint8_t> data)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\cacheentry.cpp:115:1: error: constructor does not initialize these fields: magic, entry_format_version, entry_type, compression_type, compression_level, self_contained, creation_time, entry_size [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  115 | CacheEntry::Header::Header(const fs::path& path)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\cacheentry.cpp:197:1: error: constructor does not initialize these fields: m_payload, m_checksum, m_uncompressed_payload [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  197 | CacheEntry::CacheEntry(nonstd::span<const uint8_t> data)
+      | ^
+Suppressed 58 warnings (58 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+4 warnings treated as errors
+--- File: src\ccache\core\common.cpp ---
+40 warnings and 9 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\common.cpp.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\xstring:3353:19: note: 'std::string' declared here
+ 3353 | _EXPORT_STD using string  = basic_string<char, char_traits<char>, allocator<char>>;
+      |                   ^
+Suppressed 40 warnings (40 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\core\filerecompressor.cpp ---
+7 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\filerecompressor.cpp.
+Suppressed 7 warnings (7 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\core\mainoptions.cpp ---
+99 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\mainoptions.cpp.
+Suppressed 99 warnings (99 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\core\manifest.cpp ---
+99 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\manifest.cpp.
+Suppressed 99 warnings (99 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\core\msvcshowincludesoutput.cpp ---
+34 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\msvcshowincludesoutput.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\msvcshowincludesoutput.cpp:52:50: error: rvalue reference parameter 'stdout_data' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved,-warnings-as-errors]
+   52 | strip_includes(const Context& ctx, util::Bytes&& stdout_data)
+      |                                                  ^
+Suppressed 33 warnings (33 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\core\result.cpp ---
+56 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\result.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\result.cpp:168:15: error: unused local variable 'hashified_obj' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  168 |   std::string hashified_obj = (ctx.apparent_cwd / output_obj).generic_string();
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\result.cpp:179:1: error: constructor does not initialize these fields: m_data [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  179 | Deserializer::Deserializer(nonstd::span<const uint8_t> data)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\result.cpp:239:1: error: constructor does not initialize these fields: m_file_entries, m_raw_files [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  239 | Serializer::Serializer(const Config& config)
+      | ^
+Suppressed 53 warnings (53 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+3 warnings treated as errors
+--- File: src\ccache\core\resultextractor.cpp ---
+66 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\resultextractor.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\resultextractor.cpp:42:1: error: constructor does not initialize these fields: m_output_directory, m_get_raw_file_path [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   42 | ResultExtractor::ResultExtractor(
+      | ^
+Suppressed 65 warnings (65 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\core\resultinspector.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\resultinspector.cpp.
+Found compiler error(s).
+--- File: src\ccache\core\resultretriever.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\resultretriever.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\resultretriever.cpp:53:1: error: constructor does not initialize these fields: m_result_key [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   53 | ResultRetriever::ResultRetriever(const Context& ctx,
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\core\statistics.cpp ---
+92 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\statistics.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\statistics.cpp:44:3: error: constructor does not initialize these fields: statistic [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   44 |   StatisticsField(const Statistic statistic_,
+      |   ^
+   45 |                   const char* const id_,
+   46 |                   const char* const description_,
+   47 |                   const unsigned flags_ = 0)
+   48 |     : statistic(statistic_),
+   49 |       id(id_),
+   50 |       description(description_),
+   51 |       flags(flags_)
+   52 |   {
+   53 |   }
+   54 | 
+   55 |   Statistic statistic;
+      |                      
+      |                      {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\statistics.cpp:308:1: error: constructor does not initialize these fields: m_counters [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  308 | Statistics::Statistics(const StatisticsCounters& counters)
+      | ^
+Suppressed 90 warnings (90 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\ccache\core\statisticscounters.cpp ---
+36 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\statisticscounters.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\statisticscounters.cpp:27:1: error: constructor does not initialize these fields: m_counters [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   27 | StatisticsCounters::StatisticsCounters()
+      | ^
+Suppressed 35 warnings (35 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\core\statslog.cpp ---
+174 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\statslog.cpp.
+Suppressed 174 warnings (174 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\core\types.cpp ---
+40 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\core\types.cpp.
+Suppressed 40 warnings (40 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\storage\storage.cpp ---
+140 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\storage.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\storage.cpp:79:8: error: constructor does not initialize these fields: weight, url [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   79 | struct RemoteStorageShardConfig
+      |        ^
+   80 | {
+   81 |   std::string name;
+   82 |   double weight;
+      |                
+      |                {}
+   83 |   Url url; // Cache of URL with expanded "*"
+      |          
+      |          {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\storage.cpp:103:8: error: constructor does not initialize these fields: url, impl [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  103 | struct RemoteStorageBackendEntry
+      |        ^
+  104 | {
+  105 |   Url url;                     // With expanded "*"
+      |          
+      |          {}
+  106 |   std::string url_for_logging; // With expanded "*"
+  107 |   std::unique_ptr<remote::RemoteStorage::Backend> impl;
+      |                                                       
+      |                                                       {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\storage.cpp:112:8: error: constructor does not initialize these fields: storage, backends [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  112 | struct RemoteStorageEntry
+      |        ^
+  113 | {
+  114 |   RemoteStorageConfig config;
+  115 |   std::shared_ptr<remote::RemoteStorage> storage;
+      |                                                 
+      |                                                 {}
+  116 |   std::vector<RemoteStorageBackendEntry> backends;
+      |                                                  
+      |                                                  {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\storage.cpp:182:19: error: unused local variable 'scheme' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  182 |       std::string scheme;
+      |                   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\storage.cpp:258:1: error: constructor does not initialize these fields: local, m_remote_storages [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  258 | Storage::Storage(const Config& config)
+      | ^
+Suppressed 135 warnings (135 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+5 warnings treated as errors
+--- File: src\ccache\storage\local\localstorage.cpp ---
+106 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:124:8: error: accessing fields in struct 'Level2Counters' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+  124 | struct Level2Counters
+      |        ^
+  125 | {
+  126 |   uint64_t files = 0;
+  127 |   uint64_t size = 0;
+  128 | 
+  129 |   Level2Counters&
+  130 |   operator+=(const Level2Counters& other)
+  131 |   {
+  132 |     files += other.files;
+  133 |     size += other.size;
+  134 |     return *this;
+  135 |   }
+  136 | };
+      |  
+      |   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:124:8: note: use "__attribute__((aligned(16)))" to align struct 'Level2Counters' to 16 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:138:8: error: accessing fields in struct 'Level1Counters' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 128 bytes [altera-struct-pack-align,-warnings-as-errors]
+  138 | struct Level1Counters
+      |        ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:138:8: note: use "__attribute__((aligned(128)))" to align struct 'Level1Counters' to 128 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:301:8: error: accessing fields in struct 'CleanDirResult' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 32 bytes [altera-struct-pack-align,-warnings-as-errors]
+  301 | struct CleanDirResult
+      |        ^
+  302 | {
+  303 |   Level2Counters before;
+  304 |   Level2Counters after;
+  305 | };
+      |  
+      |   __attribute__((aligned(32)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:301:8: note: use "__attribute__((aligned(32)))" to align struct 'CleanDirResult' to 32 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:357:25: error: unused local variable 'result_path' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  357 |       const std::string result_path =
+      |                         ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:435:15: error: unused local variable 'filename' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  435 |   std::string filename = path.filename().string();
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:447:1: error: constructor does not initialize these fields: m_counter_updates, m_added_raw_files [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+  447 | LocalStorage::LocalStorage(const Config& config)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:1405:15: error: unused local variable 'max_size_str' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 1405 |   std::string max_size_str =
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:1411:15: error: unused local variable 'max_files_str' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 1411 |   std::string max_files_str =
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\localstorage.cpp:1413:15: error: unused local variable 'info_str' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+ 1413 |   std::string info_str = FMT("size {}, files {}{}{}",
+      |               ^
+Suppressed 97 warnings (97 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+9 warnings treated as errors
+--- File: src\ccache\storage\local\statsfile.cpp ---
+45 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\statsfile.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\statsfile.cpp:33:1: error: constructor does not initialize these fields: m_path [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   33 | StatsFile::StatsFile(const fs::path& path)
+      | ^
+Suppressed 44 warnings (44 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\storage\local\util.cpp ---
+50 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\local\util.cpp.
+Suppressed 50 warnings (50 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\storage\remote\filestorage.cpp ---
+73 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\remote\filestorage.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\remote\filestorage.cpp:72:1: error: constructor does not initialize these fields: m_dir, m_umask [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   64 |   std::string m_dir;
+      |                    
+      |                    {}
+   65 |   std::optional<mode_t> m_umask;
+      |                                
+      |                                {}
+   66 |   bool m_update_mtime = false;
+   67 |   Layout m_layout = Layout::subdirs;
+   68 | 
+   69 |   std::string get_entry_path(const Hash::Digest& key) const;
+   70 | };
+   71 | 
+   72 | FileStorageBackend::FileStorageBackend(
+      | ^
+Suppressed 72 warnings (72 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\storage\remote\httpstorage.cpp ---
+73 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\remote\httpstorage.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\remote\httpstorage.cpp:110:1: error: constructor does not initialize these fields: m_url, m_redacted_url, m_url_path, m_http_client [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   59 | HttpStorageBackend::HttpStorageBackend(
+      | ^
+Suppressed 72 warnings (72 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\storage\remote\redisstorage.cpp ---
+101 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\remote\redisstorage.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\remote\redisstorage.cpp:117:1: error: constructor does not initialize these fields: m_prefix, m_context [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   81 | RedisStorageBackend::RedisStorageBackend(
+      | ^
+Suppressed 100 warnings (100 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\storage\remote\remotestorage.cpp ---
+90 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\storage\remote\remotestorage.cpp.
+Suppressed 90 warnings (90 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\util\args.cpp ---
+55 warnings and 7 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\args.cpp.
+Suppressed 55 warnings (55 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\util\assertions.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\assertions.cpp.
+Found compiler error(s).
+--- File: src\ccache\util\bytes.cpp ---
+81 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\bytes.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\bytes.cpp:40:1: error: constructor does not initialize these fields: m_data [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   40 | Bytes::Bytes(const Bytes& other) noexcept
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\bytes.cpp:48:1: error: constructor does not initialize these fields: m_data [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   48 | Bytes::Bytes(Bytes&& other) noexcept
+      | ^
+Suppressed 79 warnings (79 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\ccache\util\clang.cpp ---
+172 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\clang.cpp.
+Suppressed 172 warnings (172 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\util\configreader.cpp ---
+90 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\configreader.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\configreader.cpp:32:15: error: unused local variable 'stripped' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   32 |   std::string stripped = util::strip_whitespace(line);
+      |               ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\configreader.cpp:38:1: error: constructor does not initialize these fields: m_config, m_lines, m_items, m_error [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   38 | ConfigReader::ConfigReader(std::string_view config)
+      | ^
+Suppressed 88 warnings (88 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\ccache\util\cpu.cpp ---
+1 warning generated.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+--- File: src\ccache\util\direntry.cpp ---
+2 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\direntry.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\util\environment.cpp ---
+49 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\environment.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\environment.cpp:66:21: error: unused local variable 'name' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   66 |         std::string name(left, right - left);
+      |                     ^
+Suppressed 48 warnings (48 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\util\error.cpp ---
+40 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\error.cpp.
+Suppressed 40 warnings (40 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\util\exec.cpp ---
+42 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\exec.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\exec.cpp:85:15: error: unused local variable 'commandline' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   85 |   std::string commandline = format_argv_as_win32_command_string(argv.data());
+      |               ^
+Suppressed 41 warnings (41 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\util\file.cpp ---
+218 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\file.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\file.cpp:256:15: error: do not manage memory manually; consider a container or a smart pointer [cppcoreguidelines-no-malloc,-warnings-as-errors]
+  256 |   void* buf = calloc(bytes_to_write, 1);
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\file.cpp:261:9: error: do not manage memory manually; use RAII [cppcoreguidelines-no-malloc,-warnings-as-errors]
+  261 |   DEFER(free(buf));
+      |         ^~~~~~~~~
+Suppressed 216 warnings (216 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\ccache\util\filelock.cpp ---
+1 warning and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\filelock.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\util\filesystem.cpp ---
+45 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\filesystem.cpp.
+Suppressed 45 warnings (45 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\util\lockfile.cpp ---
+190 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\lockfile.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\lockfile.cpp:59:3: error: constructor does not initialize these fields: m_random_engine [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   59 |   RandomNumberGenerator(int32_t min, int32_t max)
+      |   ^
+   60 |     : m_random_engine(m_random_device()),
+   61 |       m_distribution(min, max)
+   62 |   {
+   63 |   }
+   64 | 
+   65 |   int32_t
+   66 |   get()
+   67 |   {
+   68 |     return m_distribution(m_random_engine);
+   69 |   }
+   70 | 
+   71 | private:
+   72 |   std::random_device m_random_device;
+   73 |   std::default_random_engine m_random_engine;
+      |                                             
+      |                                             {}
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\lockfile.cpp:81:1: error: constructor does not initialize these fields: m_lock_file, m_handle [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   81 | LockFile::LockFile(const fs::path& path)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\lockfile.cpp:92:1: error: constructor does not initialize these fields: m_lock_file [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   92 | LockFile::LockFile(LockFile&& other) noexcept
+      | ^
+Suppressed 187 warnings (187 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+3 warnings treated as errors
+--- File: src\ccache\util\logging.cpp ---
+106 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\logging.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\logging.cpp:64:1: error: static objects are disallowed; if possible, use a constexpr constructor instead [fuchsia-statically-constructed-objects,-warnings-as-errors]
+   64 | std::mutex log_mutex;
+      | ^
+Suppressed 105 warnings (105 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\util\longlivedlockfilemanager.cpp ---
+119 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\longlivedlockfilemanager.cpp.
+Suppressed 119 warnings (119 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\util\memorymap.cpp ---
+45 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\memorymap.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\memorymap.cpp:39:3: error: 'm_ptr' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer,-warnings-as-errors]
+   37 | MemoryMap::MemoryMap(MemoryMap&& other) noexcept
+      |                                                 
+      |                                                  : m_ptr(std::exchange(other.m_ptr, nullptr))
+   38 | {
+   39 |   m_ptr = std::exchange(other.m_ptr, nullptr);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\memorymap.cpp:43:3: error: 'm_file_mapping_handle' should be initialized in a member initializer of the constructor [cppcoreguidelines-prefer-member-initializer,-warnings-as-errors]
+   37 | MemoryMap::MemoryMap(MemoryMap&& other) noexcept
+      |                                                 
+      |                                                 , m_file_mapping_handle(std::exchange(other.m_file_mapping_handle, nullptr))
+   38 | {
+   39 |   m_ptr = std::exchange(other.m_ptr, nullptr);
+   40 | #ifndef _WIN32
+   41 |   m_size = std::exchange(other.m_size, 0);
+   42 | #else
+   43 |   m_file_mapping_handle = std::exchange(other.m_file_mapping_handle, nullptr);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\memorymap.cpp:120:17: error: unused local variable 'error' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  120 |     std::string error = FMT("Can't map file: {}", GetLastError());
+      |                 ^
+Suppressed 42 warnings (42 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+3 warnings treated as errors
+--- File: src\ccache\util\path.cpp ---
+48 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\path.cpp.
+Suppressed 48 warnings (48 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\util\process.cpp ---
+4 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\process.cpp.
+Found compiler error(s).
+--- File: src\ccache\util\string.cpp ---
+54 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\string.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\string.cpp:316:21: error: unused local variable 'stripped_value' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  316 |   const std::string stripped_value = strip_whitespace(value);
+      |                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\string.cpp:401:21: error: unused local variable 'stripped_value' of type 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+  401 |   const std::string stripped_value = strip_whitespace(value);
+      |                     ^
+Suppressed 52 warnings (52 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\ccache\util\temporaryfile.cpp ---
+45 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\temporaryfile.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\temporaryfile.cpp:41:1: error: constructor does not initialize these fields: fd, path [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   41 | TemporaryFile::TemporaryFile(Fd&& fd_, const fs::path& path_)
+      | ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\temporaryfile.cpp:41:35: error: rvalue reference parameter 'fd_' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved,-warnings-as-errors]
+   41 | TemporaryFile::TemporaryFile(Fd&& fd_, const fs::path& path_)
+      |                                   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\temporaryfile.cpp:55:15: error: unused local variable 'path_template' of type 'std::string' (aka 'basic_string<char, char_traits<char>, allocator<char>>') [bugprone-unused-local-non-trivial-variable,-warnings-as-errors]
+   55 |   std::string path_template =
+      |               ^
+Suppressed 42 warnings (42 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+3 warnings treated as errors
+--- File: src\ccache\util\texttable.cpp ---
+50 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\texttable.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\texttable.cpp:119:23: error: pass by value and use std::move [modernize-pass-by-value,-warnings-as-errors]
+   27 | TextTable::Cell::Cell(const std::string& text)
+      |                       ^~~~~~~~~~~~~~~~~~
+      |                       std::string 
+   28 |   : m_text(text)
+      |                
+      |            std::move( )
+Suppressed 49 warnings (49 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\util\threadpool.cpp ---
+142 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\threadpool.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\threadpool.cpp:40:43: error: the parameter 'function' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param,-warnings-as-errors]
+   40 | ThreadPool::enqueue(std::function<void()> function)
+      |                                           ^
+      |                     const                &
+Suppressed 141 warnings (141 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\ccache\util\time.cpp ---
+9 warnings and 14 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\time.cpp.
+Suppressed 9 warnings (9 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\util\tokenizer.cpp ---
+4 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\tokenizer.cpp.
+Suppressed 4 warnings (4 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\util\umaskscope.cpp ---
+2 warnings and 5 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\umaskscope.cpp.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\ccache\util\zstd.cpp ---
+49 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\ccache\util\zstd.cpp.
+Suppressed 49 warnings (49 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\third_party\blake3\blake3\blake3.c ---
+24 warnings generated.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:12:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+   12 |   memcpy(self->cv, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:12:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   12 |   memcpy(self->cv, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:14:3: error: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+   14 |   memset(self->buf, 0, BLAKE3_BLOCK_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:14:3: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+   14 |   memset(self->buf, 0, BLAKE3_BLOCK_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:22:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+   22 |   memcpy(self->cv, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:22:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   22 |   memcpy(self->cv, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:25:3: error: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+   25 |   memset(self->buf, 0, BLAKE3_BLOCK_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:25:3: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+   25 |   memset(self->buf, 0, BLAKE3_BLOCK_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:41:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+   41 |   memcpy(dest, input, take);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:41:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   41 |   memcpy(dest, input, take);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:54:9: error: accessing fields in struct 'output_t' is inefficient due to padding; only needs 106 bytes but is using 112 bytes [altera-struct-pack-align,-warnings-as-errors]
+   54 | typedef struct {
+      |         ^
+   55 |   uint32_t input_cv[8];
+   56 |   uint64_t counter;
+   57 |   uint8_t block[BLAKE3_BLOCK_LEN];
+   58 |   uint8_t block_len;
+   59 |   uint8_t flags;
+   60 | } output_t;
+      |   __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:54:9: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct 'output_t'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:54:9: error: accessing fields in struct 'output_t' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 128 bytes [altera-struct-pack-align,-warnings-as-errors]
+   54 | typedef struct {
+      |         ^
+   55 |   uint32_t input_cv[8];
+   56 |   uint64_t counter;
+   57 |   uint8_t block[BLAKE3_BLOCK_LEN];
+   58 |   uint8_t block_len;
+   59 |   uint8_t flags;
+   60 | } output_t;
+      |   __attribute__((aligned(128)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:54:9: note: use "__attribute__((aligned(128)))" to align struct 'output_t' to 128 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:67:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+   67 |   memcpy(ret.input_cv, input_cv, 32);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:67:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   67 |   memcpy(ret.input_cv, input_cv, 32);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:68:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+   68 |   memcpy(ret.block, block, BLAKE3_BLOCK_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:68:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   68 |   memcpy(ret.block, block, BLAKE3_BLOCK_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:83:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+   83 |   memcpy(cv_words, self->input_cv, 32);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:83:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   83 |   memcpy(cv_words, self->input_cv, 32);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:101:5: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  101 |     memcpy(out, wide_buf + offset_within_block, bytes);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:101:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  101 |     memcpy(out, wide_buf + offset_within_block, bytes);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:114:5: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  114 |     memcpy(out, wide_buf, out_len);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:114:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  114 |     memcpy(out, wide_buf, out_len);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:130:7: error: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  130 |       memset(self->buf, 0, BLAKE3_BLOCK_LEN);
+      |       ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:130:7: note: Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11
+  130 |       memset(self->buf, 0, BLAKE3_BLOCK_LEN);
+      |       ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:242:5: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  242 |     memcpy(&out[parents_array_len * BLAKE3_OUT_LEN],
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:242:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  242 |     memcpy(&out[parents_array_len * BLAKE3_OUT_LEN],
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:328:5: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  328 |     memcpy(out, cv_array, 2 * BLAKE3_OUT_LEN);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:328:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  328 |     memcpy(out, cv_array, 2 * BLAKE3_OUT_LEN);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:376:5: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  376 |     memcpy(cv_array, out_array, num_cvs * BLAKE3_OUT_LEN);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:376:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  376 |     memcpy(cv_array, out_array, num_cvs * BLAKE3_OUT_LEN);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:379:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  379 |   memcpy(out, cv_array, 2 * BLAKE3_OUT_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:379:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  379 |   memcpy(out, cv_array, 2 * BLAKE3_OUT_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:384:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  384 |   memcpy(self->key, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:384:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  384 |   memcpy(self->key, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:470:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  470 |   memcpy(&self->cv_stack[self->cv_stack_len * BLAKE3_OUT_LEN], new_cv,
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:470:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  470 |   memcpy(&self->cv_stack[self->cv_stack_len * BLAKE3_OUT_LEN], new_cv,
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:640:5: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  640 |     memcpy(parent_block, &self->cv_stack[cvs_remaining * 32], 32);
+      |     ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3.c:640:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  640 |     memcpy(parent_block, &self->cv_stack[cvs_remaining * 32], 32);
+      |     ^~~~~~
+Suppressed 4 warnings (4 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+20 warnings treated as errors
+--- File: src\third_party\blake3\blake3\blake3_avx2.c ---
+4 warnings generated.
+Suppressed 4 warnings (4 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+--- File: src\third_party\blake3\blake3\blake3_avx512.c ---
+6 warnings generated.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_avx512.c:1298:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+ 1298 |   memcpy(cv, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_avx512.c:1298:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1298 |   memcpy(cv, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_avx512.c:1310:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+ 1310 |   memcpy(out, cv, BLAKE3_OUT_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_avx512.c:1310:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+ 1310 |   memcpy(out, cv, BLAKE3_OUT_LEN);
+      |   ^~~~~~
+Suppressed 4 warnings (4 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\third_party\blake3\blake3\blake3_dispatch.c ---
+5 warnings generated.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_dispatch.c:126:16: error: The value '0' provided to the cast expression is not in the valid range of values for 'cpu_feature' [clang-analyzer-optin.core.EnumCastOutOfRange,-warnings-as-errors]
+  126 |     features = 0;
+      |                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_dispatch.c:94:6: note: enum declared here
+   94 | enum cpu_feature {
+      | ~~~~~^~~~~~~~~~~~~
+   95 |   SSE2 = 1 << 0,
+      |   ~~~~~~~~~~~~~~
+   96 |   SSSE3 = 1 << 1,
+      |   ~~~~~~~~~~~~~~~
+   97 |   SSE41 = 1 << 2,
+      |   ~~~~~~~~~~~~~~~
+   98 |   AVX = 1 << 3,
+      |   ~~~~~~~~~~~~~
+   99 |   AVX2 = 1 << 4,
+      |   ~~~~~~~~~~~~~~
+  100 |   AVX512F = 1 << 5,
+      |   ~~~~~~~~~~~~~~~~~
+  101 |   AVX512VL = 1 << 6,
+      |   ~~~~~~~~~~~~~~~~~~
+  102 |   /* ... */
+      |   ~~~~~~~~~
+  103 |   UNDEFINED = 1 << 30
+      |   ~~~~~~~~~~~~~~~~~~~
+  104 | };
+      | ~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_dispatch.c:305:37: note: Calling 'get_cpu_features'
+  305 |   const enum cpu_feature features = get_cpu_features();
+      |                                     ^~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_dispatch.c:119:7: note: Assuming 'features' is equal to UNDEFINED
+  119 |   if (features != UNDEFINED) {
+      |       ^~~~~~~~~~~~~~~~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_dispatch.c:119:3: note: Taking false branch
+  119 |   if (features != UNDEFINED) {
+      |   ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_dispatch.c:126:16: note: The value '0' provided to the cast expression is not in the valid range of values for 'cpu_feature'
+  126 |     features = 0;
+      |                ^
+Suppressed 4 warnings (4 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\third_party\blake3\blake3\blake3_neon.c ---
+4 warnings and 20 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_neon.c.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_neon.c:26:10: note: did you mean '_rorx_u32'?
+C:\Program Files\LLVM\lib\clang\20\include\intrin.h:154:14: note: '_rorx_u32' declared here
+  154 | unsigned int _rorx_u32(unsigned int, const unsigned int);
+      |              ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\stdint.h:24:28: note: 'uint32_t' declared here
+   24 | typedef unsigned int       uint32_t;
+      |                            ^
+Suppressed 4 warnings (4 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: src\third_party\blake3\blake3\blake3_portable.c ---
+5 warnings generated.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_portable.c:130:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  130 |   memcpy(cv, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_portable.c:130:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  130 |   memcpy(cv, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+Suppressed 4 warnings (4 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: src\third_party\blake3\blake3\blake3_sse2.c ---
+6 warnings generated.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_sse2.c:526:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  526 |   memcpy(cv, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_sse2.c:526:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  526 |   memcpy(cv, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_sse2.c:538:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  538 |   memcpy(out, cv, BLAKE3_OUT_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_sse2.c:538:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  538 |   memcpy(out, cv, BLAKE3_OUT_LEN);
+      |   ^~~~~~
+Suppressed 4 warnings (4 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\third_party\blake3\blake3\blake3_sse41.c ---
+6 warnings generated.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_sse41.c:520:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  520 |   memcpy(cv, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_sse41.c:520:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  520 |   memcpy(cv, key, BLAKE3_KEY_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_sse41.c:532:3: error: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  532 |   memcpy(out, cv, BLAKE3_OUT_LEN);
+      |   ^~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\blake3\blake3\blake3_sse41.c:532:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  532 |   memcpy(out, cv, BLAKE3_OUT_LEN);
+      |   ^~~~~~
+Suppressed 4 warnings (4 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\third_party\cxxurl\cxxurl\url.cpp ---
+218 warnings generated.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\cxxurl\cxxurl\url.cpp:405:15: error: use emplace_back instead of push_back [modernize-use-emplace,-warnings-as-errors]
+  405 |         elems.push_back("");
+      |               ^~~~~~~~~~
+      |               emplace_back(
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\cxxurl\cxxurl\url.cpp:554:24: error: rvalue reference parameter 'url' is never moved from inside the function body [cppcoreguidelines-rvalue-reference-param-not-moved,-warnings-as-errors]
+  554 | void Url::assign(Url&& url) {
+      |                        ^
+Suppressed 216 warnings (216 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: src\third_party\fmt\fmt\format.cc ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\fmt\fmt\format.cc.
+Found compiler error(s).
+--- File: src\third_party\win32-compat\win32\getopt.c ---
+33 warnings generated.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.h:86:25: note: previous declaration is here
+   86 |         extern _GETOPT_API int optind;
+      |                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.h:87:25: note: previous declaration is here
+   87 |         extern _GETOPT_API int opterr;
+      |                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.h:88:25: note: previous declaration is here
+   88 |         extern _GETOPT_API int optopt;
+      |                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:63:15: error: accessing fields in struct '_getopt_data_a' is inefficient due to padding; only needs 48 bytes but is using 56 bytes [altera-struct-pack-align,-warnings-as-errors]
+   63 | static struct _getopt_data_a
+      |               ^
+   64 | {
+   65 |         int optind;
+   66 |         int opterr;
+   67 |         int optopt;
+   68 |         char *optarg;
+   69 |         int __initialized;
+   70 |         char *__nextchar;
+   71 |         enum ENUM_ORDERING __ordering;
+   72 |         int __posixly_correct;
+   73 |         int __first_nonopt;
+   74 |         int __last_nonopt;
+   75 | } getopt_data_a;
+      |   __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:63:15: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct '_getopt_data_a'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:63:15: error: accessing fields in struct '_getopt_data_a' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 64 bytes [altera-struct-pack-align,-warnings-as-errors]
+   63 | static struct _getopt_data_a
+      |               ^
+   64 | {
+   65 |         int optind;
+   66 |         int opterr;
+   67 |         int optopt;
+   68 |         char *optarg;
+   69 |         int __initialized;
+   70 |         char *__nextchar;
+   71 |         enum ENUM_ORDERING __ordering;
+   72 |         int __posixly_correct;
+   73 |         int __first_nonopt;
+   74 |         int __last_nonopt;
+   75 | } getopt_data_a;
+      |   __attribute__((aligned(64)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:63:15: note: use "__attribute__((aligned(64)))" to align struct '_getopt_data_a' to 64 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.h:98:27: note: previous declaration is here
+   98 |         extern _GETOPT_API char *optarg_a;
+      |                                  ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:199:10: error: accessing fields in struct 'option_list' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+  199 |                 struct option_list
+      |                        ^
+  200 |                 {
+  201 |                         const struct option_a *p;
+  202 |                         struct option_list *next;
+  203 |                 } *ambig_list = NULL;
+      |                   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:199:10: note: use "__attribute__((aligned(16)))" to align struct 'option_list' to 16 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:240:6: error: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  240 |                                         fprintf (stderr, "%s: option '%s' is ambiguous; possibilities:", argv[0], argv[d->optind]);
+      |                                         ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:240:6: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  240 |                                         fprintf (stderr, "%s: option '%s' is ambiguous; possibilities:", argv[0], argv[d->optind]);
+      |                                         ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:243:7: error: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  243 |                                                 fprintf (stderr, " '--%s'", ambig_list->p->name);
+      |                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:243:7: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  243 |                                                 fprintf (stderr, " '--%s'", ambig_list->p->name);
+      |                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:268:9: error: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  268 |                                                                 fprintf(stderr, "%s: option '--%s' doesn't allow an argument\n",argv[0], pfound->name);
+      |                                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:268:9: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  268 |                                                                 fprintf(stderr, "%s: option '--%s' doesn't allow an argument\n",argv[0], pfound->name);
+      |                                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:272:9: error: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  272 |                                                                 fprintf(stderr, "%s: option '%c%s' doesn't allow an argument\n",argv[0], argv[d->optind - 1][0],pfound->name);
+      |                                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:272:9: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  272 |                                                                 fprintf(stderr, "%s: option '%c%s' doesn't allow an argument\n",argv[0], argv[d->optind - 1][0],pfound->name);
+      |                                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:288:8: error: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  288 |                                                         fprintf(stderr,"%s: option '--%s' requires an argument\n",argv[0], pfound->name);
+      |                                                         ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:288:8: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  288 |                                                         fprintf(stderr,"%s: option '--%s' requires an argument\n",argv[0], pfound->name);
+      |                                                         ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:311:7: error: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  311 |                                                 fprintf(stderr, "%s: unrecognized option '--%s'\n",argv[0], d->__nextchar);
+      |                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:311:7: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  311 |                                                 fprintf(stderr, "%s: unrecognized option '--%s'\n",argv[0], d->__nextchar);
+      |                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:315:7: error: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  315 |                                                 fprintf(stderr, "%s: unrecognized option '%c%s'\n",argv[0], argv[d->optind][0], d->__nextchar);
+      |                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:315:7: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  315 |                                                 fprintf(stderr, "%s: unrecognized option '%c%s'\n",argv[0], argv[d->optind][0], d->__nextchar);
+      |                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:333:5: error: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  333 |                                 fprintf(stderr, "%s: invalid option -- '%c'\n", argv[0], c);
+      |                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:333:5: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  333 |                                 fprintf(stderr, "%s: invalid option -- '%c'\n", argv[0], c);
+      |                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:358:6: error: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  358 |                                         fprintf(stderr,"%s: option requires an argument -- '%c'\n",argv[0], c);
+      |                                         ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:358:6: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  358 |                                         fprintf(stderr,"%s: option requires an argument -- '%c'\n",argv[0], c);
+      |                                         ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:392:7: error: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  392 |                                                 fprintf(stderr, "%s: option '-W %s' is ambiguous\n",argv[0], d->optarg);
+      |                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:392:7: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  392 |                                                 fprintf(stderr, "%s: option '-W %s' is ambiguous\n",argv[0], d->optarg);
+      |                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:409:9: error: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  409 |                                                                 fprintf(stderr, "%s: option '-W %s' doesn't allow an argument\n",argv[0], pfound->name);
+      |                                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:409:9: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  409 |                                                                 fprintf(stderr, "%s: option '-W %s' doesn't allow an argument\n",argv[0], pfound->name);
+      |                                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:423:9: error: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  423 |                                                                 fprintf(stderr, "%s: option '-W %s' requires an argument\n",argv[0], pfound->name);
+      |                                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:423:9: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  423 |                                                                 fprintf(stderr, "%s: option '-W %s' requires an argument\n",argv[0], pfound->name);
+      |                                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:469:7: error: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-warnings-as-errors]
+  469 |                                                 fprintf(stderr,"%s: option requires an argument -- '%c'\n",argv[0], c);
+      |                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:469:7: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  469 |                                                 fprintf(stderr,"%s: option requires an argument -- '%c'\n",argv[0], c);
+      |                                                 ^~~~~~~
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.h:99:25: note: previous declaration is here
+   99 |         extern _GETOPT_API int getopt_a(int argc, char *const *argv, const char *optstring) _GETOPT_THROW;
+      |                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.h:100:25: note: previous declaration is here
+  100 |         extern _GETOPT_API int getopt_long_a(int argc, char *const *argv, const char *options, const struct option_a *long_options, int *opt_index) _GETOPT_THROW;
+      |                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.h:101:25: note: previous declaration is here
+  101 |         extern _GETOPT_API int getopt_long_only_a(int argc, char *const *argv, const char *options, const struct option_a *long_options, int *opt_index) _GETOPT_THROW;
+      |                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:523:15: error: accessing fields in struct '_getopt_data_w' is inefficient due to padding; only needs 48 bytes but is using 56 bytes [altera-struct-pack-align,-warnings-as-errors]
+  523 | static struct _getopt_data_w
+      |               ^
+  524 | {
+  525 |         int optind;
+  526 |         int opterr;
+  527 |         int optopt;
+  528 |         wchar_t *optarg;
+  529 |         int __initialized;
+  530 |         wchar_t *__nextchar;
+  531 |         enum ENUM_ORDERING __ordering;
+  532 |         int __posixly_correct;
+  533 |         int __first_nonopt;
+  534 |         int __last_nonopt;
+  535 | } getopt_data_w;
+      |   __attribute__((packed))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:523:15: note: use "__attribute__((packed))" to reduce the amount of padding applied to struct '_getopt_data_w'
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:523:15: error: accessing fields in struct '_getopt_data_w' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 64 bytes [altera-struct-pack-align,-warnings-as-errors]
+  523 | static struct _getopt_data_w
+      |               ^
+  524 | {
+  525 |         int optind;
+  526 |         int opterr;
+  527 |         int optopt;
+  528 |         wchar_t *optarg;
+  529 |         int __initialized;
+  530 |         wchar_t *__nextchar;
+  531 |         enum ENUM_ORDERING __ordering;
+  532 |         int __posixly_correct;
+  533 |         int __first_nonopt;
+  534 |         int __last_nonopt;
+  535 | } getopt_data_w;
+      |   __attribute__((aligned(64)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:523:15: note: use "__attribute__((aligned(64)))" to align struct '_getopt_data_w' to 64 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.h:111:30: note: previous declaration is here
+  111 |         extern _GETOPT_API wchar_t *optarg_w;
+      |                                     ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:659:10: error: accessing fields in struct 'option_list' is inefficient due to poor alignment; currently aligned to 8 bytes, but recommended alignment is 16 bytes [altera-struct-pack-align,-warnings-as-errors]
+  659 |                 struct option_list
+      |                        ^
+  660 |                 {
+  661 |                         const struct option_w *p;
+  662 |                         struct option_list *next;
+  663 |                 } *ambig_list = NULL;
+      |                   __attribute__((aligned(16)))
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.c:659:10: note: use "__attribute__((aligned(16)))" to align struct 'option_list' to 16 bytes
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.h:112:25: note: previous declaration is here
+  112 |         extern _GETOPT_API int getopt_w(int argc, wchar_t *const *argv, const wchar_t *optstring) _GETOPT_THROW;
+      |                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.h:113:25: note: previous declaration is here
+  113 |         extern _GETOPT_API int getopt_long_w(int argc, wchar_t *const *argv, const wchar_t *options, const struct option_w *long_options, int *opt_index) _GETOPT_THROW;
+      |                                ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\src\third_party\win32-compat\win32\getopt.h:114:25: note: previous declaration is here
+  114 |         extern _GETOPT_API int getopt_long_only_w(int argc, wchar_t *const *argv, const wchar_t *options, const struct option_w *long_options, int *opt_index) _GETOPT_THROW;   
+      |                                ^
+Suppressed 3 warnings (3 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+30 warnings treated as errors
+--- File: src\third_party\win32-compat\win32\mktemp.c ---
+
+--- File: unittest\main.cpp ---
+41 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\main.cpp.
+Suppressed 41 warnings (41 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\testutil.cpp ---
+2 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\testutil.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\testutil.cpp:32:1: error: constructor does not initialize these fields: m_test_dir [cppcoreguidelines-pro-type-member-init,-warnings-as-errors]
+   32 | TestContext::TestContext()
+      | ^
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+--- File: unittest\test_argprocessing.cpp ---
+29 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_argprocessing.cpp.
+Suppressed 29 warnings (29 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_bsdmkstemp.cpp ---
+161 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_bsdmkstemp.cpp.
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_bsdmkstemp.cpp:40:7: error: class 'ScopedHANDLE' defines a non-default destructor, a copy assignment operator and a move constructor but does not define a copy constructor or a move assignment operator [cppcoreguidelines-special-member-functions,-warnings-as-errors]
+   40 | class ScopedHANDLE
+      |       ^
+C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_bsdmkstemp.cpp:63:26: error: the parameter 'rhs' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param,-warnings-as-errors]
+   63 |   operator=(ScopedHANDLE rhs)
+      |                          ^
+      |             const       &
+Suppressed 159 warnings (159 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+2 warnings treated as errors
+--- File: unittest\test_ccache.cpp ---
+49 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_ccache.cpp.
+Suppressed 49 warnings (49 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_compopt.cpp ---
+158 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_compopt.cpp.
+Suppressed 158 warnings (158 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_compression_types.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_compression_types.cpp.
+Found compiler error(s).
+--- File: unittest\test_config.cpp ---
+49 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_config.cpp.
+Suppressed 49 warnings (49 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_core_atomicfile.cpp ---
+49 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_core_atomicfile.cpp.
+Suppressed 49 warnings (49 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_core_common.cpp ---
+1 warning and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_core_common.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_core_msvcshowincludesoutput.cpp ---
+1 warning and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_core_msvcshowincludesoutput.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_core_statistics.cpp ---
+170 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_core_statistics.cpp.
+Suppressed 170 warnings (170 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_core_statisticscounters.cpp ---
+1 warning and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_core_statisticscounters.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_core_statslog.cpp ---
+1 warning and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_core_statslog.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_depfile.cpp ---
+49 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_depfile.cpp.
+Suppressed 49 warnings (49 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_hash.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_hash.cpp.
+Found compiler error(s).
+--- File: unittest\test_hashutil.cpp ---
+1 warning and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_hashutil.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_inodecache.cpp ---
+9 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_inodecache.cpp.
+Suppressed 9 warnings (9 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_storage_local_statsfile.cpp ---
+1 warning and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_storage_local_statsfile.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_storage_local_util.cpp ---
+51 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_storage_local_util.cpp.
+Suppressed 51 warnings (51 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_args.cpp ---
+1 warning and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_args.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_bitset.cpp ---
+1 warning and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_bitset.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_bytes.cpp ---
+33 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_bytes.cpp.
+Suppressed 33 warnings (33 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_clang.cpp ---
+42 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_clang.cpp.
+Suppressed 42 warnings (42 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_configreader.cpp ---
+156 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_configreader.cpp.
+Suppressed 156 warnings (156 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_conversion.cpp ---
+163 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_conversion.cpp.
+Suppressed 163 warnings (163 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_direntry.cpp ---
+1 warning and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_direntry.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_environment.cpp ---
+33 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_environment.cpp.
+Suppressed 33 warnings (33 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_exec.cpp ---
+1 warning and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_exec.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_expected.cpp ---
+162 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_expected.cpp.
+Suppressed 162 warnings (162 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_file.cpp ---
+49 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_file.cpp.
+Suppressed 49 warnings (49 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_lockfile.cpp ---
+1 warning and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_lockfile.cpp.
+Suppressed 1 warnings (1 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_path.cpp ---
+157 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_path.cpp.
+Suppressed 157 warnings (157 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_string.cpp ---
+163 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_string.cpp.
+Suppressed 163 warnings (163 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_texttable.cpp ---
+158 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_texttable.cpp.
+Suppressed 158 warnings (158 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_tokenizer.cpp ---
+167 warnings and 1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_tokenizer.cpp.
+Suppressed 167 warnings (167 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
+--- File: unittest\test_util_xxh3_128.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_xxh3_128.cpp.
+Found compiler error(s).
+--- File: unittest\test_util_xxh3_64.cpp ---
+1 error generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_xxh3_64.cpp.
+Found compiler error(s).
+--- File: unittest\test_util_zstd.cpp ---
+42 warnings and 2 errors generated.
+Error while processing C:\Users\andev\Documents\UZH\Git\repository analysis\repos\ccache\unittest\test_util_zstd.cpp.
+Suppressed 42 warnings (42 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+Found compiler error(s).
